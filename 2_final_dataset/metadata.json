@@ -1,0 +1,43 @@
+{
+  "nama_dataset": "Jaringan ko-kemunculan aktor dan isu karhutla Kalimantan dalam media daring (Agustus-Oktober 2026)",
+  "domain": "6 - Media berita daring Indonesia",
+  "definisi_simpul": "tokoh (jabatan atau kode anonim), lembaga, dan topik yang disebut dalam artikel berita karhutla",
+  "definisi_sisi": "dua simpul muncul bersama dalam satu artikel berita",
+  "berarah": false,
+  "berbobot": true,
+  "bobot": "jumlah artikel unik yang memuat pasangan simpul",
+  "jumlah_simpul": 2114,
+  "jumlah_sisi": 21813,
+  "simpul_per_kategori": {
+    "lembaga": 1495,
+    "tokoh": 605,
+    "topik": 14
+  },
+  "jumlah_artikel": 1781,
+  "rentang_waktu": [
+    "2026-08-01",
+    "2026-10-31"
+  ],
+  "sumber": [
+    "ANTARA",
+    "CNN Indonesia",
+    "Detik"
+  ],
+  "penemuan_artikel": "GDELT GKG via Google BigQuery (ANTARA, CNN Indonesia); halaman indeks per tanggal (detikKalimantan)",
+  "ekstraksi": {
+    "model_ner": "cahya/NusaBert-ner-v1.3",
+    "skor_min": 0.8,
+    "topik": "kamus kata kunci",
+    "min_artikel_tokoh_tanpa_jabatan": 2,
+    "gabung_unit_lembaga_pusat": true
+  },
+  "anonimisasi": "nama orang diganti jabatan dan instansi atau kode TOKOH_xxxxxx (UU No. 27 Tahun 2022)",
+  "lisensi": "CC BY 4.0 (simpul, sisi, metadata, daftar URL); teks berita tidak dibagikan",
+  "tanggal_dibuat": "2026-11-28",
+  "versi_pustaka": {
+    "python": "3.13.16",
+    "pandas": "2.2.3",
+    "transformers": "5.22.1",
+    "torch": "2.14.1+cu130"
+  }
+}

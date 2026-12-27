@@ -1,0 +1,2115 @@
+id,label,kategori,jumlah_artikel,wilayah,first_seen,last_seen
+N0001,Pemadaman,topik,907,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0002,Titik panas,topik,728,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0003,Kabut asap,topik,649,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-03,2026-10-30
+N0004,Lahan gambut,topik,362,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0005,Kualitas udara,topik,346,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-05,2026-10-30
+N0006,TNI,lembaga,307,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0007,Pembukaan lahan,topik,304,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-02,2026-10-31
+N0008,Penerbangan terganggu,topik,260,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-03,2026-10-29
+N0009,Polri,lembaga,255,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0010,Modifikasi cuaca,topik,231,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-30
+N0011,Penegakan hukum,topik,230,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-02,2026-10-31
+N0012,BNPB,lembaga,225,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-28
+N0013,Patroli,topik,207,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-29
+N0014,BPBD,lembaga,196,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-31
+N0015,Presiden,tokoh,176,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-29
+N0016,Status darurat,topik,153,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-30
+N0017,Kementerian Kehutanan,lembaga,147,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-10,2026-10-30
+N0018,Menteri Kehutanan,tokoh,138,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-10,2026-10-30
+N0019,ISPA,topik,137,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-05,2026-10-30
+N0020,BMKG,lembaga,121,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-01,2026-10-29
+N0021,Masyarakat Peduli Api,lembaga,82,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-03,2026-10-29
+N0022,Evakuasi,topik,76,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-05,2026-10-28
+N0023,Gubernur Kalteng,tokoh,71,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-30
+N0024,Sekolah diliburkan,topik,68,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-05,2026-10-30
+N0025,Pemprov Kalteng,lembaga,65,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-30
+N0026,Kepala BNPB,tokoh,64,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-23
+N0027,Polda Kalteng,lembaga,58,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-04,2026-10-29
+N0028,Manggala Agni,lembaga,47,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-16
+N0029,Kapolda Kalteng,tokoh,44,Kalimantan Selatan;Kalimantan Tengah,2026-08-04,2026-10-29
+N0030,Kasi Kebencanaan BNPB,tokoh,43,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-12,2026-10-28
+N0031,Kementerian LH,lembaga,37,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-05,2026-10-31
+N0032,Sekretaris Negara,tokoh,35,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-10,2026-10-13
+N0033,BPBD Kobar,lembaga,32,Kalimantan Barat;Kalimantan Tengah,2026-08-08,2026-10-29
+N0034,Dinas Kesehatan,lembaga,32,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-05,2026-10-29
+N0035,Pemerintah daerah,lembaga,32,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-10,2026-10-24
+N0036,Pemprov Kalbar,lembaga,32,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-07,2026-10-12
+N0037,TNI AU,lembaga,32,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-07,2026-10-29
+N0038,Bupati Kobar,tokoh,30,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-08,2026-10-23
+N0039,Kepala Pelaksana BPBD Kobar,tokoh,30,Kalimantan Barat;Kalimantan Tengah,2026-08-08,2026-10-29
+N0040,Kementerian Kesehatan,lembaga,29,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-19,2026-10-30
+N0041,Menteri Pertahanan,tokoh,28,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-20
+N0042,Sekretaris Kabinet,tokoh,28,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-22
+N0043,Gubernur Kalbar,tokoh,27,Kalimantan Barat,2026-08-07,2026-10-24
+N0044,Gubernur Kalsel,tokoh,27,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-10-19
+N0045,Wali Kota Palangka Raya,tokoh,27,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-11,2026-10-30
+N0046,Bupati Kotim,tokoh,26,Kalimantan Tengah;Kalimantan Timur,2026-08-04,2026-10-26
+N0047,Koordinator Bidang Pangan,tokoh,26,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-08-19,2026-10-30
+N0048,Polda Kalsel,lembaga,26,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-08-22,2026-10-27
+N0049,Balai Konservasi Sumber Daya Alam (BKSDA) Kalbar,lembaga,24,Kalimantan (umum);Kalimantan Barat,2026-08-08,2026-10-19
+N0050,Polda Kalbar,lembaga,24,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-20,2026-10-29
+N0051,"Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB",lembaga,24,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-02,2026-10-23
+N0052,RI,lembaga,24,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-19
+N0053,Kapolda Kalsel,tokoh,23,Kalimantan Selatan;Kalimantan Tengah,2026-08-12,2026-10-21
+N0054,Yayasan Inisiasi Alam Rehabilitasi Indonesia,lembaga,23,Kalimantan (umum);Kalimantan Barat,2026-08-08,2026-10-18
+N0055,Komandan BKSDA Pos Sampit,tokoh,22,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-11,2026-10-29
+N0056,Pemkot Palangka Raya,lembaga,22,Kalimantan Selatan;Kalimantan Tengah,2026-08-05,2026-10-23
+N0057,Pemkab Kobar,lembaga,21,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-08,2026-10-12
+N0058,Polda,lembaga,19,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-28
+N0059,TNI Angkatan Udara,lembaga,19,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-28
+N0060,Pemerintah pusat,lembaga,18,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-28
+N0061,BPBD Kaltim,lembaga,17,Kalimantan Selatan;Kalimantan Timur,2026-08-11,2026-10-29
+N0062,Kepala BKSDA Kalbar,tokoh,17,Kalimantan (umum);Kalimantan Barat,2026-08-07,2026-10-19
+N0063,Kepala Pelaksana BPBPK Kalteng,tokoh,17,Kalimantan (umum);Kalimantan Tengah,2026-08-03,2026-10-01
+N0064,Pemko Palangka Raya,lembaga,17,Kalimantan Tengah;Kalimantan Timur,2026-08-11,2026-10-30
+N0065,BPBD Kalbar,lembaga,16,Kalimantan Barat,2026-08-05,2026-10-06
+N0066,BPBD Kotim,lembaga,16,Kalimantan Barat;Kalimantan Tengah,2026-08-05,2026-10-30
+N0067,YIARI,lembaga,16,Kalimantan Barat,2026-08-07,2026-09-10
+N0068,BKSDA Kalbar,lembaga,15,Kalimantan (umum);Kalimantan Barat,2026-08-08,2026-09-14
+N0069,BPBD Kalsel,lembaga,15,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-27
+N0070,BPBD Kota Palangka Raya,lembaga,15,Kalimantan Tengah,2026-08-03,2026-10-10
+N0071,Balai Konservasi Sumber Daya Alam (BKSDA) Kalteng,lembaga,15,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-11,2026-10-28
+N0072,Dinkes,lembaga,15,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-05,2026-10-07
+N0073,Direktur Jenderal Penegakan Hukum Kehutanan,tokoh,15,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-20,2026-10-30
+N0074,Kepala BPBD Kota Palangka Raya,tokoh,15,Kalimantan Tengah,2026-08-03,2026-10-23
+N0075,Kepala Dinas Kehutanan Kalteng,tokoh,15,Kalimantan Tengah,2026-08-01,2026-10-07
+N0076,Kepala Pelaksana BPBD Kotim,tokoh,15,Kalimantan Barat;Kalimantan Tengah,2026-08-05,2026-10-30
+N0077,Orangutan Foundation International,lembaga,15,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-09-03,2026-10-27
+N0078,Pemkab Kotim,lembaga,15,Kalimantan Tengah;Kalimantan Timur,2026-08-05,2026-10-26
+N0079,Yayasan Orangutan Hijau Kalimantan,lembaga,15,Kalimantan Tengah;Kalimantan Timur,2026-10-11,2026-10-26
+N0080,Bupati Ketapang,tokoh,14,Kalimantan Barat;Kalimantan Tengah,2026-08-05,2026-09-09
+N0081,Dinas Kehutanan,lembaga,14,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-13,2026-10-16
+N0082,Dinas Kehutanan Kalteng,lembaga,14,Kalimantan Tengah,2026-08-01,2026-10-01
+N0083,Kapolri Jenderal,tokoh,14,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-21
+N0084,Kepala Biro Hubungan Masyarakat dan Kerja Sama Luar Negeri Kemenhut,tokoh,14,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-10-13
+N0085,Kepala Dinas Kesehatan Kota Palangka Raya,tokoh,14,Kalimantan Tengah,2026-08-05,2026-10-18
+N0086,Kepala SKW II Pangkalan Bun BKSDA Kalteng,tokoh,14,Kalimantan (umum);Kalimantan Tengah,2026-09-01,2026-10-28
+N0087,Kobar,lembaga,14,Kalimantan Tengah,2026-08-09,2026-10-24
+N0088,Menteri LH,tokoh,14,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-23,2026-10-13
+N0089,Pemprov Kalsel,lembaga,14,Kalimantan Selatan;Kalimantan Tengah,2026-08-19,2026-10-27
+N0090,Polda Kaltim,lembaga,14,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-24,2026-10-29
+N0091,Badan Penanggulangan Bencana Daerah (BPBD) Kaltim,lembaga,13,Kalimantan Tengah;Kalimantan Timur,2026-08-11,2026-10-29
+N0092,DPRD,lembaga,13,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-15,2026-10-23
+N0093,Kepala Pelaksana BPBD Kaltim,tokoh,13,Kalimantan Timur,2026-08-11,2026-10-29
+N0094,Menteri Kesehatan,tokoh,13,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-28
+N0095,"Badan Meteorologi, Klimatologi",lembaga,12,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-04,2026-10-30
+N0096,Dinas Sosial,lembaga,12,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-08-08,2026-10-15
+N0097,Kedaruratan dan Logistik BPBD Kobar,lembaga,12,Kalimantan Tengah,2026-08-11,2026-09-18
+N0098,Kepala Otorita IKN,tokoh,12,Kalimantan Timur,2026-09-04,2026-10-31
+N0099,Koordinator Harian Pusdalops BPBD Kalbar,tokoh,12,Kalimantan Barat,2026-08-21,2026-10-03
+N0100,LH,lembaga,12,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan,2026-08-22,2026-09-02
+N0101,Mensesneg,lembaga,12,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-22,2026-10-13
+N0102,Pemerintah Indonesia,lembaga,12,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-22,2026-10-11
+N0103,Pemkot Pontianak,lembaga,12,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-10,2026-10-04
+N0104,TOKOH_0AFC8F,tokoh,12,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-27
+N0105,TOKOH_C0347E,tokoh,12,Kalimantan Selatan;Kalimantan Tengah,2026-08-26,2026-10-29
+N0106,Wali Kota Pontianak,tokoh,12,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-10,2026-10-04
+N0107,BPBD Kalteng,lembaga,11,Kalimantan Tengah,2026-08-22,2026-10-28
+N0108,Badan Penanggulangan Bencana Daerah (BPBD) Kalsel,lembaga,11,Kalimantan Selatan;Kalimantan Tengah,2026-08-01,2026-10-27
+N0109,Bareskrim Polri,lembaga,11,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-18,2026-10-30
+N0110,Dinas Pendidikan,lembaga,11,Kalimantan Selatan;Kalimantan Tengah,2026-08-10,2026-10-19
+N0111,Direktur Operasional Program YIARI,tokoh,11,Kalimantan Barat,2026-08-30,2026-09-14
+N0112,Pertamina,lembaga,11,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-20,2026-10-17
+N0113,BKSDA Kalteng,lembaga,10,Kalimantan (umum);Kalimantan Tengah,2026-09-01,2026-10-21
+N0114,Badan Penanggulangan Bencana Daerah (BPBD) Kobar,lembaga,10,Kalimantan Tengah,2026-09-05,2026-10-29
+N0115,Bidang Pencegahan dan Kesiapsiagaan BPBD Kota Palangka Raya,lembaga,10,Kalimantan Selatan;Kalimantan Tengah,2026-08-13,2026-10-03
+N0116,Dinas Pemadam Kebakaran,lembaga,10,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-05,2026-10-29
+N0117,Forkopimda,lembaga,10,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-06,2026-10-12
+N0118,Kepala BPBD Kalsel,tokoh,10,Kalimantan Selatan,2026-08-01,2026-10-14
+N0119,Kepala Badan Intelijen Negara M,tokoh,10,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-21,2026-10-19
+N0120,Kepala Dinas Pendidikan Kota Palangka Raya,tokoh,10,Kalimantan Selatan;Kalimantan Tengah,2026-08-18,2026-10-26
+N0121,Komisi IV DPR RI,lembaga,10,Kalimantan (umum);Kalimantan Tengah,2026-08-20,2026-10-17
+N0122,Koordinator Bidang Politik dan Keamanan,tokoh,10,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-10-11,2026-10-20
+N0123,Pangdam XXII/Tambun Bungai,lembaga,10,Kalimantan Selatan;Kalimantan Tengah,2026-08-27,2026-10-29
+N0124,Pemkot (Pemko) Palangka Raya,lembaga,10,Kalimantan Tengah,2026-08-11,2026-10-21
+N0125,Pemprov Kaltim,lembaga,10,Kalimantan Timur,2026-08-24,2026-10-22
+N0126,Polres,lembaga,10,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-21,2026-10-24
+N0127,BKSDA,lembaga,9,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-02,2026-10-11
+N0128,BRIN,lembaga,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-30
+N0129,Bhabinkamtibmas,lembaga,9,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-10,2026-09-17
+N0130,DPR RI,lembaga,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-26
+N0131,Dinas Kesehatan Kota Palangka Raya,lembaga,9,Kalimantan Tengah,2026-08-20,2026-10-27
+N0132,General Manager Angkasa Pura Indonesia Kantor Cabang Bandara Tjilik Riwut,tokoh,9,Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-27
+N0133,Kabareskrim Polri,lembaga,9,Kalimantan Barat,2026-10-29,2026-10-29
+N0134,Kapolres Kobar,tokoh,9,Kalimantan (umum);Kalimantan Tengah,2026-08-09,2026-10-29
+N0135,Kehutanan,lembaga,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-09-23
+N0136,Kepala Dinas Kesehatan Kobar,tokoh,9,Kalimantan Tengah,2026-08-12,2026-10-29
+N0137,Klimatologi,lembaga,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-20,2026-10-21
+N0138,Mabes Polri,lembaga,9,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-28,2026-10-26
+N0139,Menteri Lingkungan Hidup,tokoh,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-09-03
+N0140,Menteri Luar Negeri,tokoh,9,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-24,2026-10-28
+N0141,OFI,lembaga,9,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-09-03,2026-10-24
+N0142,Pemko,lembaga,9,Kalimantan Tengah,2026-08-11,2026-10-23
+N0143,Polres Kotim,lembaga,9,Kalimantan Tengah,2026-08-11,2026-10-24
+N0144,Satpol PP,lembaga,9,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-13,2026-10-29
+N0145,Brimob,lembaga,8,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-09-05,2026-10-29
+N0146,Camat Kotawaringin Lama,tokoh,8,Kalimantan Tengah,2026-09-10,2026-10-19
+N0147,DPR,lembaga,8,Kalimantan (umum);Kalimantan Barat,2026-08-21,2026-10-28
+N0148,Dinas Kehutanan (Dishut) Kalteng,lembaga,8,Kalimantan Tengah,2026-08-06,2026-10-07
+N0149,Dinas Kesehatan Kobar,lembaga,8,Kalimantan Tengah,2026-09-01,2026-10-26
+N0150,Dinas Pendidikan Kota Palangka Raya,lembaga,8,Kalimantan Selatan;Kalimantan Tengah,2026-08-18,2026-10-21
+N0151,FI,lembaga,8,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-29
+N0152,Humas Polda Kalteng,lembaga,8,Kalimantan Tengah,2026-09-01,2026-10-18
+N0153,KPH,lembaga,8,Kalimantan Barat;Kalimantan Timur;Kalimantan Utara,2026-08-12,2026-09-09
+N0154,Kabid Humas Polda Kalteng,tokoh,8,Kalimantan Tengah,2026-09-01,2026-10-18
+N0155,Kabid Logistik dan Kedaruratan BPBD Kobar,tokoh,8,Kalimantan Tengah,2026-08-25,2026-10-02
+N0156,Kapolda Kalbar,tokoh,8,Kalimantan Barat,2026-08-21,2026-10-29
+N0157,Kapolres Kotim,tokoh,8,Kalimantan Barat;Kalimantan Tengah,2026-08-03,2026-09-07
+N0158,Kapolri Jenderal Polisi,tokoh,8,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-22,2026-10-13
+N0159,Kementerian Perhubungan,lembaga,8,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-23,2026-10-18
+N0160,Ketua Umum YIARI,tokoh,8,Kalimantan Barat;Kalimantan Tengah,2026-08-07,2026-09-14
+N0161,Menteri Kehutanan RI,tokoh,8,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-20,2026-10-16
+N0162,Menteri Malaysia,tokoh,8,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-10-16
+N0163,Polresta Palangka Raya,lembaga,8,Kalimantan Tengah,2026-09-01,2026-10-27
+N0164,Satgas Darat,lembaga,8,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-07,2026-09-17
+N0165,TOKOH_B0ED20,tokoh,8,Kalimantan Tengah;Kalimantan Timur,2026-10-11,2026-10-30
+N0166,ASMC,lembaga,7,Kalimantan (umum);Kalimantan Timur,2026-08-12,2026-10-14
+N0167,Anggota Komisi IV DPR RI,tokoh,7,Kalimantan (umum);Kalimantan Tengah,2026-08-31,2026-10-14
+N0168,Badan Penanggulangan Bencana Daerah (BPBD) Kalbar,lembaga,7,Kalimantan Barat;Kalimantan Timur,2026-08-05,2026-10-06
+N0169,Badan Penanggulangan Bencana dan Pemadam Kebakaran (BPBPK) Kalteng,lembaga,7,Kalimantan Tengah,2026-08-05,2026-10-28
+N0170,Biro Hubungan Masyarakat dan Kerja Sama Luar Negeri Kemenhut,lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-10-13
+N0171,Biro Hubungan Masyarakat dan Kerja Sama Luar Negeri Kementerian Kehutanan,lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-21,2026-08-22
+N0172,Dinas Kesehatan Kalteng,lembaga,7,Kalimantan Barat;Kalimantan Tengah,2026-08-15,2026-10-21
+N0173,Kabid Kedaruratan dan Logistik BPBD Kobar,tokoh,7,Kalimantan Tengah,2026-08-11,2026-08-22
+N0174,Kapolres Ketapang,tokoh,7,Kalimantan Barat,2026-08-05,2026-10-24
+N0175,Kementerian Pertanian,lembaga,7,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-09-04
+N0176,Kepala BPBD Kalbar,tokoh,7,Kalimantan Barat;Kalimantan Tengah,2026-08-05,2026-10-06
+N0177,Kepala Kantor Otoritas Bandar Udara Wilayah VII Balikpapan,tokoh,7,Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-09-02,2026-10-26
+N0178,Kepala OIKN Bidang Manajemen dan Strategi Konstruksi,tokoh,7,Kalimantan Timur,2026-09-05,2026-09-11
+N0179,Kesatuan Pengelolaan Hutan,lembaga,7,Kalimantan Barat;Kalimantan Timur,2026-08-06,2026-09-15
+N0180,Ketua Umum Dewan Pengurus Pusat Partai Kebangkitan Bangsa,tokoh,7,Kalimantan (umum);Kalimantan Selatan,2026-10-16,2026-10-25
+N0181,Kodim,lembaga,7,Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-13,2026-10-23
+N0182,MPK,lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-19
+N0183,Otorita IKN,lembaga,7,Kalimantan Timur,2026-09-09,2026-10-31
+N0184,Pemkab,lembaga,7,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-28,2026-10-22
+N0185,Pemkot,lembaga,7,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-22,2026-09-26
+N0186,Pemprov,lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-16,2026-10-07
+N0187,Polres Berau,lembaga,7,Kalimantan Timur,2026-08-22,2026-10-29
+N0188,Polres Pulang Pisau,lembaga,7,Kalimantan Tengah,2026-08-10,2026-10-21
+N0189,Presiden Republik Indonesia,tokoh,7,Kalimantan Tengah,2026-08-16,2026-08-24
+N0190,"Pusat Data, Informasi dan Komunikasi Kebencanaan BNPB",lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-31,2026-10-26
+N0191,Satgas Karhutla,lembaga,7,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-07,2026-10-29
+N0192,TOKOH_2FAF39,tokoh,7,Kalimantan Tengah,2026-08-13,2026-10-03
+N0193,TOKOH_37CEB6,tokoh,7,Kalimantan Selatan;Kalimantan Timur;Kalimantan Utara,2026-08-21,2026-09-01
+N0194,TOKOH_93812B,tokoh,7,Kalimantan Tengah,2026-10-02,2026-10-20
+N0195,TOKOH_DAA09D,tokoh,7,Kalimantan (umum);Kalimantan Barat,2026-09-03,2026-09-08
+N0196,TOKOH_E105D3,tokoh,7,Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-09-08
+N0197,WSP,lembaga,7,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-19
+N0198,BPBD Palangka Raya,lembaga,6,Kalimantan Tengah,2026-08-08,2026-10-03
+N0199,Babinsa,lembaga,6,Kalimantan Barat;Kalimantan Tengah;Kalimantan Utara,2026-08-10,2026-10-14
+N0200,Channel News Asia,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-19,2026-10-17
+N0201,Deputi Bidang Penegakan Hukum Lingkungan Hidup KLH,tokoh,6,Kalimantan (umum);Kalimantan Selatan;Kalimantan Timur,2026-08-24,2026-09-02
+N0202,Dinas Pendidikan Kalteng,lembaga,6,Kalimantan Tengah;Kalimantan Timur,2026-08-19,2026-10-26
+N0203,Dinas Penerangan TNI AU,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-21,2026-10-29
+N0204,Dinkes Kobar,lembaga,6,Kalimantan Tengah,2026-08-12,2026-10-13
+N0205,Direktur Reskrimsus Polda Kalsel,tokoh,6,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-09-07,2026-10-26
+N0206,Dokter hewan YIARI,lembaga,6,Kalimantan Barat,2026-08-30,2026-09-05
+N0207,Gabungan Pengusaha Kelapa Sawit Indonesia,lembaga,6,Kalimantan Selatan,2026-08-23,2026-10-10
+N0208,HKI,lembaga,6,Kalimantan Barat,2026-10-19,2026-10-29
+N0209,KLHK (nama lama),lembaga,6,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-07,2026-09-30
+N0210,Kapolda Kaltim,tokoh,6,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-26
+N0211,Kapolda dan,tokoh,6,Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-10-21
+N0212,Kapolres Barsel,tokoh,6,Kalimantan Tengah,2026-08-29,2026-10-16
+N0213,Kapolres Kapuas,tokoh,6,Kalimantan Tengah,2026-09-14,2026-10-18
+N0214,Karhutla,lembaga,6,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-12,2026-10-11
+N0215,Kementerian Pertahanan,lembaga,6,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-23,2026-09-30
+N0216,Kepala BMKG,tokoh,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-17,2026-10-27
+N0217,Kepala BPBD Kabupaten Ketapang,tokoh,6,Kalimantan Barat,2026-08-05,2026-08-06
+N0218,Kepala Dinas Pendidikan Kalteng,tokoh,6,Kalimantan Tengah;Kalimantan Timur,2026-08-19,2026-10-26
+N0219,Kepala Dinas Pendidikan dan Kebudayaan Kobar,tokoh,6,Kalimantan Tengah,2026-08-10,2026-10-22
+N0220,Kepala Pelaksana BPB-PK Kalteng,tokoh,6,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-09,2026-10-07
+N0221,OMC,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-18,2026-09-26
+N0222,Palangka,lembaga,6,Kalimantan Tengah,2026-08-20,2026-10-26
+N0223,Pancaran Wana Nusa,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-22,2026-10-24
+N0224,"Pelaksana Tugas Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB",lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-26,2026-10-28
+N0225,Pemerintah (Pemprov) Kaltim,lembaga,6,Kalimantan Timur,2026-08-26,2026-10-29
+N0226,Pemkab Kotawaringin Barat,lembaga,6,Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-10-12
+N0227,Pemkot Samarinda,lembaga,6,Kalimantan Timur,2026-09-09,2026-10-21
+N0228,Polkam,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-10-13
+N0229,Polresta Samarinda,lembaga,6,Kalimantan Timur,2026-08-05,2026-10-29
+N0230,Pos Sampit,lembaga,6,Kalimantan Tengah,2026-09-27,2026-10-24
+N0231,Prakirawan BMKG,lembaga,6,Kalimantan Tengah;Kalimantan Utara,2026-08-12,2026-10-23
+N0232,TOKOH_4BB849,tokoh,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-08-25
+N0233,TOKOH_745DE6,tokoh,6,Kalimantan Barat,2026-09-10,2026-10-11
+N0234,TOKOH_EC75C9,tokoh,6,Kalimantan Barat,2026-09-10,2026-10-11
+N0235,WEL,lembaga,6,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-08-25
+N0236,Wali Kota Samarinda,tokoh,6,Kalimantan Timur,2026-08-25,2026-10-21
+N0237,Wamenko Pangan,lembaga,6,Kalimantan Selatan;Kalimantan Tengah,2026-08-22,2026-10-15
+N0238,AI,lembaga,5,Kalimantan Barat,2026-10-29,2026-10-29
+N0239,API,lembaga,5,Kalimantan Barat,2026-10-29,2026-10-29
+N0240,ASN,lembaga,5,Kalimantan Selatan;Kalimantan Tengah,2026-08-31,2026-10-06
+N0241,Agni Kementerian Kehutanan,lembaga,5,Kalimantan Barat;Kalimantan Tengah,2026-09-03,2026-10-18
+N0242,Anggota Komisi IV DPR,tokoh,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-20,2026-10-13
+N0243,Angkasa Pura Indonesia,lembaga,5,Kalimantan Barat;Kalimantan Tengah,2026-08-21,2026-09-05
+N0244,BPBPK Kalteng,lembaga,5,Kalimantan Tengah,2026-08-04,2026-09-23
+N0245,Badan Lingkungan Nasional Singapura,lembaga,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-19,2026-10-29
+N0246,Balai TNTP,lembaga,5,Kalimantan Tengah,2026-09-09,2026-10-18
+N0247,Balai Taman Nasional Gunung Palung,lembaga,5,Kalimantan Barat,2026-08-25,2026-09-08
+N0248,Balai Taman Nasional Tanjung Puting,lembaga,5,Kalimantan (umum);Kalimantan Tengah,2026-10-12,2026-10-23
+N0249,Balai Wilayah Sungai,lembaga,5,Kalimantan Selatan;Kalimantan Timur,2026-08-26,2026-10-11
+N0250,Bupati,tokoh,5,Kalimantan Selatan;Kalimantan Tengah,2026-08-05,2026-10-06
+N0251,Bupati Lamandau,tokoh,5,Kalimantan Tengah,2026-08-21,2026-10-25
+N0252,DPRD Kalbar,lembaga,5,Kalimantan Barat,2026-08-20,2026-10-29
+N0253,Deputi Bidang Pencegahan BNPB,tokoh,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-02,2026-08-24
+N0254,Dinas Kehutanan Kaltim,lembaga,5,Kalimantan Timur,2026-08-27,2026-10-31
+N0255,Dinas Kesehatan Kalsel,lembaga,5,Kalimantan Selatan,2026-08-23,2026-10-19
+N0256,Dinas Lingkungan Hidup,lembaga,5,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-09-29
+N0257,Dishut Kalteng,lembaga,5,Kalimantan Tengah,2026-08-07,2026-10-01
+N0258,Gakkum,lembaga,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-25,2026-09-14
+N0259,Garuda Indonesia,lembaga,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-19,2026-10-23
+N0260,Grace Putri Perdana,lembaga,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-22,2026-10-25
+N0261,Gubernur Kaltim,tokoh,5,Kalimantan Timur,2026-08-24,2026-10-19
+N0262,Huma Singgah Itah,lembaga,5,Kalimantan Tengah,2026-09-04,2026-10-29
+N0263,IQAir,lembaga,5,Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-27
+N0264,KLH/BPLH,lembaga,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-23,2026-09-05
+N0265,Kabid Humas Polda Kalbar,tokoh,5,Kalimantan Barat,2026-08-20,2026-10-21
+N0266,Kalaksa BPBPK Kalteng,tokoh,5,Kalimantan Tengah,2026-08-09,2026-09-15
+N0267,Kasatgas Informasi Bencana BPBD Kalbar,lembaga,5,Kalimantan Barat,2026-08-21,2026-09-10
+N0268,Kementerian Pekerjaan Umum,lembaga,5,Kalimantan (umum);Kalimantan Selatan;Kalimantan Utara,2026-08-01,2026-09-15
+N0269,Kepala Balai TNTP,tokoh,5,Kalimantan Tengah,2026-09-09,2026-10-23
+N0270,Kepala Dinas Kehutanan Kaltim,tokoh,5,Kalimantan Timur,2026-08-18,2026-09-01
+N0271,Kepala Dinkes Kalsel,tokoh,5,Kalimantan Selatan,2026-08-27,2026-10-19
+N0272,Kepala Pelaksana BPBD Kapuas,tokoh,5,Kalimantan Tengah,2026-09-24,2026-10-28
+N0273,Kepala Satuan Pelayanan Bandara Singkawang,tokoh,5,Kalimantan Barat,2026-08-12,2026-10-07
+N0274,Kepolisian Daerah Kalteng,lembaga,5,Kalimantan Tengah,2026-08-19,2026-10-29
+N0275,Kepolisian Daerah Kaltim,lembaga,5,Kalimantan Barat;Kalimantan Timur,2026-08-24,2026-10-29
+N0276,Ketua DPR,tokoh,5,Kalimantan (umum);Kalimantan Tengah,2026-08-21,2026-10-28
+N0277,Koordinator Lapangan Satgas Karhutla dan Kekeringan Kotim,tokoh,5,Kalimantan Tengah,2026-08-25,2026-10-17
+N0278,Mabes TNI,lembaga,5,Kalimantan (umum);Kalimantan Selatan;Kalimantan Timur,2026-08-21,2026-10-26
+N0279,Menko Polkam,tokoh,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-01,2026-09-07
+N0280,Menteri Pertahanan Jepang,tokoh,5,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-29,2026-09-30
+N0281,OIKN,lembaga,5,Kalimantan Timur,2026-08-25,2026-09-09
+N0282,Panglima Jenderal,tokoh,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-22,2026-10-20
+N0283,Pemerintah (Pemprov) Kalsel,lembaga,5,Kalimantan Selatan,2026-08-01,2026-10-19
+N0284,Pemkab Ketapang,lembaga,5,Kalimantan Barat,2026-08-05,2026-09-09
+N0285,Pemkab Kubu Raya,lembaga,5,Kalimantan (umum);Kalimantan Barat,2026-08-07,2026-09-14
+N0286,Polres Kotawaringin Timur,lembaga,5,Kalimantan Tengah,2026-09-01,2026-10-21
+N0287,Pusat Meteorologi Khusus ASEAN,lembaga,5,Kalimantan (umum);Kalimantan Timur,2026-08-12,2026-10-12
+N0288,RKA,lembaga,5,Kalimantan Barat,2026-10-29,2026-10-29
+N0289,Staf Angkatan Darat,tokoh,5,Kalimantan (umum);Kalimantan Tengah,2026-08-24,2026-10-12
+N0290,Staf Angkatan Laut,tokoh,5,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-08-22,2026-10-12
+N0291,TNI Polri,lembaga,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-27,2026-10-13
+N0292,TNI dan,lembaga,5,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-20,2026-10-30
+N0293,TOKOH_2FD0AF,tokoh,5,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-09-03,2026-10-19
+N0294,TOKOH_4BB85A,tokoh,5,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-09-03,2026-10-19
+N0295,TOKOH_6A664B,tokoh,5,Kalimantan Tengah,2026-10-20,2026-10-23
+N0296,TOKOH_9D1A47,tokoh,5,Kalimantan Tengah,2026-10-05,2026-10-22
+N0297,TOKOH_A9B089,tokoh,5,Kalimantan Barat,2026-08-30,2026-09-05
+N0298,TOKOH_C321F0,tokoh,5,Kalimantan Barat,2026-10-29,2026-10-29
+N0299,TOKOH_D0680B,tokoh,5,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-23,2026-10-20
+N0300,TOKOH_DAD30B,tokoh,5,Kalimantan Tengah,2026-08-16,2026-08-19
+N0301,TOKOH_DF489A,tokoh,5,Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-09-01
+N0302,Wakil Wali Kota Palangka Raya,tokoh,5,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-10-23,2026-10-29
+N0303,Yayasan International Animal Rescue Indonesia,lembaga,5,Kalimantan Barat,2026-08-07,2026-09-08
+N0304,ASEAN Specialised Meteorological Centre,lembaga,4,Kalimantan (umum);Kalimantan Timur,2026-10-11,2026-10-16
+N0305,AirNav Indonesia,lembaga,4,Kalimantan Barat;Kalimantan Tengah,2026-08-21,2026-09-20
+N0306,Aparatur,lembaga,4,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-19,2026-09-04
+N0307,BKAD,lembaga,4,Kalimantan Tengah,2026-10-04,2026-10-30
+N0308,BOSF,lembaga,4,Kalimantan (umum);Kalimantan Tengah,2026-09-05,2026-09-14
+N0309,BPBD Kota Samarinda,lembaga,4,Kalimantan Timur,2026-08-31,2026-10-05
+N0310,Badan Amil Zakat Nasional (Baznas) RI,lembaga,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan,2026-09-04,2026-10-27
+N0311,Badan Keuangan dan Aset Daerah (BKAD) Kobar,lembaga,4,Kalimantan Tengah,2026-09-06,2026-10-10
+N0312,Badan Penanggulangan Bencana Daerah (BPBD,lembaga,4,Kalimantan Tengah,2026-08-05,2026-10-26
+N0313,Badan Penanggulangan Bencana Daerah (BPBD) Balikpapan,lembaga,4,Kalimantan Timur,2026-08-25,2026-10-12
+N0314,Badan Penanggulangan Bencana Daerah (BPBD) Kotim,lembaga,4,Kalimantan Tengah;Kalimantan Timur,2026-08-10,2026-09-29
+N0315,Badan Restorasi Gambut dan Mangrove,lembaga,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-10-16
+N0316,Balai Gakkum Kehutanan Wilayah Kalimantan,lembaga,4,Kalimantan Barat,2026-08-20,2026-09-07
+N0317,Balai KSDA Kalbar,lembaga,4,Kalimantan Barat,2026-09-03,2026-09-10
+N0318,Balai Konservasi Sumber Daya Alam (BKSDA) Pos Sampit,lembaga,4,Kalimantan Tengah,2026-08-28,2026-10-29
+N0319,Bandara Internasional Supadio,lembaga,4,Kalimantan Barat,2026-08-21,2026-09-16
+N0320,Bank Indonesia,lembaga,4,Kalimantan Barat;Kalimantan Tengah,2026-08-27,2026-10-13
+N0321,Bareskrim,lembaga,4,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-10-26,2026-10-30
+N0322,Batik Air,lembaga,4,Kalimantan Barat;Kalimantan Tengah,2026-09-05,2026-10-15
+N0323,Bernama,lembaga,4,Kalimantan (umum),2026-08-20,2026-09-14
+N0324,Bidang Laboratorium Forensik,lembaga,4,Kalimantan Selatan,2026-08-28,2026-09-24
+N0325,Borneo Orangutan Survival Foundation,lembaga,4,Kalimantan Tengah,2026-09-02,2026-10-13
+N0326,Bupati Kapuas,tokoh,4,Kalimantan Tengah,2026-08-01,2026-10-13
+N0327,CEO YIARI,lembaga,4,Kalimantan Barat,2026-10-11,2026-10-18
+N0328,COP,lembaga,4,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-23,2026-09-04
+N0329,Citilink,lembaga,4,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-31,2026-10-12
+N0330,DLH,lembaga,4,Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-22,2026-10-17
+N0331,DPD RI,lembaga,4,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-28,2026-10-22
+N0332,DPRD Kalteng,lembaga,4,Kalimantan Tengah,2026-09-21,2026-10-15
+N0333,Damkar,lembaga,4,Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-09-15
+N0334,Deputi Bidang Penanganan Darurat BNPB,tokoh,4,Kalimantan Barat;Kalimantan Selatan,2026-08-01,2026-10-24
+N0335,Dinas Kesehatan (Dinkes) Kobar,lembaga,4,Kalimantan Tengah,2026-08-12,2026-10-13
+N0336,Dinas LHK Kalbar,lembaga,4,Kalimantan Barat,2026-08-14,2026-09-07
+N0337,Dinas Lingkungan Hidup (DLH) Kota Tarakan,lembaga,4,Kalimantan Utara,2026-08-22,2026-09-01
+N0338,Dinas Perhubungan,lembaga,4,Kalimantan Selatan;Kalimantan Tengah,2026-08-21,2026-10-18
+N0339,Dinkes Kota Palangka Raya,lembaga,4,Kalimantan Tengah,2026-08-18,2026-09-25
+N0340,Direktur Operasional YIARI,tokoh,4,Kalimantan Barat,2026-10-11,2026-10-12
+N0341,Direktur Polisi Satwa Korsabhara Baharkam Polri,tokoh,4,Kalimantan (umum);Kalimantan Tengah,2026-10-23,2026-10-25
+N0342,Disdik,lembaga,4,Kalimantan Tengah,2026-08-18,2026-10-26
+N0343,Forecaster BMKG Tarakan,lembaga,4,Kalimantan Timur;Kalimantan Utara,2026-08-24,2026-09-02
+N0344,Founder Conservation Action Network (CAN) Borneo,lembaga,4,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-23,2026-10-19
+N0345,GAPKI,lembaga,4,Kalimantan Barat;Kalimantan Selatan,2026-08-23,2026-10-10
+N0346,General Manager Bandara Internasional Supadio,tokoh,4,Kalimantan Barat,2026-08-21,2026-09-16
+N0347,Geofisika,lembaga,4,Kalimantan Barat;Kalimantan Tengah,2026-08-07,2026-10-23
+N0348,Himpunan Pramuwisata Indonesia (HPI) Kobar,lembaga,4,Kalimantan Tengah;Kalimantan Timur,2026-10-11,2026-10-16
+N0349,Humas Polda Kalbar,lembaga,4,Kalimantan Barat,2026-08-20,2026-10-20
+N0350,III DPRD Kalteng,lembaga,4,Kalimantan Tengah,2026-09-21,2026-10-21
+N0351,IPB University,lembaga,4,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-30,2026-09-26
+N0352,JSDF,lembaga,4,Kalimantan Barat,2026-09-23,2026-10-05
+N0353,Kabid Kedaruratan dan Logistik BPBD Kaltim,tokoh,4,Kalimantan Timur,2026-08-21,2026-08-31
+N0354,Kabid Pengembangan Destinasi Dinas Pariwisata Kotawaringin Barat,tokoh,4,Kalimantan Tengah,2026-08-11,2026-10-13
+N0355,Kapolresta Palangka Raya,lembaga,4,Kalimantan Tengah,2026-08-04,2026-10-27
+N0356,Kapolresta Samarinda,lembaga,4,Kalimantan Timur,2026-08-05,2026-09-18
+N0357,Kasubbid Kesiapsiagaan Bencana BPBD Kalsel,tokoh,4,Kalimantan Selatan,2026-08-21,2026-09-16
+N0358,Kementerian Kesehatan Malaysia,lembaga,4,Kalimantan (umum);Kalimantan Barat,2026-08-20,2026-09-02
+N0359,Kementerian Keuangan,lembaga,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-20,2026-09-03
+N0360,Kementerian PU,lembaga,4,Kalimantan (umum);Kalimantan Selatan;Kalimantan Utara,2026-08-01,2026-09-15
+N0361,Kementerian Pendidikan Dasar dan Menengah,lembaga,4,Kalimantan (umum);Kalimantan Tengah;Kalimantan Utara,2026-08-21,2026-10-26
+N0362,Kementerian Pertahanan RI,lembaga,4,Kalimantan Barat;Kalimantan Selatan,2026-09-06,2026-09-16
+N0363,Kepala BKSDA Kaltim,tokoh,4,Kalimantan Timur,2026-09-02,2026-10-06
+N0364,Kepala BPBD Kota Balikpapan,tokoh,4,Kalimantan Timur,2026-09-11,2026-10-12
+N0365,Kepala BPBD Samarinda,tokoh,4,Kalimantan Timur,2026-08-05,2026-10-05
+N0366,Kepala BPLH,tokoh,4,Kalimantan (umum);Kalimantan Selatan,2026-08-25,2026-09-02
+N0367,Kepala Balai Pengendalian Kebakaran Hutan Wilayah Kalimantan,tokoh,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-21,2026-10-12
+N0368,Kepala Dinas Pemadam Kebakaran dan Penyelamatan Kobar,tokoh,4,Kalimantan Tengah,2026-08-21,2026-10-08
+N0369,Ketua III DPRD Kalteng,tokoh,4,Kalimantan Tengah,2026-09-21,2026-10-21
+N0370,Ketua Pengurus Yayasan BOS,tokoh,4,Kalimantan (umum);Kalimantan Tengah,2026-09-14,2026-10-11
+N0371,Ketua Umum Dewan Pengurus Pusat PKB Iskandar,tokoh,4,Kalimantan (umum);Kalimantan Selatan,2026-10-16,2026-10-25
+N0372,Korem,lembaga,4,Kalimantan Tengah;Kalimantan Timur,2026-08-27,2026-09-11
+N0373,Kotawaringin Barat,lembaga,4,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-10-13
+N0374,MAP,lembaga,4,Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-10-30
+N0375,NAM Air,lembaga,4,Kalimantan Tengah,2026-10-12,2026-10-20
+N0376,OF-UK,lembaga,4,Kalimantan Tengah,2026-09-10,2026-10-11
+N0377,PMI,lembaga,4,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-08,2026-10-24
+N0378,PU,lembaga,4,Kalimantan (umum);Kalimantan Tengah;Kalimantan Utara,2026-08-22,2026-10-17
+N0379,Pangdam XII/Tanjungpura,lembaga,4,Kalimantan Barat,2026-08-23,2026-09-05
+N0380,Pemerintah Jepang,lembaga,4,Kalimantan Barat;Kalimantan Timur,2026-08-29,2026-09-30
+N0381,Pemkab Kapuas,lembaga,4,Kalimantan Tengah,2026-08-31,2026-10-13
+N0382,Pemkab Pulang Pisau,lembaga,4,Kalimantan Tengah,2026-08-03,2026-10-15
+N0383,Pemkot Balikpapan,lembaga,4,Kalimantan Timur,2026-08-25,2026-10-22
+N0384,Pemkot Palangka,lembaga,4,Kalimantan Tengah,2026-08-20,2026-10-23
+N0385,Perdana Menteri Malaysia,lembaga,4,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-10-16
+N0386,Polda Bali,lembaga,4,Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-24,2026-10-27
+N0387,Polda Kaltara,lembaga,4,Kalimantan Utara,2026-08-13,2026-09-07
+N0388,Polisi Kehutanan,lembaga,4,Kalimantan Selatan;Kalimantan Timur,2026-08-21,2026-09-01
+N0389,Polres Barito Selatan,lembaga,4,Kalimantan Tengah,2026-09-01,2026-10-16
+N0390,Polres Barsel,lembaga,4,Kalimantan Tengah,2026-08-29,2026-10-10
+N0391,Polres Kapuas,lembaga,4,Kalimantan Tengah,2026-09-01,2026-10-21
+N0392,Polres Ketapang,lembaga,4,Kalimantan Barat,2026-08-05,2026-09-07
+N0393,Polres Kobar,lembaga,4,Kalimantan Tengah,2026-09-14,2026-10-21
+N0394,Polres Kubu Raya,lembaga,4,Kalimantan Barat,2026-08-21,2026-09-04
+N0395,Polres Lamandau,lembaga,4,Kalimantan Tengah,2026-09-01,2026-10-21
+N0396,Polresta Balikpapan,lembaga,4,Kalimantan Timur,2026-08-28,2026-10-29
+N0397,Prakirawan,lembaga,4,Kalimantan Tengah;Kalimantan Utara,2026-08-15,2026-10-28
+N0398,Sekda Kalteng,tokoh,4,Kalimantan Tengah,2026-10-17,2026-10-29
+N0399,Sekretaris Jenderal Kementerian Pertahanan,tokoh,4,Kalimantan Barat,2026-09-08,2026-09-15
+N0400,TNI AL,lembaga,4,Kalimantan Barat;Kalimantan Selatan;Kalimantan Utara,2026-08-07,2026-09-06
+N0401,TNTP,lembaga,4,Kalimantan Tengah,2026-09-09,2026-10-26
+N0402,TOKOH_1843CC,tokoh,4,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-28,2026-10-13
+N0403,TOKOH_3B04DE,tokoh,4,Kalimantan (umum);Kalimantan Timur,2026-08-21,2026-10-27
+N0404,TOKOH_428980,tokoh,4,Kalimantan Tengah,2026-08-21,2026-10-29
+N0405,TOKOH_4E2DF5,tokoh,4,Kalimantan Tengah;Kalimantan Timur,2026-09-13,2026-10-16
+N0406,TOKOH_549E6D,tokoh,4,Kalimantan Barat,2026-10-29,2026-10-29
+N0407,TOKOH_5B26AE,tokoh,4,Kalimantan Tengah,2026-08-31,2026-09-19
+N0408,TOKOH_60C6D2,tokoh,4,Kalimantan Barat;Kalimantan Selatan,2026-08-05,2026-10-21
+N0409,TOKOH_7E0A61,tokoh,4,Kalimantan Barat;Kalimantan Tengah,2026-09-11,2026-10-29
+N0410,TOKOH_7F2C7D,tokoh,4,Kalimantan Barat;Kalimantan Timur,2026-08-23,2026-09-14
+N0411,TOKOH_865908,tokoh,4,Kalimantan Tengah,2026-08-31,2026-09-19
+N0412,TOKOH_A91FB9,tokoh,4,Kalimantan Timur,2026-08-09,2026-10-03
+N0413,TOKOH_D215DA,tokoh,4,Kalimantan Barat,2026-08-23,2026-09-05
+N0414,TOKOH_D734F8,tokoh,4,Kalimantan Timur,2026-08-05,2026-09-18
+N0415,TOKOH_EE24A8,tokoh,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-21,2026-09-06
+N0416,TOKOH_FC7CC2,tokoh,4,Kalimantan Barat;Kalimantan Tengah,2026-08-20,2026-08-22
+N0417,Universitas Lambung Mangkurat,lembaga,4,Kalimantan Selatan,2026-08-20,2026-09-19
+N0418,Wakapolri,lembaga,4,Kalimantan (umum);Kalimantan Tengah,2026-08-22,2026-09-11
+N0419,Wali Kota Balikpapan,tokoh,4,Kalimantan Timur,2026-08-21,2026-10-22
+N0420,Wana Lestari Jaya,lembaga,4,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-03,2026-10-12
+N0421,YOHK-HPI Kobar,lembaga,4,Kalimantan Tengah;Kalimantan Timur,2026-10-11,2026-10-16
+N0422,Yayasan Orangutan Foundation International,lembaga,4,Kalimantan Tengah,2026-09-27,2026-10-15
+N0423,Yayasan Palung,lembaga,4,Kalimantan Barat,2026-09-10,2026-09-14
+N0424,20detik,lembaga,3,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-10-12,2026-10-30
+N0425,Anggota Komisi VIII DPR RI,tokoh,3,Kalimantan (umum);Kalimantan Timur,2026-08-21,2026-10-16
+N0426,Angkasa Pura Indonesia Bandara Tjilik Riwut,lembaga,3,Kalimantan Tengah,2026-09-20,2026-10-27
+N0427,BIN,lembaga,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Timur,2026-08-22,2026-09-11
+N0428,BKSDA Kalbar Seksi Konservasi Wilayah I Ketapang,lembaga,3,Kalimantan Barat,2026-08-08,2026-08-25
+N0429,BKSDA Kalsel,lembaga,3,Kalimantan Selatan,2026-09-14,2026-09-19
+N0430,BKSDA Kaltim,lembaga,3,Kalimantan Timur,2026-09-03,2026-10-06
+N0431,BKSDA Resort Sampit,lembaga,3,Kalimantan Tengah,2026-08-30,2026-09-28
+N0432,BOS Nyaru Menteng,lembaga,3,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-10-09,2026-10-13
+N0433,BPBD Berau,lembaga,3,Kalimantan Timur,2026-08-12,2026-09-03
+N0434,BPBD Kabupaten Ketapang,lembaga,3,Kalimantan Barat,2026-08-05,2026-08-05
+N0435,BPBD Samarinda,lembaga,3,Kalimantan Timur,2026-08-05,2026-10-27
+N0436,BWS,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-08-21,2026-09-15
+N0437,Babugus Wahana Lestari,lembaga,3,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-09-20,2026-10-12
+N0438,Badan Penanggulangan Bencana Daerah (BPBD) Kota Palangka,lembaga,3,Kalimantan Tengah,2026-08-20,2026-10-23
+N0439,Badan Restorasi Gambut,lembaga,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-10-16
+N0440,Bagus Wahana Lestari,lembaga,3,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-22,2026-09-30
+N0441,Balai Konservasi Sumber Daya Alam (BKSDA) Kaltim,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-09-03,2026-10-18
+N0442,Barisan Pemadam Kebakaran,lembaga,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-05,2026-10-12
+N0443,Batik,lembaga,3,Kalimantan Tengah,2026-10-12,2026-10-20
+N0444,Baznas,lembaga,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan,2026-09-04,2026-10-26
+N0445,Bidang Penanganan Darurat BNPB,lembaga,3,Kalimantan Barat;Kalimantan Selatan,2026-08-01,2026-10-24
+N0446,Bidang Pencegahan BNPB,lembaga,3,Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-23,2026-08-24
+N0447,Bidang Penegakan Hukum Lingkungan Hidup KLH/Badan Pengendalian Lingkungan Hidup,lembaga,3,Kalimantan (umum),2026-08-27,2026-09-02
+N0448,Bidlabfor Polda Kalsel,lembaga,3,Kalimantan Selatan,2026-08-31,2026-09-02
+N0449,Bupati Kubu Raya,tokoh,3,Kalimantan Barat,2026-08-07,2026-09-14
+N0450,Bupati Pulang Pisau,tokoh,3,Kalimantan Tengah,2026-08-05,2026-09-01
+N0451,Camat Mentawa Baru Ketapang,tokoh,3,Kalimantan Barat;Kalimantan Tengah,2026-08-20,2026-08-22
+N0452,DKI Jakarta,lembaga,3,Kalimantan (umum);Kalimantan Tengah,2026-08-25,2026-10-30
+N0453,DPRD Kota Palangka Raya,lembaga,3,Kalimantan Tengah,2026-09-29,2026-10-13
+N0454,Deputi Bidang Modifikasi Cuaca BMKG,tokoh,3,Kalimantan (umum),2026-10-20,2026-10-21
+N0455,Dinas Kesehatan setempat,lembaga,3,Kalimantan Tengah;Kalimantan Timur,2026-08-28,2026-08-31
+N0456,Dinas Lingkungan Hidup (DLH) Kalteng,lembaga,3,Kalimantan Tengah,2026-08-14,2026-09-23
+N0457,Dinas Lingkungan Hidup dan Kehutanan (LHK) Kalbar,lembaga,3,Kalimantan Barat,2026-08-14,2026-08-16
+N0458,Dinas Pekerjaan Umum dan Penataan Ruang (PUPR) Kalsel,lembaga,3,Kalimantan Selatan,2026-08-20,2026-08-26
+N0459,Dinas Pemadam Kebakaran dan Penyelamatan Kobar,lembaga,3,Kalimantan Tengah,2026-08-31,2026-10-08
+N0460,Dinas Pendidikan dan Kebudayaan,lembaga,3,Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-10,2026-09-17
+N0461,Dinas Pendidikan dan Kebudayaan (Disdikbud) Samarinda,lembaga,3,Kalimantan Timur,2026-09-17,2026-10-15
+N0462,Dinas Pendidikan dan Kebudayaan Kobar,lembaga,3,Kalimantan Tengah,2026-08-10,2026-10-08
+N0463,Dinas Sosial Kobar,lembaga,3,Kalimantan Tengah,2026-08-08,2026-09-14
+N0464,Dinkes Kalsel,lembaga,3,Kalimantan Selatan,2026-08-27,2026-10-19
+N0465,Dinkes Kalteng,lembaga,3,Kalimantan Tengah,2026-08-15,2026-09-05
+N0466,Direktorat,lembaga,3,Kalimantan Barat;Kalimantan Selatan,2026-08-24,2026-10-26
+N0467,Direktur Eksekutif WALHI Kalteng,tokoh,3,Kalimantan Tengah,2026-08-06,2026-10-28
+N0468,Direktur Jenderal Perhubungan Udara Kemenhub,tokoh,3,Kalimantan (umum),2026-08-22,2026-09-01
+N0469,Direktur Penindakan Pidana Kehutanan,tokoh,3,Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-10-30
+N0470,Direktur Samapta Polda Kaltara,tokoh,3,Kalimantan Barat;Kalimantan Utara,2026-08-13,2026-08-29
+N0471,Disdik Kalteng,lembaga,3,Kalimantan Tengah,2026-09-01,2026-10-26
+N0472,Disdikbud,lembaga,3,Kalimantan Selatan;Kalimantan Timur,2026-08-20,2026-10-15
+N0473,Disdikbud Kobar,lembaga,3,Kalimantan Tengah,2026-08-21,2026-10-08
+N0474,Disdikbud Samarinda,lembaga,3,Kalimantan Timur,2026-09-17,2026-10-15
+N0475,Dishut Kaltim,lembaga,3,Kalimantan Timur,2026-08-25,2026-08-29
+N0476,Ditlantas Polda Kalteng,lembaga,3,Kalimantan Tengah;Kalimantan Timur,2026-08-23,2026-10-22
+N0477,Ditreskrimsus Polda Kalteng,lembaga,3,Kalimantan Tengah,2026-09-12,2026-10-21
+N0478,Duta Besar Jepang untuk Indonesia,lembaga,3,Kalimantan Barat,2026-09-30,2026-09-30
+N0479,Executive General Manager (EGM) Bandara Tjilik,lembaga,3,Kalimantan Tengah,2026-09-19,2026-09-22
+N0480,Fraksi Hanura,lembaga,3,Kalimantan Barat,2026-09-15,2026-09-15
+N0481,General Manager PT Mohairson Pawan Khatulistiwa,tokoh,3,Kalimantan Barat,2026-08-07,2026-08-08
+N0482,Greenpeace Indonesia,lembaga,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-02,2026-10-17
+N0483,Himpunan Pramuwisata Indonesia,lembaga,3,Kalimantan Tengah,2026-10-12,2026-10-20
+N0484,Humas Polres Kotim,lembaga,3,Kalimantan Barat;Kalimantan Tengah,2026-08-03,2026-10-21
+N0485,ITB,lembaga,3,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-07,2026-09-25
+N0486,Jenderal Kementerian Pertahanan,lembaga,3,Kalimantan Barat,2026-09-08,2026-09-15
+N0487,KPK,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-23,2026-10-16
+N0488,Kabaharkam Polri,lembaga,3,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-09-02,2026-10-23
+N0489,Kabid P2P Dinkes Kalteng,tokoh,3,Kalimantan Tengah,2026-08-28,2026-09-05
+N0490,Kapolsek Pahandut,tokoh,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-09,2026-10-26
+N0491,Karang Taruna,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-20,2026-08-23
+N0492,Kelompok Tani Peduli Api,lembaga,3,Kalimantan Timur,2026-08-27,2026-09-03
+N0493,Kemendikdasmen,lembaga,3,Kalimantan (umum);Kalimantan Tengah,2026-08-21,2026-10-26
+N0494,Kemenhub,lembaga,3,Kalimantan (umum),2026-08-23,2026-10-18
+N0495,Kementerian Dalam Negeri,lembaga,3,Kalimantan Tengah;Kalimantan Timur,2026-09-04,2026-09-23
+N0496,Kementerian Koordinator Bidang Pangan,lembaga,3,Kalimantan Selatan,2026-09-23,2026-10-11
+N0497,Kementerian Luar Negeri (Kemlu) RI,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-08-13,2026-08-22
+N0498,Kepala BPGMN,tokoh,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-10-16,2026-10-21
+N0499,Kepala Balai Dalkarhut,tokoh,3,Kalimantan Timur,2026-09-14,2026-09-15
+N0500,Kepala Balai Gakkum Kehutanan Wilayah Kalimantan,tokoh,3,Kalimantan Barat,2026-08-20,2026-09-07
+N0501,Kepala Bandara Muhammad Muara Teweh,tokoh,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-09-17
+N0502,Kepala Biro Penerangan Masyarakat Divisi Humas Polri,tokoh,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-10-29
+N0503,Kepala DLH Kalteng,tokoh,3,Kalimantan Tengah,2026-08-14,2026-09-23
+N0504,Kepala Dinas LHK Kalbar,tokoh,3,Kalimantan Barat,2026-08-14,2026-08-16
+N0505,Kepala Dinas Pertanian dan Ketahanan Pangan Kalsel,tokoh,3,Kalimantan Selatan,2026-08-19,2026-08-26
+N0506,Kepala Dinkes Kota Pontianak,tokoh,3,Kalimantan Barat,2026-08-25,2026-08-29
+N0507,Kepala Dinkes Samarinda,tokoh,3,Kalimantan Timur,2026-08-27,2026-10-17
+N0508,Kepala Pelaksana BPBD Kabupaten Seruyan,tokoh,3,Kalimantan Tengah,2026-09-15,2026-10-12
+N0509,Kepolisian Negara Republik Indonesia,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-24,2026-10-10
+N0510,Kesatuan Pengelolaan Hutan Produksi,lembaga,3,Kalimantan Tengah;Kalimantan Timur,2026-08-22,2026-09-12
+N0511,Ketua Harian KONI Kobar,tokoh,3,Kalimantan Tengah,2026-08-15,2026-10-28
+N0512,Kodam XXII/Tambun Bungai,lembaga,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-26,2026-09-01
+N0513,Komandan Lanud Iskandar,tokoh,3,Kalimantan Tengah,2026-08-28,2026-09-11
+N0514,Komandan Lanud Sjamsudin Noor,tokoh,3,Kalimantan Selatan,2026-08-27,2026-10-21
+N0515,Komandan Lanud Supadio,tokoh,3,Kalimantan Barat,2026-08-21,2026-09-23
+N0516,Komisi IV DPR,lembaga,3,Kalimantan Barat;Kalimantan Timur,2026-08-18,2026-09-04
+N0517,Komisi VIII DPR RI,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-08-21,2026-10-16
+N0518,Koordinator Bidang Perekonomian,tokoh,3,Kalimantan (umum),2026-08-21,2026-09-02
+N0519,Korbrimob Polri,lembaga,3,Kalimantan Tengah,2026-08-28,2026-10-26
+N0520,Korps Brimob Polri,lembaga,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-09-05
+N0521,Kotim,lembaga,3,Kalimantan Tengah,2026-08-21,2026-10-30
+N0522,Kumai Sentosa,lembaga,3,Kalimantan Tengah,2026-09-09,2026-09-15
+N0523,Lion Group,lembaga,3,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-05,2026-09-24
+N0524,Mahkamah Konstitusi,lembaga,3,Kalimantan Tengah,2026-10-09,2026-10-30
+N0525,Manggala,lembaga,3,Kalimantan Barat,2026-08-05,2026-08-26
+N0526,Menteri Keuangan,tokoh,3,Kalimantan (umum);Kalimantan Timur,2026-08-26,2026-09-03
+N0527,Menteri Luar Negeri Malaysia,tokoh,3,Kalimantan (umum),2026-08-22,2026-10-11
+N0528,Menteri PU,tokoh,3,Kalimantan (umum);Kalimantan Utara,2026-08-22,2026-09-15
+N0529,Menteri Perhubungan,tokoh,3,Kalimantan (umum),2026-08-29,2026-09-17
+N0530,Mohairson Pawan Khatulistiwa,lembaga,3,Kalimantan Barat,2026-08-07,2026-08-20
+N0531,NASA,lembaga,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-22,2026-10-16
+N0532,NEA,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-08-19,2026-10-17
+N0533,NES,lembaga,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-08-25
+N0534,New Straits Times,lembaga,3,Kalimantan (umum),2026-08-22,2026-08-29
+N0535,Otorita,lembaga,3,Kalimantan Timur,2026-09-05,2026-09-09
+N0536,Otorita Ibu Kota Nusantara,lembaga,3,Kalimantan Timur,2026-08-25,2026-08-28
+N0537,PKB,lembaga,3,Kalimantan (umum);Kalimantan Selatan,2026-10-16,2026-10-24
+N0538,PLN,lembaga,3,Kalimantan Barat;Kalimantan Tengah,2026-09-09,2026-10-22
+N0539,PMI Kalbar,lembaga,3,Kalimantan Barat,2026-08-27,2026-10-01
+N0540,PSR,lembaga,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur,2026-08-24,2026-08-25
+N0541,Pangan,lembaga,3,Kalimantan Selatan,2026-08-26,2026-09-23
+N0542,Pelaksana Tugas (Plt) Kepala Dinas Pendidikan Kota Palangka Raya,lembaga,3,Kalimantan Tengah,2026-08-18,2026-10-19
+N0543,Pemerintah (Pemprov) Kaltara,lembaga,3,Kalimantan Utara,2026-08-24,2026-09-10
+N0544,Pemerintah Provinsi,lembaga,3,Kalimantan Tengah,2026-08-20,2026-10-15
+N0545,Pemerintah Singapura,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-10-14
+N0546,Pemerintah kota,lembaga,3,Kalimantan Tengah,2026-09-23,2026-10-23
+N0547,Pemerintah provinsi,lembaga,3,Kalimantan Barat;Kalimantan Tengah,2026-09-01,2026-10-01
+N0548,Pemkab Kotawaringin,lembaga,3,Kalimantan Tengah,2026-08-24,2026-10-14
+N0549,Pemkab Kotawaringin Timur,lembaga,3,Kalimantan Tengah;Kalimantan Timur,2026-08-12,2026-10-15
+N0550,Pemkot (Pemkot) Balikpapan,lembaga,3,Kalimantan Timur,2026-10-12,2026-10-22
+N0551,Pemkot (Pemkot) Samarinda,lembaga,3,Kalimantan Timur,2026-09-09,2026-10-15
+N0552,Pemkot Banjarbaru,lembaga,3,Kalimantan (umum);Kalimantan Selatan,2026-08-04,2026-08-22
+N0553,"Pengawasan, Pengenaan Sanksi Administratif, dan Keperdataan Kehutanan Kemenhut",lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-24,2026-08-25
+N0554,Pertamina Patra Niaga,lembaga,3,Kalimantan Barat;Kalimantan Tengah;Kalimantan Timur;Kalimantan Utara,2026-08-27,2026-09-19
+N0555,"Pimpinan Baznas RI Bidang Pendistribusian, Pendayagunaan, dan Pemberdayaan",lembaga,3,Kalimantan (umum),2026-10-20,2026-10-27
+N0556,Polda NTB,lembaga,3,Kalimantan Tengah,2026-10-16,2026-10-17
+N0557,Polda Riau,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-09-04,2026-10-29
+N0558,Polres Barito Utara,lembaga,3,Kalimantan Tengah,2026-09-01,2026-10-21
+N0559,Polres Katingan,lembaga,3,Kalimantan Tengah,2026-09-01,2026-10-29
+N0560,Polres Kutai Kartanegara,lembaga,3,Kalimantan Timur,2026-08-25,2026-10-29
+N0561,Polsek Kumai,lembaga,3,Kalimantan Tengah,2026-08-23,2026-10-21
+N0562,Prakirawan Cuaca,lembaga,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-03,2026-08-25
+N0563,Prima Multi Buana,lembaga,3,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-22,2026-10-12
+N0564,Pusdalops BPBD Kaltim,lembaga,3,Kalimantan Timur,2026-08-24,2026-09-14
+N0565,Reuters,lembaga,3,Kalimantan (umum);Kalimantan Timur,2026-09-09,2026-10-30
+N0566,Seksi Konservasi Sumber Daya Alam (KSDA) Wilayah II Pangkalan Bun,lembaga,3,Kalimantan Tengah,2026-09-18,2026-10-23
+N0567,Seskab,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-09-02
+N0568,South China Morning Post,lembaga,3,Kalimantan Timur,2026-08-13,2026-09-03
+N0569,TNI AD,lembaga,3,Kalimantan Barat;Kalimantan Utara,2026-08-07,2026-09-01
+N0570,TNI Angkatan Laut,lembaga,3,Kalimantan Selatan;Kalimantan Timur,2026-08-27,2026-09-04
+N0571,TOKOH_157030,tokoh,3,Kalimantan Barat,2026-09-05,2026-10-11
+N0572,TOKOH_1C3CEE,tokoh,3,Kalimantan Barat,2026-10-18,2026-10-19
+N0573,TOKOH_1D436D,tokoh,3,Kalimantan Barat,2026-08-30,2026-09-01
+N0574,TOKOH_1DCF8A,tokoh,3,Kalimantan Barat,2026-10-18,2026-10-19
+N0575,TOKOH_221CD5,tokoh,3,Kalimantan Tengah,2026-08-22,2026-08-30
+N0576,TOKOH_2258B8,tokoh,3,Kalimantan Selatan,2026-08-23,2026-08-24
+N0577,TOKOH_29CFD0,tokoh,3,Kalimantan Barat,2026-10-11,2026-10-11
+N0578,TOKOH_2B352A,tokoh,3,Kalimantan Tengah,2026-09-21,2026-10-14
+N0579,TOKOH_30A15F,tokoh,3,Kalimantan (umum);Kalimantan Tengah,2026-10-12,2026-10-12
+N0580,TOKOH_3344C7,tokoh,3,Kalimantan Tengah,2026-10-09,2026-10-30
+N0581,TOKOH_3B064A,tokoh,3,Kalimantan Tengah,2026-08-14,2026-10-26
+N0582,TOKOH_3B8D5E,tokoh,3,Kalimantan Barat,2026-09-30,2026-09-30
+N0583,TOKOH_3DE8D3,tokoh,3,Kalimantan Tengah,2026-09-30,2026-10-24
+N0584,TOKOH_3DFC9E,tokoh,3,Kalimantan Utara,2026-08-22,2026-09-01
+N0585,TOKOH_42B235,tokoh,3,Kalimantan Barat;Kalimantan Timur,2026-08-22,2026-08-24
+N0586,TOKOH_448988,tokoh,3,Kalimantan (umum);Kalimantan Tengah,2026-10-24,2026-10-25
+N0587,TOKOH_467164,tokoh,3,Kalimantan Tengah,2026-08-07,2026-08-09
+N0588,TOKOH_547BFE,tokoh,3,Kalimantan (umum),2026-08-23,2026-08-24
+N0589,TOKOH_611EF9,tokoh,3,Kalimantan (umum),2026-10-20,2026-10-27
+N0590,TOKOH_62CE94,tokoh,3,Kalimantan Timur;Kalimantan Utara,2026-08-24,2026-08-31
+N0591,TOKOH_673D1D,tokoh,3,Kalimantan (umum);Kalimantan Tengah,2026-10-24,2026-10-25
+N0592,TOKOH_74BE0F,tokoh,3,Kalimantan Selatan,2026-08-23,2026-08-23
+N0593,TOKOH_7516D5,tokoh,3,Kalimantan Tengah,2026-10-09,2026-10-30
+N0594,TOKOH_7554BF,tokoh,3,Kalimantan (umum),2026-08-22,2026-09-01
+N0595,TOKOH_7ED9A9,tokoh,3,Kalimantan Barat;Kalimantan Selatan,2026-08-22,2026-09-07
+N0596,TOKOH_83887B,tokoh,3,Kalimantan Tengah,2026-08-15,2026-09-14
+N0597,TOKOH_8730BE,tokoh,3,Kalimantan Barat,2026-09-15,2026-09-15
+N0598,TOKOH_873D88,tokoh,3,Kalimantan Tengah,2026-10-25,2026-10-26
+N0599,TOKOH_91010A,tokoh,3,Kalimantan (umum);Kalimantan Tengah,2026-10-06,2026-10-23
+N0600,TOKOH_9571D3,tokoh,3,Kalimantan Barat,2026-09-10,2026-09-10
+N0601,TOKOH_99DF98,tokoh,3,Kalimantan Barat;Kalimantan Selatan,2026-09-10,2026-10-20
+N0602,TOKOH_9CF513,tokoh,3,Kalimantan (umum),2026-08-23,2026-08-23
+N0603,TOKOH_A2D192,tokoh,3,Kalimantan Tengah,2026-08-05,2026-09-20
+N0604,TOKOH_B59D24,tokoh,3,Kalimantan Barat,2026-09-10,2026-09-10
+N0605,TOKOH_EBAB13,tokoh,3,Kalimantan Barat,2026-08-28,2026-08-28
+N0606,TOKOH_F0E3BC,tokoh,3,Kalimantan Barat,2026-09-14,2026-10-02
+N0607,Tenaga Ahli Kepala BNPB,lembaga,3,Kalimantan Barat;Kalimantan Selatan;Kalimantan Timur,2026-08-22,2026-09-17
+N0608,Tentara Nasional Indonesia Angkatan Udara,lembaga,3,Kalimantan (umum);Kalimantan Selatan;Kalimantan Timur,2026-08-21,2026-10-29
+N0609,The Straits Times,lembaga,3,Kalimantan Timur,2026-10-12,2026-10-29
+N0610,TransNusa,lembaga,3,Kalimantan (umum);Kalimantan Barat,2026-08-12,2026-08-22
+N0611,Wahana Lingkungan Hidup Indonesia,lembaga,3,Kalimantan (umum);Kalimantan Tengah;Kalimantan Timur,2026-08-29,2026-10-28
+N0612,Wakapolda Kalteng,lembaga,3,Kalimantan Tengah,2026-08-29,2026-10-26
+N0613,Wapres,tokoh,3,Kalimantan (umum);Kalimantan Selatan;Kalimantan Tengah,2026-09-10,2026-09-14
+N0614,XXII/Tambun Bungai,lembaga,3,Kalimantan Selatan;Kalimantan Tengah,2026-08-31,2026-10-23
+N0615,YOHK,lembaga,3,Kalimantan Tengah,2026-10-22,2026-10-25
+N0616,Yayasan Jejak Pulang,lembaga,3,Kalimantan Barat;Kalimantan Timur,2026-09-03,2026-09-08
+N0617,0907/Tarakan,lembaga,2,Kalimantan Utara,2026-08-22,2026-08-26
+N0618,2 Pelopor Pasukan,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-10-26,2026-10-26
+N0619,AER,lembaga,2,Kalimantan Barat,2026-10-04,2026-10-29
+N0620,ASITA,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N0621,ASTINDO,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N0622,Adaro,lembaga,2,Kalimantan Selatan,2026-08-23,2026-08-23
+N0623,Agro Alam Nusantara,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0624,Air Jet,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-09-19,2026-10-23
+N0625,Aliansi Masyarakat Kalteng Melawan,lembaga,2,Kalimantan Tengah,2026-08-31,2026-09-02
+N0626,Anggota DPR RI,tokoh,2,Kalimantan Barat;Kalimantan Tengah,2026-08-23,2026-10-22
+N0627,Asia Palem Lestari,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0628,Asisten I Tata Pemerintahan Kota Balikpapan,lembaga,2,Kalimantan Timur,2026-08-25,2026-08-25
+N0629,Asisten Intelijen Panglima TNI,lembaga,2,Kalimantan (umum),2026-09-02,2026-09-02
+N0630,Asosiasi Travel Agent Indonesia (ASTINDO) Kabupaten Kotawaringin Barat,lembaga,2,Kalimantan Tengah,2026-08-11,2026-08-24
+N0631,Astamaops Polri,lembaga,2,Kalimantan (umum),2026-08-22,2026-08-22
+N0632,BBC,lembaga,2,Kalimantan Tengah,2026-09-04,2026-10-16
+N0633,BEM Nusantara Kalbar,lembaga,2,Kalimantan Barat,2026-09-06,2026-09-07
+N0634,BGA Group,lembaga,2,Kalimantan Tengah,2026-08-06,2026-10-20
+N0635,BKO Kemenhut,lembaga,2,Kalimantan Tengah,2026-10-18,2026-10-19
+N0636,BOSF Nyaru Menteng,lembaga,2,Kalimantan Tengah,2026-09-28,2026-10-12
+N0637,BPB-PK Kalteng,lembaga,2,Kalimantan Tengah,2026-08-04,2026-08-10
+N0638,BPBD Kabupaten Lamandau,lembaga,2,Kalimantan Tengah,2026-08-21,2026-10-03
+N0639,BPBD Kaltara,lembaga,2,Kalimantan Utara,2026-09-02,2026-09-13
+N0640,BPBD Kapuas,lembaga,2,Kalimantan Tengah,2026-09-24,2026-10-13
+N0641,BPBD Ketapang,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-24
+N0642,BPBD Kota Balikpapan,lembaga,2,Kalimantan Timur,2026-10-12,2026-10-12
+N0643,BPBD Kota Banjarbaru,lembaga,2,Kalimantan Selatan,2026-08-01,2026-09-02
+N0644,BPBD Kota Palangka,lembaga,2,Kalimantan Tengah,2026-08-20,2026-10-07
+N0645,BPBD Kota Tarakan,lembaga,2,Kalimantan Utara,2026-08-22,2026-09-01
+N0646,BPBD Kotawaringin Barat,lembaga,2,Kalimantan Tengah,2026-08-10,2026-09-27
+N0647,BPBD Kubu Raya,lembaga,2,Kalimantan Barat,2026-08-14,2026-08-17
+N0648,BPBD Lamandau,lembaga,2,Kalimantan Tengah,2026-08-21,2026-10-03
+N0649,BPBD PPU,lembaga,2,Kalimantan Timur,2026-08-25,2026-08-25
+N0650,BPBD Provinsi,lembaga,2,Kalimantan Tengah,2026-08-05,2026-08-20
+N0651,BPBD kabupaten/kota,lembaga,2,Kalimantan Barat;Kalimantan Timur,2026-08-21,2026-08-22
+N0652,BPK,lembaga,2,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-10-26,2026-10-29
+N0653,BPK Barokah Syamsudin Noor,lembaga,2,Kalimantan Selatan,2026-08-22,2026-08-23
+N0654,BTB,lembaga,2,Kalimantan (umum);Kalimantan Barat;Kalimantan Selatan,2026-09-04,2026-10-20
+N0655,BWL,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-10-21,2026-10-29
+N0656,Badan Amil Zakat Nasional,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-08-06,2026-10-30
+N0657,Badan Intelijen Negara,lembaga,2,Kalimantan (umum),2026-08-24,2026-09-02
+N0658,Badan Logistik Pertahanan Kementerian Pertahanan,lembaga,2,Kalimantan (umum),2026-08-24,2026-09-02
+N0659,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Bulungan,lembaga,2,Kalimantan Utara,2026-09-02,2026-09-06
+N0660,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Ketapang,lembaga,2,Kalimantan Barat,2026-08-05,2026-08-06
+N0661,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Kubu Raya,lembaga,2,Kalimantan Barat,2026-08-06,2026-08-14
+N0662,Badan Penanggulangan Bencana Daerah (BPBD) Kapuas,lembaga,2,Kalimantan Tengah,2026-10-23,2026-10-28
+N0663,Badan Penanggulangan Bencana Daerah (BPBD) Kota Palangka Raya,lembaga,2,Kalimantan Tengah,2026-08-03,2026-10-03
+N0664,Badan Penanggulangan Bencana Daerah (BPBD) Pulang Pisau,lembaga,2,Kalimantan Tengah,2026-08-26,2026-10-15
+N0665,Badan Pengelola Gambut dan Mangrove Nasional,lembaga,2,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-10-21,2026-10-30
+N0666,Badan Reserse Kriminal (Bareskrim) Polri,lembaga,2,Kalimantan Barat,2026-10-29,2026-10-29
+N0667,Baharkam Polri,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-10-23,2026-10-25
+N0668,Balai Konservasi Sumber Daya Alam (BKSDA,lembaga,2,Kalimantan Selatan,2026-09-18,2026-09-19
+N0669,Balai Konservasi Sumber Daya Alam (BKSDA) Kalsel,lembaga,2,Kalimantan Barat;Kalimantan Selatan,2026-09-01,2026-09-14
+N0670,Balai Konservasi Sumber Daya Alam (BKSDA) Resort Sampit,lembaga,2,Kalimantan Tengah,2026-09-03,2026-10-05
+N0671,Balai Penegakan Hukum Kehutanan Wilayah Kalimantan,lembaga,2,Kalimantan Barat,2026-08-24,2026-09-07
+N0672,Balai Pengendalian Kebakaran Hutan Wilayah Kalimantan,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-08-20,2026-10-14
+N0673,Bank Kalbar,lembaga,2,Kalimantan Barat,2026-08-27,2026-08-27
+N0674,Banser,lembaga,2,Kalimantan Tengah,2026-08-06,2026-10-29
+N0675,Barsel,lembaga,2,Kalimantan Tengah,2026-10-16,2026-10-22
+N0676,Basarnas,lembaga,2,Kalimantan (umum);Kalimantan Timur,2026-09-04,2026-10-21
+N0677,Baznas RI,lembaga,2,Kalimantan (umum),2026-10-26,2026-10-27
+N0678,Baznas/Bazis DKI Jakarta,lembaga,2,Kalimantan Tengah,2026-10-30,2026-10-30
+N0679,Bidang Kedaruratan dan Logistik BPBD Kobar,lembaga,2,Kalimantan Tengah,2026-09-19,2026-10-02
+N0680,Bidang Kedaruratan dan Logistik BPBD Kubar,lembaga,2,Kalimantan Timur,2026-08-11,2026-08-20
+N0681,Bidang Laboratorium Forensik (Bidlabfor) Polda Kalsel,lembaga,2,Kalimantan Selatan,2026-08-31,2026-09-07
+N0682,Bidang Pencegahan dan Pengendalian Penyakit Dinas Kesehatan Kobar,lembaga,2,Kalimantan Tengah,2026-10-26,2026-10-27
+N0683,Bidlabfor,lembaga,2,Kalimantan Selatan,2026-09-02,2026-09-04
+N0684,Bina Ovivipari Semesta,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0685,Borneo FC Samarinda,lembaga,2,Kalimantan Timur,2026-08-26,2026-09-17
+N0686,Brigade Karhutla UPT KPH,lembaga,2,Kalimantan Barat,2026-08-21,2026-08-22
+N0687,Brigade Pengendalian Kebakaran Hutan dan Lahan,lembaga,2,Kalimantan Selatan;Kalimantan Utara,2026-08-12,2026-08-21
+N0688,Bumi Pratama Khatulistiwa,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0689,Bupati Bulungan,tokoh,2,Kalimantan Utara,2026-08-21,2026-08-25
+N0690,Bupati Gunung Mas,tokoh,2,Kalimantan Tengah,2026-08-29,2026-10-28
+N0691,CEO Borneo Orangutan Survival Foundation,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-09-14,2026-09-14
+N0692,CEO Yayasan Inisiasi Alam Rehabilitasi Indonesia,lembaga,2,Kalimantan Barat,2026-10-19,2026-10-19
+N0693,CNN,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-08-21,2026-10-16
+N0694,Cipta Tumbuh Berbuah,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0695,Corporate Communications Strategic Lion Group,lembaga,2,Kalimantan Barat,2026-09-05,2026-09-05
+N0696,DLH Kota Balikpapan,lembaga,2,Kalimantan (umum);Kalimantan Timur,2026-10-23,2026-10-29
+N0697,DLH Kota Tarakan,lembaga,2,Kalimantan Utara,2026-08-21,2026-09-01
+N0698,DPD,lembaga,2,Kalimantan (umum);Kalimantan Timur,2026-09-09,2026-10-11
+N0699,DPK Apdesi Kolam,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-15
+N0700,DPP PDIP,lembaga,2,Kalimantan (umum),2026-10-11,2026-10-25
+N0701,DPRD Kalsel,lembaga,2,Kalimantan Selatan,2026-08-20,2026-10-23
+N0702,DPRD Kobar,lembaga,2,Kalimantan Tengah,2026-08-15,2026-10-12
+N0703,DPRD Kotawaringin Barat,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-10-12,2026-10-12
+N0704,Dalam Negeri,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-08-21,2026-10-23
+N0705,Danlanud,lembaga,2,Kalimantan Selatan,2026-08-24,2026-09-06
+N0706,Depot Sampit,lembaga,2,Kalimantan Tengah,2026-09-07,2026-09-08
+N0707,Deputi Bidang Klimatologi BMKG,tokoh,2,Kalimantan (umum);Kalimantan Barat;Kalimantan Tengah,2026-08-24,2026-09-22
+N0708,Dewan Masjid Indonesia (DMI) Kalbar,lembaga,2,Kalimantan Barat,2026-08-29,2026-08-29
+N0709,Dewan Pengurus,lembaga,2,Kalimantan (umum);Kalimantan Selatan,2026-10-16,2026-10-21
+N0710,Dinas Kehutanan (Dishut) Kaltara,lembaga,2,Kalimantan Utara,2026-08-12,2026-09-10
+N0711,Dinas Kehutanan (Dishut) Kaltim,lembaga,2,Kalimantan Timur,2026-08-18,2026-08-28
+N0712,Dinas Kehutanan Kalsel,lembaga,2,Kalimantan Selatan,2026-08-27,2026-10-12
+N0713,Dinas Kesehatan (Dinkes) Kota Palangka,lembaga,2,Kalimantan Tengah,2026-08-21,2026-09-25
+N0714,Dinas Kesehatan Kalbar,lembaga,2,Kalimantan Barat,2026-08-29,2026-09-01
+N0715,Dinas Kesehatan Kota Pontianak,lembaga,2,Kalimantan Barat,2026-08-25,2026-08-28
+N0716,Dinas Kesehatan Kota Samarinda,lembaga,2,Kalimantan Timur,2026-10-15,2026-10-19
+N0717,Dinas Kesehatan Samarinda,lembaga,2,Kalimantan Timur,2026-08-27,2026-10-19
+N0718,Dinas Lingkungan Hidup (DLH) Kobar,lembaga,2,Kalimantan Tengah,2026-10-03,2026-10-10
+N0719,Dinas Lingkungan Hidup Kalbar,lembaga,2,Kalimantan Barat,2026-08-24,2026-08-25
+N0720,Dinas Lingkungan Hidup Pemda Kalbar,lembaga,2,Kalimantan Barat,2026-08-25,2026-08-25
+N0721,Dinas Lingkungan Hidup dan Kehutanan,lembaga,2,Kalimantan Barat,2026-08-22,2026-09-05
+N0722,Dinas Lingkungan Hidup dan Kehutanan Kalbar,lembaga,2,Kalimantan Barat,2026-09-07,2026-10-11
+N0723,Dinas PUPR Kalsel,lembaga,2,Kalimantan Selatan,2026-08-26,2026-08-26
+N0724,Dinas Pariwisata Kobar,lembaga,2,Kalimantan Tengah,2026-08-24,2026-10-07
+N0725,Dinas Pemadam Kebakaran dan Penyelamatan,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-09-07,2026-10-03
+N0726,Dinas Pendidikan Kota Banjarbaru,lembaga,2,Kalimantan Selatan,2026-08-20,2026-08-20
+N0727,Dinas Pendidikan Kota Palangka,lembaga,2,Kalimantan Tengah,2026-10-07,2026-10-26
+N0728,Dinas Pendidikan Kotim,lembaga,2,Kalimantan Tengah,2026-09-23,2026-10-30
+N0729,Dinas Pendidikan dan Kebudayaan (Disdikbud) Kobar,lembaga,2,Kalimantan Tengah,2026-08-21,2026-10-22
+N0730,Dinas Pendidikan dan Kebudayaan (Disdikbud) Kota Balikpapan,lembaga,2,Kalimantan Timur,2026-10-12,2026-10-13
+N0731,Dinas Pendidikan dan Kebudayaan Kalsel,lembaga,2,Kalimantan Selatan,2026-08-20,2026-08-28
+N0732,Dinas Pendidikan dan Kebudayaan Kota Pontianak,lembaga,2,Kalimantan Barat,2026-08-10,2026-08-23
+N0733,Dinas Perhubungan Kota Palangka Raya,lembaga,2,Kalimantan Tengah,2026-08-23,2026-10-18
+N0734,Dinas Pertanian,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-10,2026-10-15
+N0735,Dinas Pertanian dan Ketahanan Pangan,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-19,2026-10-28
+N0736,Dinkes Samarinda,lembaga,2,Kalimantan Timur,2026-08-27,2026-08-29
+N0737,Direktorat Jenderal Perhubungan Udara,lembaga,2,Kalimantan (umum),2026-08-23,2026-08-23
+N0738,Direktorat Lalu Lintas (Ditlantas) Polda Kalteng,lembaga,2,Kalimantan Tengah,2026-10-09,2026-10-22
+N0739,Direktorat Samapta (Ditsamapta) Kepolisian Daerah (Polda) Kaltara,lembaga,2,Kalimantan Utara,2026-08-21,2026-09-06
+N0740,Direktorat Tindak Pidana Tertentu (Tipidter) Bareskrim Polri,lembaga,2,Kalimantan (umum),2026-08-24,2026-08-24
+N0741,Direktur Jenderal Perhubungan Udara,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-08-23,2026-10-12
+N0742,Direktur Konservasi Kawasan Kemenhut,tokoh,2,Kalimantan Tengah,2026-10-18,2026-10-19
+N0743,Direktur Link-AR Borneo,tokoh,2,Kalimantan Barat,2026-09-03,2026-10-19
+N0744,Direktur Pencegahan dan Penanganan Pengaduan Kehutanan Kemenhut,tokoh,2,Kalimantan (umum);Kalimantan Selatan,2026-08-27,2026-08-27
+N0745,Direktur Penyidikan KPK,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-08-23,2026-10-16
+N0746,Direktur Reserse Kriminal Khusus Polda Kalteng,tokoh,2,Kalimantan Tengah,2026-09-17,2026-09-22
+N0747,Direktur Tipidter Bareskrim Polri Jenderal Polisi,tokoh,2,Kalimantan (umum),2026-08-24,2026-08-24
+N0748,Dirgantara Indonesia,lembaga,2,Kalimantan Barat;Kalimantan Timur,2026-08-22,2026-09-12
+N0749,Dirreskrimsus,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-09-10,2026-09-11
+N0750,Dirreskrimsus Polda Kalbar,lembaga,2,Kalimantan Barat,2026-08-24,2026-09-03
+N0751,Dishub Kotim,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-14,2026-10-19
+N0752,Dishut,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-08-25,2026-08-28
+N0753,Dishut Kaltara,lembaga,2,Kalimantan Utara,2026-08-12,2026-09-10
+N0754,Diva Perdana Pesona,lembaga,2,Kalimantan Timur,2026-09-14,2026-09-14
+N0755,Dokter Yayasan BOS Nyaru Menteng,lembaga,2,Kalimantan Tengah,2026-10-09,2026-10-12
+N0756,Dokter hewan,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-09-03,2026-09-03
+N0757,Dominic Asasta Aviasi,lembaga,2,Kalimantan Tengah,2026-09-12,2026-09-20
+N0758,FKBK Kalbar,lembaga,2,Kalimantan Barat,2026-09-06,2026-09-07
+N0759,FNPF,lembaga,2,Kalimantan Tengah,2026-09-10,2026-09-15
+N0760,Fajar Saudara Lestari,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0761,Fomda Kalbar,lembaga,2,Kalimantan Barat,2026-09-06,2026-09-07
+N0762,GAP,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-09-20,2026-10-30
+N0763,Grash Putri Perdana,lembaga,2,Kalimantan Tengah,2026-09-22,2026-09-30
+N0764,Guru,lembaga,2,Kalimantan Tengah,2026-09-14,2026-09-15
+N0765,Hasil Kalimantan Jaya,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-10-21,2026-10-21
+N0766,Head of Orangutan Care Jejak Pulang,lembaga,2,Kalimantan Timur,2026-09-02,2026-09-03
+N0767,Himpunan Klotok Wisata Kumai,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N0768,Himpunan Pariwisata Indonesia,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N0769,Hotama Technologies,lembaga,2,Kalimantan Barat,2026-08-27,2026-08-27
+N0770,Humas Polda Kalsel,lembaga,2,Kalimantan Selatan,2026-08-21,2026-09-18
+N0771,Humas Polda Kaltim,lembaga,2,Kalimantan Timur,2026-09-08,2026-09-11
+N0772,Hutan Produksi Lestari,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-10-21,2026-10-21
+N0773,I DPRD Kobar,lembaga,2,Kalimantan Tengah,2026-09-23,2026-10-12
+N0774,InJourney Airports,lembaga,2,Kalimantan Barat,2026-09-05,2026-09-05
+N0775,Inisiator Borneo Kind,lembaga,2,Kalimantan Timur,2026-10-31,2026-10-31
+N0776,Inspektorat Daerah,lembaga,2,Kalimantan Tengah,2026-09-24,2026-10-09
+N0777,Isenmulang Kalteng FC,lembaga,2,Kalimantan Tengah,2026-09-12,2026-10-19
+N0778,Jasa Marga,lembaga,2,Kalimantan Timur,2026-08-23,2026-09-09
+N0779,Juru Bicara Kemlu RI,tokoh,2,Kalimantan (umum),2026-08-22,2026-08-27
+N0780,KPH Ketapang,lembaga,2,Kalimantan Barat,2026-09-08,2026-09-09
+N0781,KSAL,lembaga,2,Kalimantan (umum);Kalimantan Selatan,2026-08-22,2026-08-22
+N0782,KSOP,lembaga,2,Kalimantan Tengah,2026-08-06,2026-10-19
+N0783,Kabid Humas Polda Kalsel,tokoh,2,Kalimantan Selatan,2026-08-21,2026-09-18
+N0784,Kabid SMP,tokoh,2,Kalimantan Tengah,2026-08-18,2026-08-18
+N0785,Kadinkes Kota Palangka Raya,lembaga,2,Kalimantan Tengah,2026-08-18,2026-08-18
+N0786,Kalteng Seksi KSDA Wilayah II,lembaga,2,Kalimantan Tengah,2026-10-24,2026-10-24
+N0787,Kanit Patroli Samapta Polresta Palangka Raya,lembaga,2,Kalimantan Tengah,2026-10-19,2026-10-21
+N0788,Kantor,lembaga,2,Kalimantan Tengah,2026-08-31,2026-10-02
+N0789,Kanwil Kementerian Agama Kalbar,lembaga,2,Kalimantan Barat,2026-08-29,2026-08-29
+N0790,Kapolda Metro Jaya,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-09-02,2026-10-29
+N0791,Kapolres Berau,tokoh,2,Kalimantan Timur,2026-08-21,2026-08-22
+N0792,Kapolres Katingan,tokoh,2,Kalimantan Tengah,2026-09-28,2026-10-29
+N0793,Kapolres Kubu Raya,tokoh,2,Kalimantan Barat,2026-08-29,2026-09-04
+N0794,Kapolres Pulang Pisau,tokoh,2,Kalimantan Tengah,2026-08-10,2026-08-11
+N0795,Kapolresta Banjarmasin,lembaga,2,Kalimantan Selatan,2026-08-19,2026-08-19
+N0796,Kapolresta Pontianak,lembaga,2,Kalimantan Barat,2026-09-17,2026-10-14
+N0797,Kapolri Komisaris Jenderal Polisi,tokoh,2,Kalimantan (umum);Kalimantan Tengah,2026-08-22,2026-09-11
+N0798,Kapolsek Samarinda Ulu,tokoh,2,Kalimantan Timur,2026-10-14,2026-10-15
+N0799,Kasi Humas Polres Kotim,tokoh,2,Kalimantan Barat;Kalimantan Tengah,2026-08-03,2026-10-21
+N0800,Kasubbid Narkoba Bidlabfor Polda Kalsel,tokoh,2,Kalimantan Selatan,2026-08-31,2026-09-02
+N0801,Kayong,lembaga,2,Kalimantan (umum),2026-08-22,2026-08-22
+N0802,Kejaksaan Agung,lembaga,2,Kalimantan Barat,2026-08-25,2026-08-25
+N0803,Kejari,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-09-16,2026-10-30
+N0804,Kemenhan,lembaga,2,Kalimantan Barat;Kalimantan Selatan,2026-08-26,2026-09-12
+N0805,Kemenko Pangan,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-12,2026-10-15
+N0806,Kementerian Kesehatan (Kemenkes) RI,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-08-28,2026-10-19
+N0807,Kementerian Koordinator Bidang Politik dan Keamanan,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-09-07,2026-09-29
+N0808,Kementerian Luar Negeri,lembaga,2,Kalimantan (umum);Kalimantan Timur,2026-08-13,2026-08-27
+N0809,Kementerian Pertahanan Jepang,lembaga,2,Kalimantan (umum);Kalimantan Timur,2026-08-29,2026-08-29
+N0810,Kemhan,lembaga,2,Kalimantan Selatan,2026-09-12,2026-09-17
+N0811,Kepala BGN,tokoh,2,Kalimantan (umum),2026-08-22,2026-08-27
+N0812,Kepala BIN,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-08-24
+N0813,Kepala BKSDA Kalsel,tokoh,2,Kalimantan Selatan,2026-09-14,2026-09-18
+N0814,Kepala BPBD Barito Selatan,tokoh,2,Kalimantan Tengah,2026-10-17,2026-10-22
+N0815,Kepala BPBD Kabupaten Lamandau,tokoh,2,Kalimantan Tengah,2026-08-21,2026-10-03
+N0816,Kepala Badan Intelijen Negara,tokoh,2,Kalimantan (umum),2026-08-24,2026-09-02
+N0817,Kepala Balai Taman Nasional Gunung Palung,tokoh,2,Kalimantan Barat,2026-08-25,2026-08-31
+N0818,Kepala Bandara Muhammad Muara Teweh Muhammad,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-08-20
+N0819,Kepala Bidang Hubungan Masyarakat Polda Kaltim,tokoh,2,Kalimantan Timur,2026-08-31,2026-09-08
+N0820,Kepala Bidang Pencegahan dan Kesiapsiagaan BPBD Kota Palangka Raya,tokoh,2,Kalimantan Tengah,2026-08-22,2026-09-17
+N0821,Kepala Daops Manggala Agni Kalimantan X/Ketapang,tokoh,2,Kalimantan Barat,2026-08-21,2026-08-21
+N0822,Kepala Dinas PUPR Kalsel,tokoh,2,Kalimantan Selatan,2026-08-26,2026-08-26
+N0823,Kepala Dinas Pendidikan Kotim,tokoh,2,Kalimantan Tengah,2026-09-23,2026-10-30
+N0824,Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Lamandau,tokoh,2,Kalimantan Tengah,2026-09-24,2026-09-28
+N0825,Kepala Dishub Kotim,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-14,2026-10-19
+N0826,Kepala Dishut Kalsel,tokoh,2,Kalimantan Selatan,2026-08-19,2026-08-27
+N0827,Kepala Inspektorat Kobar,tokoh,2,Kalimantan Tengah,2026-10-09,2026-10-10
+N0828,Kepala SRT 9 Banjarbaru,tokoh,2,Kalimantan Selatan,2026-09-10,2026-09-10
+N0829,Kepala Seksi Penetapan Hak dan Pendaftaran Kantor Pertanahan Kota Pontianak,tokoh,2,Kalimantan Barat;Kalimantan Selatan,2026-09-10,2026-09-17
+N0830,Kepala Stasiun Klimatologi Kelas I BMKG Kalsel,tokoh,2,Kalimantan Selatan,2026-08-19,2026-08-28
+N0831,Kepala Subbagian Tata Usaha BKSDA Kalbar,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-09-01,2026-09-02
+N0832,Kepolisian Daerah Kalsel,lembaga,2,Kalimantan Selatan,2026-08-23,2026-08-28
+N0833,Kesehatan,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-27,2026-10-23
+N0834,Ketua DPP PDIP,tokoh,2,Kalimantan (umum),2026-10-11,2026-10-25
+N0835,Ketua DPRD Kotim,tokoh,2,Kalimantan Tengah,2026-08-26,2026-10-15
+N0836,Ketua DPRD Palangka Raya,tokoh,2,Kalimantan Tengah,2026-10-13,2026-10-15
+N0837,Ketua GAPKI Pusat,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-25,2026-10-15
+N0838,Ketua I DPRD Kobar,tokoh,2,Kalimantan Tengah,2026-09-23,2026-10-12
+N0839,Ketua Komisi I DPR,tokoh,2,Kalimantan (umum),2026-08-22,2026-08-27
+N0840,Ketua Komisi IV DPR,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-09-04,2026-10-17
+N0841,Ketua Komisi IX DPR,tokoh,2,Kalimantan Barat,2026-08-30,2026-09-01
+N0842,Ketua Komnas HAM,tokoh,2,Kalimantan (umum),2026-09-03,2026-10-21
+N0843,Kodam XII/Tanjungpura,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0844,Komandan Korem 091/ASN,tokoh,2,Kalimantan Timur,2026-08-29,2026-08-29
+N0845,Komandan Satuan Brimob Polda Kaltara,tokoh,2,Kalimantan Utara,2026-09-13,2026-10-16
+N0846,Komisi IX DPR,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-08-28,2026-09-01
+N0847,Komisi IX DPR RI,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-08-28,2026-08-30
+N0848,Komisi Nasional Hak Asasi Manusia,lembaga,2,Kalimantan (umum),2026-09-03,2026-10-21
+N0849,Komnas HAM,lembaga,2,Kalimantan (umum),2026-09-03,2026-10-21
+N0850,Konstitusi,lembaga,2,Kalimantan Tengah,2026-10-09,2026-10-29
+N0851,Konsul Jenderal Republik Indonesia,lembaga,2,Kalimantan Barat,2026-08-22,2026-08-23
+N0852,Koordinasi Pimpinan Daerah,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-09-10,2026-09-11
+N0853,Koordinator Pencegahan dan Inovasi Manggala Agni Daops Kalimantan X/Ketapang,tokoh,2,Kalimantan Barat,2026-08-21,2026-08-21
+N0854,Koordinator SAR Ketapang,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-08-05,2026-10-17
+N0855,Koramil Delta Pawan,lembaga,2,Kalimantan Barat,2026-09-07,2026-09-07
+N0856,Korbrimob,lembaga,2,Kalimantan Tengah,2026-09-04,2026-10-26
+N0857,Korea Selatan,lembaga,2,Kalimantan Barat,2026-10-29,2026-10-29
+N0858,Korwas PPNS Polri,lembaga,2,Kalimantan Barat,2026-08-25,2026-08-25
+N0859,LPHD Padu Banjar,lembaga,2,Kalimantan Barat,2026-09-14,2026-09-14
+N0860,Lalu Lintas Polda Kalteng,lembaga,2,Kalimantan Tengah,2026-10-08,2026-10-09
+N0861,Lembaga Pengelola Hutan Desa (LPHD) Penjalaan,lembaga,2,Kalimantan Barat,2026-09-14,2026-09-14
+N0862,Lingkungan Hidup,lembaga,2,Kalimantan Barat;Kalimantan Timur,2026-08-21,2026-08-25
+N0863,Lion Air,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-09-19,2026-10-23
+N0864,Logistik dan Kedaruratan BPBD Kobar,lembaga,2,Kalimantan Tengah,2026-08-25,2026-09-07
+N0865,Majelis Ulama Indonesia (MUI) Kalbar,lembaga,2,Kalimantan Barat,2026-08-29,2026-08-29
+N0866,Malay Mail,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-08-20,2026-10-16
+N0867,Masyarakat Mitra Polisi Kehutanan,lembaga,2,Kalimantan Timur,2026-08-18,2026-08-25
+N0868,Masyarakat Peduli Api (MPA,lembaga,2,Kalimantan Tengah,2026-10-18,2026-10-20
+N0869,Masyarakat Peduli Api (MPA) Desa,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-10-04,2026-10-14
+N0870,Masyarakat Peduli Bencana,lembaga,2,Kalimantan Selatan,2026-08-23,2026-08-23
+N0871,Mendikdasmen,lembaga,2,Kalimantan (umum),2026-08-22,2026-10-27
+N0872,Menlu Malaysia,lembaga,2,Kalimantan (umum),2026-10-11,2026-10-11
+N0873,Menlu RI,lembaga,2,Kalimantan (umum),2026-10-11,2026-10-27
+N0874,Menlu Singapura,lembaga,2,Kalimantan (umum),2026-10-27,2026-10-28
+N0875,Menteri Investasi dan Hilirisasi/Kepala BKPM,tokoh,2,Kalimantan (umum),2026-09-02,2026-10-27
+N0876,Menteri Luar Negeri RI,tokoh,2,Kalimantan (umum),2026-10-27,2026-10-28
+N0877,Menteri Pendidikan,tokoh,2,Kalimantan (umum);Kalimantan Timur,2026-10-12,2026-10-12
+N0878,Mopakha,lembaga,2,Kalimantan Barat,2026-08-07,2026-08-08
+N0879,Narkoba Bidlabfor Polda Kalsel,lembaga,2,Kalimantan Selatan,2026-08-31,2026-09-02
+N0880,Nasional,lembaga,2,Kalimantan Barat;Kalimantan Selatan,2026-08-23,2026-10-30
+N0881,P T Angkasa Pura Indonesia,lembaga,2,Kalimantan Barat,2026-09-05,2026-09-05
+N0882,PM Malaysia,lembaga,2,Kalimantan (umum),2026-10-11,2026-10-11
+N0883,Palang Merah Indonesia (PMI) Kalbar,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-08-26,2026-10-01
+N0884,Pangdam Kalteng Kodam XXII/Tambun Bungai,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-15
+N0885,Pelaksana Harian (Plh) Kabid Kedaruratan dan Logistik BPBD Kaltim,lembaga,2,Kalimantan Timur,2026-08-21,2026-08-24
+N0886,Pemerintah (Pemprov) Kalteng,lembaga,2,Kalimantan Tengah,2026-08-12,2026-10-07
+N0887,Pemerintah Daerah,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-08-22,2026-08-23
+N0888,Pemerintah Kota,lembaga,2,Kalimantan Tengah,2026-08-18,2026-08-27
+N0889,Pemerintah Republik Indonesia,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-08-29,2026-09-23
+N0890,Pemkab (Pemkab) Berau,lembaga,2,Kalimantan Timur,2026-08-25,2026-09-18
+N0891,Pemkab (Pemkab) Bulungan,lembaga,2,Kalimantan Utara,2026-08-21,2026-08-25
+N0892,Pemkab Barito Timur,lembaga,2,Kalimantan Tengah,2026-10-02,2026-10-16
+N0893,Pemkab Bulungan,lembaga,2,Kalimantan Utara,2026-08-25,2026-09-02
+N0894,Pemkot Singkawang,lembaga,2,Kalimantan Barat,2026-09-18,2026-09-20
+N0895,Pemprov DKI Jakarta,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-08-22,2026-10-18
+N0896,Penanganan Karhutla BPBD Kota Tarakan,lembaga,2,Kalimantan Utara,2026-08-23,2026-09-01
+N0897,Pendiri,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-10-10,2026-10-20
+N0898,Pengurus Yayasan BOS,lembaga,2,Kalimantan Tengah,2026-10-09,2026-10-11
+N0899,Penyidik Subdit Tipidter Ditreskrimsus Polda Kaltara,lembaga,2,Kalimantan Utara,2026-09-07,2026-10-16
+N0900,Perdana Menteri (PM) Malaysia,lembaga,2,Kalimantan (umum),2026-10-11,2026-10-11
+N0901,Persatuan Speed Kumai,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N0902,Pokdarwis,lembaga,2,Kalimantan Tengah,2026-09-10,2026-09-15
+N0903,Polda Jambi,lembaga,2,Kalimantan (umum),2026-09-04,2026-09-04
+N0904,Polda Nusa Tenggara Barat,lembaga,2,Kalimantan Tengah,2026-10-17,2026-10-17
+N0905,Polda Sumatera Selatan,lembaga,2,Kalimantan (umum);Kalimantan Barat,2026-09-04,2026-10-29
+N0906,Polda Sumsel,lembaga,2,Kalimantan (umum),2026-09-04,2026-09-04
+N0907,Politikus Partai Demokrat,lembaga,2,Kalimantan Tengah,2026-10-08,2026-10-21
+N0908,Polres Banjarbaru,lembaga,2,Kalimantan Selatan,2026-08-28,2026-09-02
+N0909,Polres Gunung Mas,lembaga,2,Kalimantan Tengah,2026-09-01,2026-10-21
+N0910,Polres Hulu Sungai Selatan,lembaga,2,Kalimantan Selatan,2026-08-28,2026-10-27
+N0911,Polres Kotawaringin Barat,lembaga,2,Kalimantan Tengah,2026-08-14,2026-09-01
+N0912,Polres Kutai Barat,lembaga,2,Kalimantan Timur,2026-08-31,2026-10-29
+N0913,Polres Kutai Timur,lembaga,2,Kalimantan Timur,2026-08-31,2026-10-29
+N0914,Polres Mempawah,lembaga,2,Kalimantan Barat,2026-09-21,2026-09-22
+N0915,Polres Paser,lembaga,2,Kalimantan Timur,2026-08-31,2026-10-29
+N0916,Polres Tabalong,lembaga,2,Kalimantan Selatan,2026-08-28,2026-10-27
+N0917,Polresta,lembaga,2,Kalimantan Tengah,2026-09-27,2026-09-30
+N0918,Polresta Banjarmasin,lembaga,2,Kalimantan Selatan,2026-08-19,2026-10-27
+N0919,Polresta Pontianak,lembaga,2,Kalimantan Barat,2026-09-17,2026-10-14
+N0920,"Polri,”",lembaga,2,Kalimantan Selatan,2026-08-22,2026-08-24
+N0921,Polsek Kendawangan,lembaga,2,Kalimantan Barat,2026-08-21,2026-09-07
+N0922,Polsek Kolam,lembaga,2,Kalimantan Tengah,2026-10-04,2026-10-11
+N0923,Polsek Muara Pawan,lembaga,2,Kalimantan Barat,2026-09-07,2026-09-07
+N0924,Polsek Pahandut,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-09,2026-10-26
+N0925,Polsek Tarakan Timur,lembaga,2,Kalimantan Utara,2026-08-22,2026-08-24
+N0926,Posko Karhutla,lembaga,2,Kalimantan Tengah,2026-09-06,2026-09-18
+N0927,Pray for Kalimantan,lembaga,2,Kalimantan Barat,2026-10-01,2026-10-02
+N0928,Puji Sempurna Raharja,lembaga,2,Kalimantan Timur,2026-09-14,2026-09-14
+N0929,Pusat Data dan Informasi (Kapusdatin) BNPB,lembaga,2,Kalimantan (umum),2026-08-23,2026-08-24
+N0930,Pusat Federasi Organisasi Mahasiswa Daerah (Fomda) Kalbar,lembaga,2,Kalimantan Barat,2026-09-04,2026-09-04
+N0931,Pusdalops PB Kalteng,lembaga,2,Kalimantan Tengah,2026-08-01,2026-09-14
+N0932,Puspa Warna Cemerlang,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-10-21,2026-10-21
+N0933,Rektor IAIN Pontianak,lembaga,2,Kalimantan Barat,2026-08-29,2026-08-29
+N0934,Resimen,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-10-26,2026-10-26
+N0935,Reskrim Polresta Palangka Raya,lembaga,2,Kalimantan Tengah,2026-08-22,2026-08-22
+N0936,SAM,lembaga,2,Kalimantan Barat;Kalimantan Selatan,2026-10-18,2026-10-29
+N0937,Sales,lembaga,2,Kalimantan Tengah,2026-09-07,2026-09-08
+N0938,Samapta (Dirsamapta) Polda Kaltara,lembaga,2,Kalimantan Utara,2026-08-21,2026-09-06
+N0939,Satbrimob,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-08-28,2026-09-11
+N0940,Satbrimob Polda Kaltara,lembaga,2,Kalimantan Utara,2026-09-06,2026-09-13
+N0941,Satuan Pelayanan (Kasatpel) Bandara Singkawang,lembaga,2,Kalimantan Barat,2026-08-12,2026-10-07
+N0942,Satuan Pelayanan Pemenuhan Gizi,lembaga,2,Kalimantan (umum),2026-08-22,2026-08-27
+N0943,Sekda Kapuas,tokoh,2,Kalimantan Tengah,2026-09-15,2026-09-24
+N0944,Sekda Malinau,tokoh,2,Kalimantan Utara,2026-09-01,2026-10-16
+N0945,Sekretaris Daerah Barito Timur,tokoh,2,Kalimantan Tengah,2026-10-02,2026-10-16
+N0946,Sekretaris Daerah Kota Banjarbaru,tokoh,2,Kalimantan Selatan,2026-08-04,2026-08-21
+N0947,Sekretaris Daerah Kota Palangka Raya,tokoh,2,Kalimantan Tengah,2026-09-23,2026-09-30
+N0948,Sekretaris Dinas Kesehatan Kotim,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-10,2026-08-22
+N0949,Sekretaris Utama BMKG,tokoh,2,Kalimantan (umum);Kalimantan Timur,2026-10-23,2026-10-29
+N0950,Sinergi Hutan Sejati,lembaga,2,Kalimantan (umum);Kalimantan Tengah,2026-10-21,2026-10-21
+N0951,Sintang Raya,lembaga,2,Kalimantan Barat,2026-08-23,2026-08-25
+N0952,Staf SKW I Ketapang BKSDA Kalbar,tokoh,2,Kalimantan Barat,2026-08-30,2026-08-31
+N0953,Subdit Tipidter Ditreskrimsus Polda Kaltara,lembaga,2,Kalimantan Utara,2026-09-07,2026-09-07
+N0954,TOKOH_015D01,tokoh,2,Kalimantan Barat,2026-09-05,2026-09-05
+N0955,TOKOH_05C87F,tokoh,2,Kalimantan (umum),2026-08-22,2026-08-22
+N0956,TOKOH_068436,tokoh,2,Kalimantan Barat,2026-10-11,2026-10-11
+N0957,TOKOH_06DBF7,tokoh,2,Kalimantan Selatan,2026-08-21,2026-08-25
+N0958,TOKOH_098163,tokoh,2,Kalimantan (umum),2026-08-23,2026-08-23
+N0959,TOKOH_09ED1B,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-21,2026-10-29
+N0960,TOKOH_0A1794,tokoh,2,Kalimantan Selatan;Kalimantan Timur,2026-08-22,2026-08-31
+N0961,TOKOH_0BDCEB,tokoh,2,Kalimantan Selatan,2026-08-22,2026-08-22
+N0962,TOKOH_0C6328,tokoh,2,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-01,2026-10-06
+N0963,TOKOH_0C8E9E,tokoh,2,Kalimantan Timur,2026-10-08,2026-10-15
+N0964,TOKOH_0D82A5,tokoh,2,Kalimantan Barat;Kalimantan Tengah,2026-08-19,2026-08-20
+N0965,TOKOH_0E9D51,tokoh,2,Kalimantan Tengah,2026-08-27,2026-09-18
+N0966,TOKOH_0F4843,tokoh,2,Kalimantan Timur,2026-08-13,2026-08-14
+N0967,TOKOH_0FC417,tokoh,2,Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-27,2026-10-28
+N0968,TOKOH_1229E1,tokoh,2,Kalimantan Utara,2026-08-21,2026-09-06
+N0969,TOKOH_125963,tokoh,2,Kalimantan Timur,2026-09-05,2026-09-06
+N0970,TOKOH_148447,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-12,2026-10-15
+N0971,TOKOH_16B3D6,tokoh,2,Kalimantan Tengah,2026-08-28,2026-09-19
+N0972,TOKOH_16D22C,tokoh,2,Kalimantan Barat,2026-09-24,2026-09-25
+N0973,TOKOH_17701A,tokoh,2,Kalimantan Selatan;Kalimantan Timur,2026-08-28,2026-09-18
+N0974,TOKOH_18D55E,tokoh,2,Kalimantan Timur,2026-08-25,2026-09-01
+N0975,TOKOH_196DE5,tokoh,2,Kalimantan Tengah,2026-08-18,2026-10-28
+N0976,TOKOH_1C7193,tokoh,2,Kalimantan Barat;Kalimantan Tengah,2026-08-05,2026-09-03
+N0977,TOKOH_1D28A8,tokoh,2,Kalimantan Tengah,2026-10-24,2026-10-24
+N0978,TOKOH_20DF80,tokoh,2,Kalimantan Tengah,2026-09-10,2026-09-11
+N0979,TOKOH_21EBE6,tokoh,2,Kalimantan Tengah,2026-09-24,2026-10-10
+N0980,TOKOH_23555D,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-09-10,2026-09-11
+N0981,TOKOH_2513AC,tokoh,2,Kalimantan Selatan,2026-08-22,2026-08-23
+N0982,TOKOH_2BA759,tokoh,2,Kalimantan Barat,2026-10-18,2026-10-19
+N0983,TOKOH_2C509E,tokoh,2,Kalimantan Tengah,2026-09-14,2026-09-15
+N0984,TOKOH_2E7EDC,tokoh,2,Kalimantan Timur,2026-09-08,2026-10-31
+N0985,TOKOH_2F07E9,tokoh,2,Kalimantan Timur,2026-10-29,2026-10-29
+N0986,TOKOH_30FFF5,tokoh,2,Kalimantan Barat,2026-08-07,2026-08-31
+N0987,TOKOH_33E6D5,tokoh,2,Kalimantan Selatan,2026-09-29,2026-10-08
+N0988,TOKOH_33EC70,tokoh,2,Kalimantan Tengah,2026-08-22,2026-08-22
+N0989,TOKOH_33F8A8,tokoh,2,Kalimantan Tengah,2026-08-27,2026-08-30
+N0990,TOKOH_37388C,tokoh,2,Kalimantan Tengah,2026-08-17,2026-08-17
+N0991,TOKOH_37E24F,tokoh,2,Kalimantan Tengah,2026-10-15,2026-10-15
+N0992,TOKOH_3B7375,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-28,2026-10-05
+N0993,TOKOH_3CB118,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-19,2026-09-25
+N0994,TOKOH_3F9597,tokoh,2,Kalimantan Timur,2026-10-31,2026-10-31
+N0995,TOKOH_45CC0C,tokoh,2,Kalimantan Selatan,2026-08-23,2026-08-23
+N0996,TOKOH_494E2A,tokoh,2,Kalimantan Tengah;Kalimantan Timur,2026-08-23,2026-08-30
+N0997,TOKOH_495623,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-19,2026-09-10
+N0998,TOKOH_495BBE,tokoh,2,Kalimantan Utara,2026-09-07,2026-10-16
+N0999,TOKOH_4C25DA,tokoh,2,Kalimantan (umum);Kalimantan Tengah,2026-09-18,2026-10-16
+N1000,TOKOH_500CC0,tokoh,2,Kalimantan Tengah,2026-09-18,2026-09-19
+N1001,TOKOH_528391,tokoh,2,Kalimantan Selatan,2026-08-20,2026-10-13
+N1002,TOKOH_52B3B0,tokoh,2,Kalimantan Timur,2026-10-17,2026-10-17
+N1003,TOKOH_535813,tokoh,2,Kalimantan Tengah,2026-10-20,2026-10-21
+N1004,TOKOH_56543D,tokoh,2,Kalimantan Selatan,2026-08-20,2026-08-20
+N1005,TOKOH_582AE9,tokoh,2,Kalimantan Tengah,2026-08-08,2026-10-22
+N1006,TOKOH_5AE2BA,tokoh,2,Kalimantan (umum),2026-09-04,2026-09-04
+N1007,TOKOH_5DAF40,tokoh,2,Kalimantan Tengah,2026-10-17,2026-10-17
+N1008,TOKOH_629E73,tokoh,2,Kalimantan Tengah,2026-10-02,2026-10-27
+N1009,TOKOH_62E00F,tokoh,2,Kalimantan (umum);Kalimantan Timur,2026-09-07,2026-09-11
+N1010,TOKOH_64C03B,tokoh,2,Kalimantan Timur,2026-08-21,2026-10-14
+N1011,TOKOH_6542FA,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-14,2026-10-30
+N1012,TOKOH_65EB86,tokoh,2,Kalimantan Selatan,2026-08-19,2026-08-19
+N1013,TOKOH_666278,tokoh,2,Kalimantan (umum),2026-09-02,2026-09-02
+N1014,TOKOH_67B1F1,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-01,2026-08-01
+N1015,TOKOH_6F1A4A,tokoh,2,Kalimantan Barat;Kalimantan Tengah,2026-09-03,2026-10-15
+N1016,TOKOH_6F9F4F,tokoh,2,Kalimantan Tengah,2026-10-08,2026-10-09
+N1017,TOKOH_72EF97,tokoh,2,Kalimantan (umum);Kalimantan Tengah,2026-10-23,2026-10-25
+N1018,TOKOH_742F7C,tokoh,2,Kalimantan Barat,2026-09-01,2026-09-24
+N1019,TOKOH_767F4C,tokoh,2,Kalimantan Barat,2026-09-15,2026-09-15
+N1020,TOKOH_7A8CE0,tokoh,2,Kalimantan Timur,2026-10-17,2026-10-19
+N1021,TOKOH_7C5043,tokoh,2,Kalimantan Timur,2026-10-04,2026-10-12
+N1022,TOKOH_84940A,tokoh,2,Kalimantan Tengah;Kalimantan Timur,2026-10-13,2026-10-16
+N1023,TOKOH_883236,tokoh,2,Kalimantan Timur,2026-08-11,2026-08-20
+N1024,TOKOH_884A6A,tokoh,2,Kalimantan Tengah,2026-09-07,2026-09-08
+N1025,TOKOH_8B0CFD,tokoh,2,Kalimantan (umum),2026-08-22,2026-08-22
+N1026,TOKOH_8B57F8,tokoh,2,Kalimantan Timur,2026-09-17,2026-09-17
+N1027,TOKOH_8B72EB,tokoh,2,Kalimantan Timur,2026-08-27,2026-08-29
+N1028,TOKOH_8F32E2,tokoh,2,Kalimantan Selatan,2026-08-20,2026-08-28
+N1029,TOKOH_90795A,tokoh,2,Kalimantan (umum),2026-10-11,2026-10-11
+N1030,TOKOH_998A6D,tokoh,2,Kalimantan Selatan,2026-08-27,2026-09-02
+N1031,TOKOH_9DB6CD,tokoh,2,Kalimantan Selatan,2026-10-21,2026-10-21
+N1032,TOKOH_9DC456,tokoh,2,Kalimantan (umum);Kalimantan Timur,2026-10-14,2026-10-15
+N1033,TOKOH_A57D63,tokoh,2,Kalimantan Barat,2026-08-21,2026-09-23
+N1034,TOKOH_A5A44A,tokoh,2,Kalimantan Tengah,2026-10-12,2026-10-13
+N1035,TOKOH_A70D09,tokoh,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-27,2026-10-27
+N1036,TOKOH_A7385F,tokoh,2,Kalimantan Barat,2026-09-14,2026-09-14
+N1037,TOKOH_A7639A,tokoh,2,Kalimantan Barat,2026-10-29,2026-10-29
+N1038,TOKOH_A7EB9D,tokoh,2,Kalimantan Tengah,2026-10-04,2026-10-11
+N1039,TOKOH_AA5491,tokoh,2,Kalimantan Timur,2026-09-05,2026-09-05
+N1040,TOKOH_AC3819,tokoh,2,Kalimantan Barat,2026-09-17,2026-10-14
+N1041,TOKOH_ACD46A,tokoh,2,Kalimantan Timur,2026-09-02,2026-09-03
+N1042,TOKOH_AF1C86,tokoh,2,Kalimantan Timur,2026-08-21,2026-10-14
+N1043,TOKOH_B4F0EF,tokoh,2,Kalimantan Tengah,2026-08-06,2026-08-06
+N1044,TOKOH_B53E9B,tokoh,2,Kalimantan (umum);Kalimantan Tengah,2026-10-23,2026-10-25
+N1045,TOKOH_C066B1,tokoh,2,Kalimantan Selatan,2026-08-22,2026-08-22
+N1046,TOKOH_C10B28,tokoh,2,Kalimantan Barat,2026-08-07,2026-08-08
+N1047,TOKOH_C5FC49,tokoh,2,Kalimantan Barat,2026-10-18,2026-10-19
+N1048,TOKOH_C6B6BA,tokoh,2,Kalimantan Tengah,2026-10-12,2026-10-13
+N1049,TOKOH_C70A68,tokoh,2,Kalimantan Tengah,2026-10-15,2026-10-15
+N1050,TOKOH_C7A04D,tokoh,2,Kalimantan Tengah,2026-08-31,2026-09-04
+N1051,TOKOH_CF9A0C,tokoh,2,Kalimantan Tengah,2026-09-06,2026-09-14
+N1052,TOKOH_D26C7C,tokoh,2,Kalimantan Timur,2026-08-27,2026-08-28
+N1053,TOKOH_D270B5,tokoh,2,Kalimantan Timur,2026-09-01,2026-09-03
+N1054,TOKOH_D38074,tokoh,2,Kalimantan Tengah,2026-10-24,2026-10-24
+N1055,TOKOH_D4C158,tokoh,2,Kalimantan (umum);Kalimantan Barat,2026-08-06,2026-10-26
+N1056,TOKOH_D9F02D,tokoh,2,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-17,2026-09-26
+N1057,TOKOH_DBC034,tokoh,2,Kalimantan Timur,2026-08-25,2026-08-25
+N1058,TOKOH_DDF03B,tokoh,2,Kalimantan Timur,2026-08-30,2026-08-31
+N1059,TOKOH_DF56FD,tokoh,2,Kalimantan Tengah,2026-08-27,2026-09-04
+N1060,TOKOH_E79AF8,tokoh,2,Kalimantan Tengah,2026-09-27,2026-09-28
+N1061,TOKOH_E9B0E4,tokoh,2,Kalimantan Selatan,2026-08-16,2026-08-16
+N1062,TOKOH_EE71FC,tokoh,2,Kalimantan Barat,2026-08-27,2026-08-27
+N1063,TOKOH_F15CC4,tokoh,2,Kalimantan Barat,2026-08-22,2026-08-22
+N1064,TOKOH_F15ED2,tokoh,2,Kalimantan Barat,2026-09-04,2026-09-04
+N1065,TOKOH_F1F50E,tokoh,2,Kalimantan Tengah,2026-10-09,2026-10-11
+N1066,TOKOH_F3C4E0,tokoh,2,Kalimantan Barat,2026-08-22,2026-08-23
+N1067,TOKOH_F9C22E,tokoh,2,Kalimantan Tengah,2026-10-14,2026-10-26
+N1068,TOKOH_FAD1AA,tokoh,2,Kalimantan Barat,2026-08-24,2026-09-03
+N1069,TOKOH_FB44BE,tokoh,2,Kalimantan Timur,2026-08-22,2026-09-06
+N1070,TOKOH_FBA228,tokoh,2,Kalimantan Tengah,2026-08-18,2026-08-18
+N1071,TRC PPA Kaltim,lembaga,2,Kalimantan Timur,2026-10-19,2026-10-19
+N1072,The Star,lembaga,2,Kalimantan Timur,2026-08-12,2026-09-09
+N1073,Tourism Cook Association,lembaga,2,Kalimantan Tengah,2026-10-15,2026-10-16
+N1074,ULM,lembaga,2,Kalimantan Selatan,2026-08-20,2026-09-07
+N1075,UPR,lembaga,2,Kalimantan Tengah,2026-09-03,2026-09-04
+N1076,Umum,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-10-12,2026-10-15
+N1077,Universitas,lembaga,2,Kalimantan Tengah,2026-09-14,2026-09-15
+N1078,Universitas Eka Harap,lembaga,2,Kalimantan Tengah,2026-10-07,2026-10-17
+N1079,Universitas Islam Negeri (UIN) Palangka Raya,lembaga,2,Kalimantan Tengah,2026-08-20,2026-10-22
+N1080,Universitas Muhammadiyah Yogyakarta,lembaga,2,Kalimantan (umum),2026-08-27,2026-08-28
+N1081,Universitas Palangka Raya,lembaga,2,Kalimantan Tengah,2026-09-03,2026-09-04
+N1082,WALHI,lembaga,2,Kalimantan Barat;Kalimantan Tengah,2026-09-16,2026-10-28
+N1083,WALHI Kalsel,lembaga,2,Kalimantan Selatan,2026-10-17,2026-10-21
+N1084,WLJ,lembaga,2,Kalimantan Barat,2026-10-19,2026-10-29
+N1085,Wakapolda Kaltim,lembaga,2,Kalimantan Tengah;Kalimantan Timur,2026-10-25,2026-10-26
+N1086,Wakil Panglima Jenderal Tandyo Revita,tokoh,2,Kalimantan (umum),2026-09-02,2026-09-02
+N1087,Wali Kota Singkawang,tokoh,2,Kalimantan Barat,2026-09-18,2026-09-20
+N1088,Wings Air,lembaga,2,Kalimantan Selatan;Kalimantan Tengah,2026-08-20,2026-08-20
+N1089,(GM) PT Angkasa Pura Indonesia Bandara Tjilik,lembaga,1,Kalimantan Tengah,2026-09-03,2026-09-03
+N1090,(Kalaksa) BPBD Pulang Pisau,lembaga,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1091,(Kalaksa) Badan Penanggulangan Bencana Pemadam Kebakaran Daerah (BPBPK) Kalteng,lembaga,1,Kalimantan Tengah,2026-08-22,2026-08-22
+N1092,2 Batalyon B Pelopor Satbrimob Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-13,2026-09-13
+N1093,ABS-CBN,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1094,AFP,lembaga,1,Kalimantan Timur,2026-09-07,2026-09-07
+N1095,AJP,lembaga,1,Kalimantan Timur,2026-10-31,2026-10-31
+N1096,AMKM,lembaga,1,Kalimantan Tengah,2026-09-02,2026-09-02
+N1097,ANTAM,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1098,APDI,lembaga,1,Kalimantan Selatan,2026-08-23,2026-08-23
+N1099,ASMR,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1100,ATC,lembaga,1,Kalimantan Tengah,2026-08-21,2026-08-21
+N1101,AUS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1102,AVE,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1103,Akademisi Jurusan Biologi Fakultas Matematika dan Ilmu Pengetahuan Alam Untan,lembaga,1,Kalimantan Barat,2026-09-01,2026-09-01
+N1104,Anggota DPD RI,tokoh,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1105,Anggota DPRD Jakarta,tokoh,1,Kalimantan (umum),2026-10-25,2026-10-25
+N1106,Anggota DPRD Kalteng,tokoh,1,Kalimantan Tengah,2026-09-30,2026-09-30
+N1107,Anggota DPRD Kota Pontianak,tokoh,1,Kalimantan Barat,2026-10-19,2026-10-19
+N1108,Anggota DPRD Palangka Raya,tokoh,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1109,Anggota Komisi III DPRD Kota Palangka Raya,tokoh,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N1110,Anggota Komisi IX DPR RI,tokoh,1,Kalimantan Tengah,2026-08-28,2026-08-28
+N1111,Anggota Komisi XII DPR RI,tokoh,1,Kalimantan (umum),2026-09-04,2026-09-04
+N1112,Anggota Satpol PP dan Damkar Lamandau,tokoh,1,Kalimantan Tengah,2026-10-09,2026-10-09
+N1113,Anggota Tim Penyuluhan Karhutla Mabes,tokoh,1,Kalimantan Selatan,2026-09-16,2026-09-16
+N1114,Angkasa Pura Indonesia Bandara Tjilik,lembaga,1,Kalimantan Tengah;Kalimantan Timur,2026-10-23,2026-10-23
+N1115,Asosiasi Hotel Bujet Malaysia,lembaga,1,Kalimantan Timur,2026-10-27,2026-10-27
+N1116,Asosiasi Hotel Malaysia,lembaga,1,Kalimantan Timur,2026-10-27,2026-10-27
+N1117,Asosiasi Pengusaha Hutan Indonesia,lembaga,1,Kalimantan Selatan,2026-10-10,2026-10-10
+N1118,Asosiasi Pilot Drone Indonesia,lembaga,1,Kalimantan Selatan,2026-08-23,2026-08-23
+N1119,BAI,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1120,BAL,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1121,BCAP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1122,BEK,lembaga,1,Kalimantan Timur,2026-09-20,2026-09-20
+N1123,BEM,lembaga,1,Kalimantan Selatan,2026-08-20,2026-08-20
+N1124,BEM Polnep,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1125,BEM ULM,lembaga,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N1126,BGN,lembaga,1,Kalimantan (umum),2026-08-27,2026-08-27
+N1127,BIB,lembaga,1,Kalimantan Barat,2026-09-05,2026-09-05
+N1128,BKAD Kobar,lembaga,1,Kalimantan Tengah,2026-10-09,2026-10-09
+N1129,BKO Kementerian Kehutanan,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N1130,BKO Polda Kaltim,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1131,BKO Satbrimob Polda NTB,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1132,BKO Satgas Edukasi Karhutla,lembaga,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N1133,BKOM,lembaga,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1134,BKSDA Ketapang,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1135,BMJ,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1136,BNS,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1137,BORA-COP,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1138,BOS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1139,BP-BPK Kalteng,lembaga,1,Kalimantan Tengah,2026-09-30,2026-09-30
+N1140,BP2SDM,lembaga,1,Kalimantan (umum),2026-09-04,2026-09-04
+N1141,BPBD Banjarbaru,lembaga,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N1142,BPBD Bulungan,lembaga,1,Kalimantan Utara,2026-09-02,2026-09-02
+N1143,BPBD Hulu Sungai Selatan,lembaga,1,Kalimantan Selatan,2026-10-18,2026-10-18
+N1144,BPBD Kabupaten,lembaga,1,Kalimantan Tengah,2026-08-20,2026-08-20
+N1145,BPBD Kabupaten Banjar,lembaga,1,Kalimantan Selatan,2026-08-01,2026-08-01
+N1146,BPBD Kabupaten Bulungan,lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1147,BPBD Kabupaten Kapuas,lembaga,1,Kalimantan Tengah,2026-09-26,2026-09-26
+N1148,BPBD Kabupaten Seruyan,lembaga,1,Kalimantan Tengah,2026-09-15,2026-09-15
+N1149,BPBD Kota Bontang,lembaga,1,Kalimantan Timur,2026-08-05,2026-08-05
+N1150,BPBD Kota Pontianak,lembaga,1,Kalimantan Barat,2026-08-29,2026-08-29
+N1151,BPBD Kota dan Provinsi,lembaga,1,Kalimantan Tengah,2026-08-13,2026-08-13
+N1152,BPBD Kotawaringin Timur,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-22,2026-08-22
+N1153,BPBD Kubar,lembaga,1,Kalimantan Timur,2026-08-11,2026-08-11
+N1154,BPBD Kukar,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1155,BPBD Kutai Kartanegara,lembaga,1,Kalimantan Timur,2026-08-21,2026-08-21
+N1156,BPBD Parepare,lembaga,1,Kalimantan Timur,2026-10-05,2026-10-05
+N1157,BPBD Penajam Paser Utara,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1158,BPBD Seruyan,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N1159,BPBD Tarakan,lembaga,1,Kalimantan Utara,2026-08-26,2026-08-26
+N1160,BPBD dan Damkar Bartim,lembaga,1,Kalimantan Tengah,2026-10-16,2026-10-16
+N1161,BPBD setempat,lembaga,1,Kalimantan Barat,2026-08-14,2026-08-14
+N1162,BPBPK,lembaga,1,Kalimantan Selatan,2026-08-01,2026-08-01
+N1163,BPBPK Kaltara,lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1164,BPHL,lembaga,1,Kalimantan Selatan,2026-08-16,2026-08-16
+N1165,BPK YSR,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-10-26,2026-10-26
+N1166,BPNB,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1167,BPS,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1168,BRGM,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1169,BRI,lembaga,1,Kalimantan Barat,2026-10-24,2026-10-24
+N1170,BRI Peduli,lembaga,1,Kalimantan Barat,2026-10-24,2026-10-24
+N1171,BSLT,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1172,Badan Amil Zakat Nasional (BAZNAS) DKI Jakarta,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1173,Badan Anggaran,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1174,Badan Eksekutif Mahasiswa (BEM) Universitas Lambung Mangkurat,lembaga,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N1175,Badan Kepegawaian Negara,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1176,Badan Kesatuan Bangsa dan Politik (Kesbangpol) Kalteng,lembaga,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1177,Badan Kesehatan Dunia,lembaga,1,Kalimantan Selatan,2026-08-20,2026-08-20
+N1178,Badan Keuangan dan Aset Daerah (BKAD) Pulang Pisau,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1179,Badan Komunikasi (Bakom) Pemerintah Republik Indonesia,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1180,Badan Komunikasi Pemerintah (Bakom) RI,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1181,Badan Lingkungan Hidup Nasional (NEA) Singapura,lembaga,1,Kalimantan Timur,2026-08-19,2026-08-19
+N1182,Badan Lingkungan Hidup Nasional (National Environment Agency/NEA) Singapura,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1183,Badan Nasional Penanggulangan,lembaga,1,Kalimantan Tengah,2026-09-11,2026-09-11
+N1184,Badan Pemantapan Kawasan Hutan,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1185,Badan Penanggulangan,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1186,Badan Penanggulangan Bencana (BPBD) Kabupaten Penajam,lembaga,1,Kalimantan Timur,2026-08-09,2026-08-09
+N1187,Badan Penanggulangan Bencana Daeah,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-09-05,2026-09-05
+N1188,Badan Penanggulangan Bencana Daerah (BPBD) Barsel,lembaga,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1189,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Berau,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1190,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Hulu Sungai Selatan,lembaga,1,Kalimantan Selatan,2026-10-18,2026-10-18
+N1191,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Kutai Kartanegara,lembaga,1,Kalimantan Timur,2026-08-13,2026-08-13
+N1192,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Lamandau,lembaga,1,Kalimantan Tengah,2026-10-03,2026-10-03
+N1193,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Lombok Tengah,lembaga,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1194,Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Sintang,lembaga,1,Kalimantan Barat,2026-10-07,2026-10-07
+N1195,Badan Penanggulangan Bencana Daerah (BPBD) Kalteng,lembaga,1,Kalimantan Tengah,2026-09-30,2026-09-30
+N1196,Badan Penanggulangan Bencana Daerah (BPBD) Kayong Utara,lembaga,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1197,Badan Penanggulangan Bencana Daerah (BPBD) Kota Balikpapan,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1198,Badan Penanggulangan Bencana Daerah (BPBD) Kota Tarakan,lembaga,1,Kalimantan Utara,2026-09-19,2026-09-19
+N1199,Badan Penanggulangan Bencana Daerah (BPBD) Kotawaringin,lembaga,1,Kalimantan Tengah,2026-08-22,2026-08-22
+N1200,Badan Penanggulangan Bencana Daerah (BPBD) Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-08-25,2026-08-25
+N1201,Badan Penanggulangan Bencana Daerah (BPBD) Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1202,Badan Penanggulangan Bencana Daerah (BPBD) Samarinda,lembaga,1,Kalimantan Timur,2026-09-07,2026-09-07
+N1203,Badan Penanggulangan Bencana Daerah (BPBD) Tarakan,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1204,Badan Penanggulangan Bencana Pemadam Kebakaran Daerah (BPBPK) Kalteng,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1205,Badan Penanggulangan Bencana dan Pemadam Kebakaran,lembaga,1,Kalimantan Tengah,2026-09-12,2026-09-12
+N1206,Badan Penanggulangan Bencana dan Pemadam Kebakaran (BP-BPK) Kalteng,lembaga,1,Kalimantan Tengah,2026-08-14,2026-08-14
+N1207,Badan Penanggulangan Bencana dan Pemadam Kebakaran (BPB-PK) Kalteng,lembaga,1,Kalimantan Tengah,2026-08-10,2026-08-10
+N1208,Badan Penanggulangan Bencana dan Pemadam Kebakaran (BPBD-Damkar) Kalteng,lembaga,1,Kalimantan Tengah,2026-09-02,2026-09-02
+N1209,Badan Penanggulangan Bencana dan Pemadam Kebakaran (BPBPK,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1210,Badan Pengendalian Pembangunan dan Investigasi Khusus,lembaga,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1211,Badan Reserse Kriminal,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1212,Bagian Pelayanan dan Penyajian Informasi Publik Kemenhut,lembaga,1,Kalimantan (umum),2026-08-26,2026-08-26
+N1213,Balai Dalkarhut wilayah Kalimantan,lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1214,Balai KSDA,lembaga,1,Kalimantan Tengah,2026-09-05,2026-09-05
+N1215,Balai Karhutla,lembaga,1,Kalimantan Timur,2026-10-21,2026-10-21
+N1216,Balai Konservasi Sumber Daya Alam,lembaga,1,Kalimantan Tengah,2026-09-14,2026-09-14
+N1217,Balai Konservasi Sumber Daya Alam Kalteng,lembaga,1,Kalimantan Tengah,2026-09-30,2026-09-30
+N1218,Balai Konservasi Sumber Daya Alam Kaltim,lembaga,1,Kalimantan Timur,2026-10-06,2026-10-06
+N1219,Balai Pemantapan Kawasan Hutan,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1220,"Balai Penataan Bangunan, Prasarana, dan Kawasan (BPBPK) Kaltara",lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1221,Balai Pengelola Ekosistem Gambut dan Mangrove,lembaga,1,Kalimantan Barat,2026-08-27,2026-08-27
+N1222,Balai Pengelola Ekosistem Gambut dan Mangrove KLH,lembaga,1,Kalimantan Barat,2026-08-27,2026-08-27
+N1223,Balai Pengelolaan Ekosistem Gambut dan Mangrove,lembaga,1,Kalimantan Barat,2026-10-04,2026-10-04
+N1224,Balai Pengelolaan Hutan Lestari,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1225,Balai Pengelolaan Hutan Lestari (BPHL) Wilayah,lembaga,1,Kalimantan Barat,2026-08-20,2026-08-20
+N1226,Balai Pengendalian Kebakaran Hutan,lembaga,1,Kalimantan Timur,2026-09-15,2026-09-15
+N1227,Balai Pengendalian Kebakaran Hutan Wilayah Sulawesi,lembaga,1,Kalimantan Barat,2026-08-26,2026-08-26
+N1228,Balai Pengendalian Kebakaran Hutan dan Lahan terkait,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1229,Balai Perhutanan Sosial,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1230,Balai TN Tanjung Puting,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1231,Balai Taman Nasional Sebangau,lembaga,1,Kalimantan Tengah,2026-10-24,2026-10-24
+N1232,Balai Taman Nasional Tanjung Puting Kemenhut,lembaga,1,Kalimantan Tengah,2026-10-12,2026-10-12
+N1233,Balai Wilayah Sungai (BWS) III Kalimantan,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1234,Balai Wilayah Sungai (BWS) Kalimantan III,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1235,Balai Wilayah Sungai Kalimantan III Banjarmasin,lembaga,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1236,Bandara Syamsudin Noor Banjarmasin,lembaga,1,Kalimantan Selatan;Kalimantan Timur,2026-08-19,2026-08-19
+N1237,Batalyon A Pelopor Satbrimob Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-06,2026-09-06
+N1238,Batalyon A Pelopor Satuan Brimob Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-06,2026-09-06
+N1239,Batalyon C Pelopor Satbrimob Polda,lembaga,1,Kalimantan Barat,2026-10-07,2026-10-07
+N1240,Bengkayang Yayasan Inisiasi Alam Rehabilitasi Indonesia,lembaga,1,Kalimantan Barat,2026-08-08,2026-08-08
+N1241,Berau Penyidik Kepolisian Resor (Polres) Berau,lembaga,1,Kalimantan Timur,2026-08-22,2026-08-22
+N1242,Berau Utara Dinas Kehutanan Kaltim,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1243,Bidang Hubungan Masyarakat Polda Kaltim,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1244,Bidang Humas Polda Kalbar,lembaga,1,Kalimantan Barat,2026-10-21,2026-10-21
+N1245,Bidang Kedaruratan dan Logistik BPBD Berau,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1246,Bidang Kedaruratan dan Logistik BPBD Kubu Raya,lembaga,1,Kalimantan Barat,2026-08-14,2026-08-14
+N1247,"Bidang Klimatologi Badan Meteorologi, Klimatologi, dan Geofisika",lembaga,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1248,Bidang Laboratorium Forensik (Bidlabfor) Polda setempat,lembaga,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1249,Bidang Operasi Satgas Karhutla Kobar 2026,lembaga,1,Kalimantan Tengah,2026-08-21,2026-08-21
+N1250,"Bidang Pemadaman, Penyelamatan, dan Sarana BPBD Kubu Raya",lembaga,1,Kalimantan Barat,2026-08-06,2026-08-06
+N1251,Bidang Pengembangan Destinasi Dinas Pariwisata Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N1252,Bidang SMP Dinas Pendidikan Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-18,2026-08-18
+N1253,Biro Komunikasi dan Informasi Publik Kemenkes,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-10-21,2026-10-21
+N1254,Branch Communication & CSR Department Head Bandara Supadio,lembaga,1,Kalimantan Barat,2026-08-21,2026-08-21
+N1255,Brigade Manggala Agni,lembaga,1,Kalimantan (umum),2026-08-20,2026-08-20
+N1256,Brimob Polda Kalbar,lembaga,1,Kalimantan Barat,2026-10-07,2026-10-07
+N1257,Brimob Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N1258,Brimob Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1259,Brimob Polda Kaltim,lembaga,1,Kalimantan Barat;Kalimantan Timur,2026-08-24,2026-08-24
+N1260,Brimob Polda Nusa Tenggara Barat,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1261,Bupati Barito Selatan,tokoh,1,Kalimantan Tengah,2026-09-03,2026-09-03
+N1262,Bupati Barito Utara,tokoh,1,Kalimantan Tengah,2026-10-05,2026-10-05
+N1263,Bupati Berau,tokoh,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1264,Bupati Katingan,tokoh,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1265,Bupati Kayong Utara,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1266,Bupati Mimika,tokoh,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1267,Bupati Nabire,tokoh,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1268,Bupati Pulang Pisau H,tokoh,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1269,Bupati Sukamara,tokoh,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1270,C-FPUM,lembaga,1,Kalimantan Tengah,2026-09-20,2026-09-20
+N1271,CAAM,lembaga,1,Kalimantan Timur,2026-09-09,2026-09-09
+N1272,CAN Borneo,lembaga,1,Kalimantan Timur,2026-10-06,2026-10-06
+N1273,CGUK,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1274,CNA,lembaga,1,Kalimantan (umum),2026-10-14,2026-10-14
+N1275,CREA,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1276,Cabang Dinas Pendidikan Wilayah VI Kaltim,lembaga,1,Kalimantan Timur,2026-09-18,2026-09-18
+N1277,Cabang PT DLU Kumai,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1278,Cabang PT PELNI Pangkalan Bun,lembaga,1,Kalimantan Tengah,2026-09-25,2026-09-25
+N1279,Camat Bukit Santuai,tokoh,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1280,Camat Hanau,tokoh,1,Kalimantan Tengah,2026-09-15,2026-09-15
+N1281,Camat Kahayan Hilir,tokoh,1,Kalimantan Tengah,2026-09-12,2026-09-12
+N1282,Camat Timpah,tokoh,1,Kalimantan Tengah,2026-09-15,2026-09-15
+N1283,Country Head PT iNova Pharmaceuticals Indonesia,lembaga,1,Kalimantan Barat,2026-10-01,2026-10-01
+N1284,DAS,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N1285,DENR-EMB,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1286,DKPPKB Malinau,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1287,DLH Kalteng,lembaga,1,Kalimantan Tengah,2026-09-23,2026-09-23
+N1288,DLH Kaltim,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1289,DLHK,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1290,DLU,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1291,DPI Pemadam,lembaga,1,Kalimantan Selatan,2026-10-01,2026-10-01
+N1292,DPMD Kaltara,lembaga,1,Kalimantan Utara,2026-09-07,2026-09-07
+N1293,DPP PKB,lembaga,1,Kalimantan Tengah;Kalimantan Timur,2026-10-13,2026-10-13
+N1294,DPR/DPD/MPR,lembaga,1,Kalimantan (umum),2026-10-11,2026-10-11
+N1295,DPRD Balikpapan,lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1296,DPRD Jakarta,lembaga,1,Kalimantan (umum),2026-10-25,2026-10-25
+N1297,DPRD Kabupaten Ketapang,lembaga,1,Kalimantan Barat,2026-09-14,2026-09-14
+N1298,DPRD Kabupaten Kotawaringin Timur,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1299,DPRD Kabupaten Mempawah,lembaga,1,Kalimantan Barat,2026-09-22,2026-09-22
+N1300,DPRD Kota Pontianak,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N1301,DPRD Kotim,lembaga,1,Kalimantan Tengah,2026-08-26,2026-08-26
+N1302,DPRD Mempawah,lembaga,1,Kalimantan Barat,2026-09-21,2026-09-21
+N1303,DPRD Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1304,Damkar BPBD,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1305,Dandim 1015 Sampit,tokoh,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1306,Dandim 1015/Sampit,tokoh,1,Kalimantan Tengah,2026-08-27,2026-08-27
+N1307,Dandim 1204/Sanggau-Sekadau,tokoh,1,Kalimantan Barat,2026-10-24,2026-10-24
+N1308,Danrem 042/Gapu,tokoh,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1309,Danrem 101/Antasari,tokoh,1,Kalimantan Selatan,2026-09-18,2026-09-18
+N1310,Dansat Brimob Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-06,2026-09-06
+N1311,Dansat Brimob Polda Kaltim,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1312,Dansatbrimob Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-08-28,2026-08-28
+N1313,Danton TRC BPBD Kobar,lembaga,1,Kalimantan Tengah,2026-09-12,2026-09-12
+N1314,Daops Pangkalan Bun Seksi Wilayah III Kalsel-Teng,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-08-14,2026-08-14
+N1315,Deputi Bidang Meteorologi BMKG,tokoh,1,Kalimantan Barat;Kalimantan Tengah,2026-09-22,2026-09-22
+N1316,Dinas Kebudayaan Daerah Istimewa Yogyakarta,lembaga,1,Kalimantan (umum),2026-09-13,2026-09-13
+N1317,Dinas Kehutanan Provinsi,lembaga,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1318,Dinas Kehutanan dan Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-24,2026-10-24
+N1319,Dinas Kesehatan (Dinkes,lembaga,1,Kalimantan Barat,2026-08-14,2026-08-14
+N1320,Dinas Kesehatan (Dinkes) Balikpapan,lembaga,1,Kalimantan Timur,2026-10-14,2026-10-14
+N1321,Dinas Kesehatan (Dinkes) Kabupaten Lamandau,lembaga,1,Kalimantan Tengah,2026-09-01,2026-09-01
+N1322,Dinas Kesehatan (Dinkes) Kalbar,lembaga,1,Kalimantan Barat,2026-08-30,2026-08-30
+N1323,Dinas Kesehatan (Dinkes) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-27,2026-08-27
+N1324,Dinas Kesehatan (Dinkes) Kaltim,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1325,Dinas Kesehatan (Dinkes) Kota Balikpapan,lembaga,1,Kalimantan Timur,2026-10-13,2026-10-13
+N1326,Dinas Kesehatan (Dinkes) Kota Pontianak,lembaga,1,Kalimantan Barat,2026-08-29,2026-08-29
+N1327,Dinas Kesehatan (Dinkes) Kota Samarinda,lembaga,1,Kalimantan Timur,2026-10-17,2026-10-17
+N1328,Dinas Kesehatan (Dinkes) Palangka,lembaga,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1329,Dinas Kesehatan (Dinkes) Samarinda,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N1330,Dinas Kesehatan (Dinkes) Sukamara,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1331,Dinas Kesehatan Banjarbaru,lembaga,1,Kalimantan Selatan,2026-08-10,2026-08-10
+N1332,Dinas Kesehatan Barito Selatan,lembaga,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1333,Dinas Kesehatan Barsel,lembaga,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1334,Dinas Kesehatan Bartim,lembaga,1,Kalimantan Tengah,2026-10-16,2026-10-16
+N1335,Dinas Kesehatan Kabupaten Berau,lembaga,1,Kalimantan Barat,2026-08-20,2026-08-20
+N1336,Dinas Kesehatan Kabupaten Kapuas,lembaga,1,Kalimantan Tengah,2026-09-26,2026-09-26
+N1337,Dinas Kesehatan Kabupaten Ketapang,lembaga,1,Kalimantan Barat,2026-08-21,2026-08-21
+N1338,Dinas Kesehatan Kabupaten Kotawaringin Timur,lembaga,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1339,Dinas Kesehatan Kapuas,lembaga,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1340,Dinas Kesehatan Kota Banjarbaru,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1341,Dinas Kesehatan Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-27,2026-10-27
+N1342,Dinas Kesehatan Kotim,lembaga,1,Kalimantan Tengah,2026-08-10,2026-08-10
+N1343,Dinas Kesehatan Murung Raya,lembaga,1,Kalimantan Tengah,2026-09-02,2026-09-02
+N1344,Dinas Kesehatan Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1345,Dinas Kesehatan Pemerintah DKI Jakarta,lembaga,1,Kalimantan (umum),2026-10-20,2026-10-20
+N1346,Dinas Kesehatan Pontianak,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N1347,Dinas Kesehatan Provinsi,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1348,Dinas Kesehatan dan Keluarga Berencana,lembaga,1,Kalimantan Barat,2026-10-12,2026-10-12
+N1349,Dinas Kesehatan dan Keluarga Berencana Kabupaten Kayong Utara,lembaga,1,Kalimantan Barat,2026-10-12,2026-10-12
+N1350,Dinas Kesehatan dan Keluarga Berencana Kayong Utara,lembaga,1,Kalimantan Barat,2026-10-12,2026-10-12
+N1351,Dinas Kesehatan kabupaten/kota,lembaga,1,Kalimantan Selatan,2026-08-27,2026-08-27
+N1352,"Dinas Kesehatan kabupaten/kota,”",lembaga,1,Kalimantan Selatan,2026-08-27,2026-08-27
+N1353,"Dinas Kesehatan, Pengendalian Penduduk dan Keluarga Berencana (DKPPKB) Kabupaten Malinau",lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1354,"Dinas Kesehatan, Pengendalian Penduduk dan Keluarga Berencana (Dinkes P2KB) Gorontalo",lembaga,1,Kalimantan (umum),2026-10-14,2026-10-14
+N1355,Dinas Komunikasi dan Informatika Kalsel,lembaga,1,Kalimantan Selatan,2026-09-18,2026-09-18
+N1356,"Dinas Komunikasi, Informatika, Persandian dan Statistik (Diskominfosantik) Kalteng",lembaga,1,Kalimantan Tengah,2026-09-10,2026-09-10
+N1357,Dinas Lingkungan Hidup (DLH) Balikpapan,lembaga,1,Kalimantan Timur,2026-10-13,2026-10-13
+N1358,Dinas Lingkungan Hidup (DLH) Kabupaten Malinau,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1359,Dinas Lingkungan Hidup (DLH) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-23,2026-08-23
+N1360,Dinas Lingkungan Hidup (DLH) Kaltim,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1361,Dinas Lingkungan Hidup dan Kehutanan (DLHK) Kalbar,lembaga,1,Kalimantan Barat,2026-08-20,2026-08-20
+N1362,Dinas Lingkungan Hidup dan Kehutanan Kabupaten Kapuas,lembaga,1,Kalimantan Tengah,2026-09-16,2026-09-16
+N1363,Dinas PUPR Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-22,2026-08-22
+N1364,Dinas Pariwisata,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1365,Dinas Pariwisata dan Kebudayaan Kabupaten Ketapang,lembaga,1,Kalimantan Barat,2026-08-06,2026-08-06
+N1366,Dinas Pekerjaan Umum,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1367,Dinas Pekerjaan Umum dan Penataan Ruang,lembaga,1,Kalimantan Tengah,2026-08-22,2026-08-22
+N1368,Dinas Pemadam Kebakaran Kobar,lembaga,1,Kalimantan Tengah,2026-08-21,2026-08-21
+N1369,Dinas Pemadam Kebakaran Kota Tarakan,lembaga,1,Kalimantan Utara,2026-09-19,2026-09-19
+N1370,Dinas Pemadam Kebakaran Samboja,lembaga,1,Kalimantan Timur,2026-08-23,2026-08-23
+N1371,Dinas Pemadam Kebakaran dan Penyelamatan (Damkarmat) Seruyan,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N1372,Dinas Pemadam Kebakaran dan Penyelamatan (Disdamkarmat) Kotim,lembaga,1,Kalimantan Tengah,2026-08-27,2026-08-27
+N1373,Dinas Pemberdayaan Masyarakat Desa,lembaga,1,Kalimantan Tengah,2026-10-12,2026-10-12
+N1374,Dinas Pemberdayaan Masyarakat dan Desa,lembaga,1,Kalimantan Utara,2026-09-07,2026-09-07
+N1375,Dinas Pemuda dan Olahraga (Dispora) Kobar,lembaga,1,Kalimantan Tengah,2026-08-15,2026-08-15
+N1376,Dinas Penanggulangan Kebakaran dan Penyelamatan,lembaga,1,Kalimantan Timur,2026-08-09,2026-08-09
+N1377,Dinas Pendidikan (Disdik) Kota Palangka,lembaga,1,Kalimantan Tengah,2026-08-18,2026-08-18
+N1378,Dinas Pendidikan (Disdik) Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1379,Dinas Pendidikan (Disdik) Kota Sorong,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1380,Dinas Pendidikan Kabupaten Banjar,lembaga,1,Kalimantan Selatan,2026-08-29,2026-08-29
+N1381,Dinas Pendidikan Kabupaten Mimika,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1382,Dinas Pendidikan Kota Banjarmasin,lembaga,1,Kalimantan Selatan,2026-10-19,2026-10-19
+N1383,Dinas Pendidikan Kota Sorong,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1384,Dinas Pendidikan Mimika,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1385,Dinas Pendidikan Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N1386,Dinas Pendidikan dan Kebudayaan (Dikbud) Kobar,lembaga,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1387,Dinas Pendidikan dan Kebudayaan (Disdikbud) Kabupaten Lamandau,lembaga,1,Kalimantan Tengah,2026-09-28,2026-09-28
+N1388,Dinas Pendidikan dan Kebudayaan (Disdikbud) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-20,2026-08-20
+N1389,Dinas Pendidikan dan Kebudayaan Kabupaten Lamandau,lembaga,1,Kalimantan Tengah,2026-09-24,2026-09-24
+N1390,Dinas Pendidikan dan Kebudayaan Kota Samarinda,lembaga,1,Kalimantan Timur,2026-09-17,2026-09-17
+N1391,Dinas Pendidikan dan Kebudayaan Kota Singkawang,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1392,Dinas Pendidikan dan Kebudayaan Kutim,lembaga,1,Kalimantan Timur,2026-10-09,2026-10-09
+N1393,Dinas Pendidikan dan Kebudayaan Papua Selatan,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1394,Dinas Pendidikan dan Kebudayaan Singkawang,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1395,"Dinas Pendidikan, Kepemudaan, dan Olahraga Gumas",lembaga,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N1396,"Dinas Pendidikan, Kepemudaan, dan Olahraga Gumas melalui",lembaga,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N1397,"Dinas Perdagangan, Koperasi, UKM dan Perindustrian (DPKUKMP",lembaga,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1398,Dinas Perhubungan (Dishub,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N1399,Dinas Perhubungan (Dishub) Kotim,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-10-14,2026-10-14
+N1400,Dinas Perhubungan Kalteng,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-24,2026-09-24
+N1401,Dinas Perikanan,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1402,Dinas Perikanan Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1403,Dinas Perkebunan Berau,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1404,Dinas Pertanian Kalsel,lembaga,1,Kalimantan Selatan,2026-08-19,2026-08-19
+N1405,Dinas Pertanian dan Ketahanan Pangan (DPKP) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-19,2026-08-19
+N1406,Dinas Pertanian dan Ketahanan Pangan Kalsel,lembaga,1,Kalimantan Selatan,2026-08-26,2026-08-26
+N1407,Dinas Pertanian dan Perkebunan,lembaga,1,Kalimantan Timur,2026-10-03,2026-10-03
+N1408,"Dinas Perumahan, Kawasan Permukiman dan Pertanahan",lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1409,Dinas Sosial (Dinsos) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-26,2026-08-26
+N1410,Dinas Sosial (Dinsos) Kobar,lembaga,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1411,Dinas Sosial/Tagana,lembaga,1,Kalimantan Tengah,2026-09-14,2026-09-14
+N1412,Dinas Syahbandar Kodaeral XII Pontianak,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1413,Direktorat Jenderal Penegakan Hukum (Gakkum) Kemenhut bersama,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1414,Direktorat Jenderal Penegakan Hukum Kementerian Kehutanan,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N1415,Direktorat Jenderal Perhubungan Udara (Ditjen Hubud) Kemenhub,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1416,Direktorat Jenderal Perhubungan Udara Kemenhub,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1417,Direktorat Jenderal Perhubungan Udara Kementerian Perhubungan,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1418,Direktorat Jenderal Pesantren Kementerian Agama,lembaga,1,Kalimantan (umum),2026-10-23,2026-10-23
+N1419,Direktorat Lalu Lintas Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-08,2026-10-08
+N1420,Direktorat Pembinaan Masyarakat (Ditbinmas) Kepolisian Daerah (Polda) Kaltara,lembaga,1,Kalimantan Utara,2026-09-12,2026-09-12
+N1421,Direktorat Reserse Kriminal Khusus (Ditreskrimsus) Polda Kaltim,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1422,Direktorat Reserse Kriminal Khusus Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-09-18,2026-09-18
+N1423,Direktorat Samapta Polda Kaltara,lembaga,1,Kalimantan Utara,2026-08-13,2026-08-13
+N1424,Direktur Eksekutif WALHI Kalbar,tokoh,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1425,Direktur Jenderal Bina Marga Kementerian PU,tokoh,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1426,Direktur Jenderal Pesantren,tokoh,1,Kalimantan (umum),2026-10-23,2026-10-23
+N1427,Direktur Meteorologi Publik BMKG,tokoh,1,Kalimantan Timur,2026-09-28,2026-09-28
+N1428,Direktur Modifikasi Cuaca,tokoh,1,Kalimantan Barat,2026-10-24,2026-10-24
+N1429,Direktur Nasional Wahana Visi Indonesia,tokoh,1,Kalimantan Barat,2026-09-03,2026-09-03
+N1430,Direktur Pembinaan Masyarakat Polda Kalsel,tokoh,1,Kalimantan Selatan,2026-10-27,2026-10-27
+N1431,Direktur Program Terestrial YKAN,tokoh,1,Kalimantan Barat,2026-10-30,2026-10-30
+N1432,Direktur Tipidter Bareskrim Polri,tokoh,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1433,Direktur Utama BAI,tokoh,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1434,Direktur Utama INALUM,tokoh,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1435,Direktur Utama Pertamina,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1436,Dirkrimsus Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-10-23,2026-10-23
+N1437,Dirlantas Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1438,Dirreskrimsus Polda Jambi,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1439,Dirreskrimsus Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-09-22,2026-09-22
+N1440,Ditbinmas Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-12,2026-09-12
+N1441,Ditjen Penegakan Hukum (Gakkum) Kemenhut,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1442,Ditkrimsus Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-10-23,2026-10-23
+N1443,Ditreskrimsus Polda Kalbar,lembaga,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1444,Ditsamapta Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-06,2026-09-06
+N1445,Dosen Teknik Universitas Lambung Mangkurat,lembaga,1,Kalimantan Selatan,2026-10-19,2026-10-19
+N1446,Eksekutif Wahana Lingkungan Hidup Indonesia (Walhi) Kalimantan,lembaga,1,Kalimantan Tengah,2026-08-06,2026-08-06
+N1447,Executive General Manager (EGM) PT Pertamina Patra Niaga,lembaga,1,Kalimantan Timur,2026-09-21,2026-09-21
+N1448,FK-KMK UGM,lembaga,1,Kalimantan (umum),2026-10-20,2026-10-20
+N1449,FKIP ULM,lembaga,1,Kalimantan (umum),2026-08-27,2026-08-27
+N1450,FPIK,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1451,FSBKS,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1452,FSBKS Kalbar,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1453,FSL,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1454,Fakultas,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N1455,Fakultas Hukum,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1456,Fakultas Kehutanan Universitas Gadjah Mada,lembaga,1,Kalimantan (umum),2026-08-27,2026-08-27
+N1457,Fakultas Kehutanan Universitas Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1458,Fakultas MIPA Jurusan Matematika,lembaga,1,Kalimantan Tengah,2026-09-03,2026-09-03
+N1459,Fakultas Perikanan dan Ilmu Kelautan,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1460,Fakultas Pertanian Universitas Lambung Mangkurat,lembaga,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1461,Flight Scientist Coordinator PT Milan,lembaga,1,Kalimantan Selatan,2026-09-05,2026-09-05
+N1462,Forecaster On Duty BMKG Kobar,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N1463,Forecaster on Duty BMKG Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-09-24,2026-09-24
+N1464,Forum Koordinasi Pimpinan Daerah,lembaga,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1465,Forum Koordinasi Pimpinan Daerah (Forkopimda) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-22,2026-08-22
+N1466,Forum Koordinasi Pimpinan Daerah (Forkopimda) Pemkab Bengkayang,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1467,Fraksi PKB DPRD,lembaga,1,Kalimantan Selatan,2026-10-23,2026-10-23
+N1468,Fraksi PKB DPRD Kota Banjarbaru,lembaga,1,Kalimantan Selatan,2026-10-23,2026-10-23
+N1469,GAL,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1470,GAPKI Kalsel,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1471,GAPKI Pusat,lembaga,1,Kalimantan Selatan,2026-08-25,2026-08-25
+N1472,GMP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1473,Gakkum Kemenhut,lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1474,Gakkum Kementerian Kehutanan,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1475,Gakkum Kementerian Lingkungan Hidup dan Kehutanan,lembaga,1,Kalimantan Tengah,2026-09-23,2026-09-23
+N1476,Gakkum) Kementerian Lingkungan Hidup dan Kehutanan,lembaga,1,Kalimantan Tengah,2026-09-23,2026-09-23
+N1477,Gapki,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-10-15,2026-10-15
+N1478,General Manager PT Angkasa Pura Indonesia Bandara Internasional Supadio,tokoh,1,Kalimantan Barat,2026-08-31,2026-08-31
+N1479,Geologi Kementerian Energi dan Sumber Daya Mineral,lembaga,1,Kalimantan (umum),2026-10-21,2026-10-21
+N1480,Greenpeace,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-09-02,2026-09-02
+N1481,Greenpeace Malaysia,lembaga,1,Kalimantan (umum),2026-10-17,2026-10-17
+N1482,Gubernur Bank Indonesia,tokoh,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1483,Gubernur DKI Jakarta,tokoh,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1484,Gubernur Papua Tengah,tokoh,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1485,Guru Besar Fakultas Matematika dan Ilmu Pengetahuan Alam,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-26,2026-09-26
+N1486,HIPMI,lembaga,1,Kalimantan (umum),2026-09-24,2026-09-24
+N1487,HKTI,lembaga,1,Kalimantan Selatan,2026-09-20,2026-09-20
+N1488,HMI Mempawah,lembaga,1,Kalimantan Barat,2026-09-21,2026-09-21
+N1489,HRB,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1490,HSS,lembaga,1,Kalimantan Selatan,2026-08-28,2026-08-28
+N1491,Harian (Plh) Kabid Kedaruratan dan Logistik BPBD Kaltim,lembaga,1,Kalimantan Timur,2026-08-24,2026-08-24
+N1492,Harian Pusdalops Badan Penanggulangan Bencana Daerah (BPBD) Kalbar,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1493,Hitung Luas Kementerian Kehutanan,lembaga,1,Kalimantan Tengah,2026-08-07,2026-08-07
+N1494,Hukum) Kemenhut,lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1495,Humas Angkasa Pura Indonesia Bandara Tjilik,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-24,2026-09-24
+N1496,Humas Polres Sukamara,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-26,2026-09-26
+N1497,Hutan Lestari (BPHL) Wilayah XI Banjarbaru Kementerian Kehutanan,lembaga,1,Kalimantan Selatan,2026-08-16,2026-08-16
+N1498,Hutan dan Lahan (Dalkarhutla) Dinas Kehutanan Kalteng,lembaga,1,Kalimantan Tengah,2026-08-07,2026-08-07
+N1499,I CSR PT Pertamina Patra Niaga,lembaga,1,Kalimantan Tengah,2026-08-27,2026-08-27
+N1500,I DPRD Kalteng,lembaga,1,Kalimantan Tengah,2026-10-23,2026-10-23
+N1501,I Kementerian Pekerjaan Umum,lembaga,1,Kalimantan Barat,2026-08-27,2026-08-27
+N1502,III Bidang Penanganan Darurat BNPB,lembaga,1,Kalimantan Barat,2026-09-23,2026-09-23
+N1503,INALUM,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1504,IRNA Iran,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1505,ITS,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1506,IUCN Red,lembaga,1,Kalimantan Selatan;Kalimantan Timur,2026-10-13,2026-10-13
+N1507,Institut Ilmu Lingkungan dan Meterologi Universitas Filipina,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1508,Institut Urusan Internasional Singapura,lembaga,1,Kalimantan Timur,2026-08-19,2026-08-19
+N1509,JDR,lembaga,1,Kalimantan Barat,2026-09-30,2026-09-30
+N1510,JMS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1511,Jajaran Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-08-28,2026-08-28
+N1512,Jaringan organisasi non-pemerintah Jikalahari,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1513,Jenderal Bina Marga Kementerian PU,lembaga,1,Kalimantan Selatan,2026-08-31,2026-08-31
+N1514,Jenderal Pendidikan Islam Kementerian Agama RI,lembaga,1,Kalimantan Tengah,2026-08-20,2026-08-20
+N1515,Jenderal Penegakan Hukum (Gakkum) Kemenhut,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N1516,Jenderal Penegakan Hukum Kehutanan Kemenhut,lembaga,1,Kalimantan Barat,2026-09-06,2026-09-06
+N1517,Junior Officer I CSR PT Pertamina Patra Niaga Regional Kalimantan,tokoh,1,Kalimantan Tengah,2026-08-27,2026-08-27
+N1518,Juru Bicara BGN,tokoh,1,Kalimantan (umum),2026-10-27,2026-10-27
+N1519,Juru Bicara KPK,tokoh,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1520,Juru Bicara Kementerian Kesehatan,tokoh,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1521,KAL,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1522,KALE,lembaga,1,Kalimantan Barat,2026-10-18,2026-10-18
+N1523,KBRI,lembaga,1,Kalimantan (umum),2026-10-10,2026-10-10
+N1524,KHDTK Samboja,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1525,KIPP,lembaga,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1526,KONI,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1527,KONI Kalteng,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N1528,KONI Kobar,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N1529,KPHP,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1530,KPIH,lembaga,1,Kalimantan Timur,2026-08-11,2026-08-11
+N1531,KSAU,lembaga,1,Kalimantan Timur,2026-08-22,2026-08-22
+N1532,KSDA Kalteng,lembaga,1,Kalimantan Tengah,2026-09-18,2026-09-18
+N1533,Kabag TU Balai Besar TNBTS,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1534,Kabid Humas Polda Kaltim,tokoh,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1535,Kadis DLH,tokoh,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1536,Kadis PU,tokoh,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N1537,Kalak BPBD Kabupaten Tabalong,lembaga,1,Kalimantan Selatan,2026-09-16,2026-09-16
+N1538,Kanit Reskrim Polsek Samboja,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1539,Kantor Kementerian Agama,lembaga,1,Kalimantan Timur,2026-10-22,2026-10-22
+N1540,Kantor Wilayah KemenHAM Kaltim,lembaga,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1541,Kantor Wilayah Kementerian Agama Kaltara,lembaga,1,Kalimantan Utara,2026-08-31,2026-08-31
+N1542,Kanwil Kemenag Kaltara,lembaga,1,Kalimantan Utara,2026-08-31,2026-08-31
+N1543,Kanwil Kemenag Kalteng,lembaga,1,Kalimantan Tengah,2026-08-20,2026-08-20
+N1544,Kapolda Kalsel Inspektur Jenderal,tokoh,1,Kalimantan Selatan,2026-09-04,2026-09-04
+N1545,Kapolda NTB,tokoh,1,Kalimantan Tengah,2026-10-16,2026-10-16
+N1546,Kapolres Banjarbaru,tokoh,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N1547,Kapolres Bengkayang,tokoh,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1548,Kapolres HSS,tokoh,1,Kalimantan Selatan,2026-08-28,2026-08-28
+N1549,Kapolres Mempawah,tokoh,1,Kalimantan Barat,2026-09-22,2026-09-22
+N1550,Kapolsek Bulik,tokoh,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1551,Kapolsek Kumai,tokoh,1,Kalimantan Tengah,2026-09-08,2026-09-08
+N1552,Kapolsek Matan Hilir Selatan,tokoh,1,Kalimantan Barat,2026-08-05,2026-08-05
+N1553,Kapolsek Pontianak Selatan,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1554,Kapolsek Rasau Jaya,tokoh,1,Kalimantan Barat,2026-08-12,2026-08-12
+N1555,Kapolsek Samboja,tokoh,1,Kalimantan Timur,2026-08-23,2026-08-23
+N1556,Kapolsek Tarakan Timur,tokoh,1,Kalimantan Utara,2026-08-24,2026-08-24
+N1557,Kapolsek Tumbang Titi,tokoh,1,Kalimantan Barat,2026-08-07,2026-08-07
+N1558,Kapusdatin BNPB,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah,2026-08-31,2026-08-31
+N1559,Karhutla Dinas Kehutanan Kaltim,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1560,Karolog Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1561,Kasat Reskrim,tokoh,1,Kalimantan Tengah,2026-09-28,2026-09-28
+N1562,Kasat Reskrim Polres Berau,tokoh,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1563,Kasat Reskrim Polres Kapuas,tokoh,1,Kalimantan Barat;Kalimantan Tengah,2026-09-07,2026-09-07
+N1564,Kasat Reskrim Polres Pulang Pisau,tokoh,1,Kalimantan Tengah,2026-08-10,2026-08-10
+N1565,Kasat Reskrim Polresta Pontianak,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1566,Kasat Samapta,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1567,Kasatreskrim Polres Kotim,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1568,Kasi Humas,tokoh,1,Kalimantan Tengah,2026-09-28,2026-09-28
+N1569,Kasi Humas Polres Sukamara,tokoh,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-26,2026-09-26
+N1570,Kasi Pidum Kejari Bengkayang,tokoh,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1571,Kasubbid Penmas Bidhumas Polda Kalbar,tokoh,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1572,Kasubdit Tipidter Ditreskrimsus Polda Kaltara,lembaga,1,Kalimantan Utara,2026-10-16,2026-10-16
+N1573,Kasubsi PIDM Seksi Humas Polres Melawi,lembaga,1,Kalimantan Barat,2026-09-22,2026-09-22
+N1574,Kasubsi Penmas Polres Kubu Raya,lembaga,1,Kalimantan Barat,2026-08-12,2026-08-12
+N1575,Kedaruratan dan Logistik BPBD Kaltim,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1576,Kejaksaan,lembaga,1,Kalimantan Tengah,2026-10-10,2026-10-10
+N1577,Kejaksaan Negeri (Kejari) Bengkayang,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1578,Kejaksaan Negeri (Kejari) Kukar,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1579,Kejaksaan Negeri Barito Selatan,lembaga,1,Kalimantan Tengah,2026-09-28,2026-09-28
+N1580,Kejaksaan Negeri Kapuas,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1581,Kejaksaan Negeri Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-08,2026-10-08
+N1582,Kejaksaan Tinggi (Kejati) Kalteng,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N1583,Kejari Bengkayang,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1584,Kejari Kukar,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1585,Kejari Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1586,Kejati Kalteng,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N1587,Kelompok Masyarakat Peduli Api,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1588,Kelompok Tani Hutan,lembaga,1,Kalimantan (umum),2026-08-20,2026-08-20
+N1589,KemenHAM Kaltim,lembaga,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1590,Kemendagri,lembaga,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1591,Kemenhan RI,lembaga,1,Kalimantan Selatan,2026-09-06,2026-09-06
+N1592,Kementan,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1593,Kementerian Agama,lembaga,1,Kalimantan Utara,2026-08-31,2026-08-31
+N1594,Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1595,Kementerian Dalam Negeri Indonesia,lembaga,1,Kalimantan Barat,2026-09-03,2026-09-03
+N1596,Kementerian Energi dan Sumber Daya Mineral,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N1597,Kementerian Kehutanan (Kemenhut) RI,lembaga,1,Kalimantan Tengah,2026-09-30,2026-09-30
+N1598,Kementerian Kehutanan Menteri Kehutanan,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1599,Kementerian Kesehatan Brunei,lembaga,1,Kalimantan (umum),2026-08-31,2026-08-31
+N1600,Kementerian Kesehatan/Dinas Kesehatan Kalbar,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1601,Kementerian Koordinator (Kemenko) Bidang Pangan,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-10-15,2026-10-15
+N1602,Kementerian Koordinator Bidang Pemberdayaan Masyarakat,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1603,"Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan",lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-03,2026-09-03
+N1604,Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup,lembaga,1,Kalimantan Barat,2026-10-04,2026-10-04
+N1605,Kementerian Lingkungan Hidup/Balai,lembaga,1,Kalimantan Barat,2026-10-04,2026-10-04
+N1606,Kementerian Pendidikan,lembaga,1,Kalimantan Timur,2026-10-12,2026-10-12
+N1607,Kementerian Pendidikan Malaysia,lembaga,1,Kalimantan Timur,2026-10-12,2026-10-12
+N1608,Kementerian Pertahanan (Kemhan) RI,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1609,Kementerian Pertahanan Indonesia,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1610,Kementerian Pertahanan kedua negara,lembaga,1,Kalimantan (umum),2026-09-30,2026-09-30
+N1611,Kementerian Pertanian RI,lembaga,1,Kalimantan Tengah,2026-08-26,2026-08-26
+N1612,Kementerian Sekretariat Negara Republik Indonesia,lembaga,1,Kalimantan Tengah,2026-08-23,2026-08-23
+N1613,Kementerian Sumber Daya Alam dan Keberlanjutan Lingkungan Malaysia,lembaga,1,Kalimantan (umum),2026-08-31,2026-08-31
+N1614,Kementerian Sumber Daya Alam dan Kelestarian Lingkungan,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1615,Kementrian Kesehatan,lembaga,1,Kalimantan Timur,2026-10-16,2026-10-16
+N1616,Kepala BKPM,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1617,Kepala BMKG Nabire,tokoh,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1618,Kepala BMKG Stasiun Meteorologi Kelas I SIM Aceh Besar,tokoh,1,Kalimantan (umum),2026-10-17,2026-10-17
+N1619,Kepala BPBD Kubu Raya,tokoh,1,Kalimantan Barat,2026-08-17,2026-08-17
+N1620,Kepala BPBPK Kalsel,tokoh,1,Kalimantan Selatan,2026-08-01,2026-08-01
+N1621,Kepala BPBPK Kaltara,tokoh,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1622,Kepala BRIN,tokoh,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-25,2026-09-25
+N1623,Kepala Badan Geologi,tokoh,1,Kalimantan (umum),2026-10-21,2026-10-21
+N1624,Kepala Bidang Kedaruratan dan Logistik BPBD Berau,tokoh,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1625,Kepala Bidang Kedaruratan dan Logistik BPBD Kubu Raya,tokoh,1,Kalimantan Barat,2026-08-14,2026-08-14
+N1626,Kepala Bidang Pencegahan dan Pengendalian Penyakit Dinkes Kaltara,tokoh,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1627,Kepala Cabang PT PELNI Pangkalan Bun,tokoh,1,Kalimantan Tengah,2026-09-25,2026-09-25
+N1628,Kepala DKPPKB Kabupaten Malinau,tokoh,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1629,Kepala DLH Kaltim,tokoh,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1630,Kepala DPMD Kaltara,tokoh,1,Kalimantan Utara,2026-09-07,2026-09-07
+N1631,Kepala Daops Manggala Agni Kalimantan XI/Singkawang,tokoh,1,Kalimantan Barat,2026-08-16,2026-08-16
+N1632,Kepala Desa Dharma,tokoh,1,Kalimantan Barat,2026-09-02,2026-09-02
+N1633,Kepala Dinas Kesehatan Kapuas,tokoh,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1634,Kepala Dinas Kesehatan Murung Raya,tokoh,1,Kalimantan Tengah,2026-09-02,2026-09-02
+N1635,Kepala Dinas Komunikasi dan Informatika Kalsel,tokoh,1,Kalimantan Selatan,2026-09-18,2026-09-18
+N1636,Kepala Dinas Lingkungan Hidup dan Kehutanan Kabupaten Kapuas,tokoh,1,Kalimantan Tengah,2026-09-16,2026-09-16
+N1637,Kepala Dinas Pendidikan Kabupaten Banjar,tokoh,1,Kalimantan Selatan,2026-08-29,2026-08-29
+N1638,Kepala Dinas Pendidikan Mimika,tokoh,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1639,Kepala Dinas Pendidikan dan Kebudayaan Kutim,tokoh,1,Kalimantan Timur,2026-10-09,2026-10-09
+N1640,Kepala Dinas Pendidikan dan Kebudayaan Papua Selatan,tokoh,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1641,Kepala Dinas Pendidikan dan Kebudayaan Singkawang,tokoh,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1642,Kepala Dinas Perhubungan Kalteng,tokoh,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-24,2026-09-24
+N1643,Kepala Dinkes,tokoh,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N1644,Kepala Dinkes Kalbar,tokoh,1,Kalimantan Barat,2026-08-30,2026-08-30
+N1645,Kepala Dishut Kalteng,tokoh,1,Kalimantan Tengah,2026-09-16,2026-09-16
+N1646,Kepala Kantor Perwakilan Pontianak KIPP,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1647,Kepala Kantor Wilayah KemenHAM Kaltim,tokoh,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1648,Kepala LKBN ANTARA Biro Kalbar,tokoh,1,Kalimantan Barat,2026-09-09,2026-09-09
+N1649,Kepala OJK Kalteng,tokoh,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1650,Kepala Pelaksana BPBD Kabupaten Kapuas,tokoh,1,Kalimantan Tengah,2026-08-17,2026-08-17
+N1651,Kepala Pelaksana BPBD Kota Banjarbaru,tokoh,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N1652,Kepala Pelaksana BPBD Kukar,tokoh,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1653,Kepala Polda Kaltim Inspektur Jenderal Polisi,tokoh,1,Kalimantan Timur,2026-10-29,2026-10-29
+N1654,Kepala Pusat Penerangan Muhammad,tokoh,1,Kalimantan Selatan,2026-10-26,2026-10-26
+N1655,Kepala Pusat Riset Ekologi BRIN,tokoh,1,Kalimantan Barat,2026-10-30,2026-10-30
+N1656,Kepala Regu I Disdamkarmat Kotim,tokoh,1,Kalimantan Barat;Kalimantan Tengah,2026-09-16,2026-09-16
+N1657,Kepala SAR Banjarmasin,tokoh,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-26,2026-09-26
+N1658,Kepala SLB Tunas Bangsa Kota Balikpapan,tokoh,1,Kalimantan Timur,2026-10-28,2026-10-28
+N1659,Kepala SMKN 1 Bukit Santuai,tokoh,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1660,Kepala SMKN 1 Timpah,tokoh,1,Kalimantan Tengah,2026-09-15,2026-09-15
+N1661,Kepala Sekolah Rakyat Kotim,tokoh,1,Kalimantan Tengah,2026-09-09,2026-09-09
+N1662,Kepala Sekolah SD Islam NU Kota Palangka Raya Kota Palangka Raya,tokoh,1,Kalimantan Tengah,2026-08-27,2026-08-27
+N1663,Kepala Seksi Humas RSJ Sambang Lihum,tokoh,1,Kalimantan Selatan,2026-09-24,2026-09-24
+N1664,Kepolisian Daerah (Polda) Kalsel,lembaga,1,Kalimantan Selatan,2026-09-09,2026-09-09
+N1665,Kepolisian Daerah (Polda) Kalteng,lembaga,1,Kalimantan Tengah,2026-09-04,2026-09-04
+N1666,Kepolisian Resor Kota (Polresta) Samarinda,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1667,Kepolisian daerah (Polda) Jambi,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1668,Kesiapsiagaan Bencana BPBD Kalsel,lembaga,1,Kalimantan Selatan,2026-08-22,2026-08-22
+N1669,Kesiapsiagaan Bencana Badan Penanggulangan Bencana Daerah (BPBD) Kalsel,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1670,Kesiapsiagaan Tanggap Darurat (TKTD) PT SAM,lembaga,1,Kalimantan Selatan,2026-10-18,2026-10-18
+N1671,Ketua Asosiasi Hotel Bujet Malaysia,tokoh,1,Kalimantan Timur,2026-10-27,2026-10-27
+N1672,Ketua Asosiasi Hotel Malaysia,tokoh,1,Kalimantan Timur,2026-10-27,2026-10-27
+N1673,Ketua Baznas RI,tokoh,1,Kalimantan Barat;Kalimantan Selatan,2026-09-04,2026-09-04
+N1674,Ketua Baznas/Bazis DKI Jakarta,tokoh,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1675,Ketua DPD RI,tokoh,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1676,Ketua DPRD Kalsel,tokoh,1,Kalimantan Selatan,2026-08-20,2026-08-20
+N1677,Ketua FSBKS Kalbar,tokoh,1,Kalimantan Barat,2026-09-08,2026-09-08
+N1678,Ketua I DPRD Kalteng,tokoh,1,Kalimantan Tengah,2026-10-23,2026-10-23
+N1679,Ketua Internal Komnas HAM,tokoh,1,Kalimantan (umum),2026-10-21,2026-10-21
+N1680,Ketua KONI Kobar,tokoh,1,Kalimantan Tengah,2026-08-15,2026-08-15
+N1681,Ketua Komisi III DPR RI,tokoh,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1682,Ketua Komisi IV DPR RI,tokoh,1,Kalimantan (umum),2026-08-20,2026-08-20
+N1683,Ketua Komisi X DPR,tokoh,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1684,Ketua MK,tokoh,1,Kalimantan Tengah,2026-10-09,2026-10-09
+N1685,Ketua MUI Pulang Pisau,tokoh,1,Kalimantan Tengah,2026-08-05,2026-08-05
+N1686,Ketua OSIS SMAN 1 Muara Teweh,tokoh,1,Kalimantan Tengah,2026-10-26,2026-10-26
+N1687,Ketua PW GP Ansor Kalteng,tokoh,1,Kalimantan Tengah,2026-08-06,2026-08-06
+N1688,Ketua Panitia Nasional Merah Muda Fest 2026,tokoh,1,Kalimantan (umum),2026-10-25,2026-10-25
+N1689,Ketua Senat Serdik Sespimti Angkatan 36,tokoh,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1690,Ketua Senat Serdik Sespimti Polri Angkatan 36,tokoh,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1691,Ketua TP PKK Pontianak,tokoh,1,Kalimantan Barat,2026-08-20,2026-08-20
+N1692,Ketua Tim Drone,tokoh,1,Kalimantan Tengah,2026-10-23,2026-10-23
+N1693,Ketua Tim Relawan,tokoh,1,Kalimantan Barat,2026-10-10,2026-10-10
+N1694,Ketua Tim Satgas Penyuluhan Mabes,tokoh,1,Kalimantan Barat,2026-09-17,2026-09-17
+N1695,Ketua Umum PDIP,tokoh,1,Kalimantan (umum),2026-10-11,2026-10-11
+N1696,Ketua Umum PP GP Ansor,tokoh,1,Kalimantan Tengah,2026-08-06,2026-08-06
+N1697,Ketua Umum PP Muhammadiyah,tokoh,1,Kalimantan (umum),2026-10-21,2026-10-21
+N1698,Ketua Umum Partai NasDem,tokoh,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1699,Ketua Umum Tanggap Bencana dan Lingkungan Hidup PNKT,tokoh,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1700,Ketua Yayasan Mahatir Muhammad,tokoh,1,Kalimantan Selatan,2026-09-03,2026-09-03
+N1701,Koalisi,lembaga,1,Kalimantan (umum),2026-08-31,2026-08-31
+N1702,Kodam (Kasdam) VI/Mulawarman,lembaga,1,Kalimantan Timur,2026-08-30,2026-08-30
+N1703,Kodam V/Brawijaya,lembaga,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1704,Kodam VI/Mulawarman,lembaga,1,Kalimantan Timur,2026-08-26,2026-08-26
+N1705,Kodim (Dandim) 1018/Gunung Mas,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1706,Kodim 0905/Balikpapan,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1707,Kodim 1011/Kuala Kapuas,lembaga,1,Kalimantan Tengah,2026-10-23,2026-10-23
+N1708,Kodim 1012 Buntok,lembaga,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1709,Komandan Batalyon A Pelopor Brimobda NTB,tokoh,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1710,Komandan Kegiatan Bantuan Bencana Pasukan Bela Diri Jepang,tokoh,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1711,Komandan Kodim 0905/Balikpapan,tokoh,1,Kalimantan Timur,2026-08-30,2026-08-30
+N1712,Komandan Kompi 2 Satbrimob Polda Kalteng,tokoh,1,Kalimantan Tengah,2026-08-28,2026-08-28
+N1713,Komandan Korps Brimob Polri,tokoh,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1714,Komandan Lanud Supadio Pertama,tokoh,1,Kalimantan Barat,2026-08-22,2026-08-22
+N1715,Komandan Lanud Syamsudin Noor,tokoh,1,Kalimantan Selatan,2026-08-26,2026-08-26
+N1716,Komandan Satuan Brimob Polda Kalsel,tokoh,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N1717,Komando Daerah Militer (Kodam) XXII/Tambun Bungai,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1718,Komando Militer (Kodam) XXII/Tambun Bungai,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-01,2026-09-01
+N1719,Komisi I DPR,lembaga,1,Kalimantan (umum),2026-08-27,2026-08-27
+N1720,Komisi I DPR RI,lembaga,1,Kalimantan Barat,2026-10-16,2026-10-16
+N1721,Komisi I DPRD Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-04,2026-10-04
+N1722,Komisi I DPRD Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-05,2026-10-05
+N1723,Komisi I Dewan,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1724,Komisi II DPRD Kalteng,lembaga,1,Kalimantan Tengah,2026-10-08,2026-10-08
+N1725,Komisi III DPR RI,lembaga,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1726,Komisi III DPRD Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N1727,Komisi III DPRD Palangka Raya,lembaga,1,Kalimantan Tengah,2026-09-29,2026-09-29
+N1728,Komisi IV DPR Fraksi PKB,lembaga,1,Kalimantan Tengah;Kalimantan Timur,2026-10-13,2026-10-13
+N1729,Komisi Pemberantasan Korupsi,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1730,Komisi V DPR RI,lembaga,1,Kalimantan (umum),2026-09-01,2026-09-01
+N1731,Komisi X DPR,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1732,Komisi XII DPR RI,lembaga,1,Kalimantan (umum),2026-09-04,2026-09-04
+N1733,Kompi 2 Satbrimob Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-08-28,2026-08-28
+N1734,Komunikasi Pemerintah,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1735,Konservasi Kawasan Kemenhut,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1736,Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1737,Koordinator Pusat FKBK,tokoh,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1738,Korem (Danrem) 091/ASN,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N1739,Korem 091/ASN,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N1740,Kriminal Khusus (Dir Krimsus) Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-10-24,2026-10-24
+N1741,LAPAN,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-25,2026-08-25
+N1742,LAZIS,lembaga,1,Kalimantan Barat,2026-09-09,2026-09-09
+N1743,LH Malaysia,lembaga,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1744,LH Singapura,lembaga,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1745,LPHD Lobang,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1746,LPHD Tebangan,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1747,LS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1748,Laka Satlantas Polresta Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1749,Lantas Polres Banjar,lembaga,1,Kalimantan Selatan,2026-08-19,2026-08-19
+N1750,Lantas Polresta Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1751,Lanud Supadio,lembaga,1,Kalimantan Barat,2026-08-21,2026-08-21
+N1752,Lanud Supadio Pontianak,lembaga,1,Kalimantan Barat,2026-09-20,2026-09-20
+N1753,Lapangan penangan Ka BPBD Kota Tarakan,lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1754,Lembaga Pengelola Hutan Desa (LPHD) Pemangkat,lembaga,1,Kalimantan Barat,2026-09-10,2026-09-10
+N1755,Lingkungan Hidup/Kepala Badan Pengendalian Lingkungan Hidup,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1756,Lingkungan Hidup/Wakil Kepala Badan Pengendalian Lingkungan Hidup,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N1757,Lurah Petuk Katimpun,tokoh,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1758,MAS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1759,MDLA,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1760,MIB,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1761,MJSP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1762,MK,lembaga,1,Kalimantan Tengah,2026-10-09,2026-10-09
+N1763,MKS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1764,MMP,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1765,MPA Kerabat,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1766,MPM,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N1767,MPR,lembaga,1,Kalimantan (umum),2026-10-11,2026-10-11
+N1768,MPS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1769,MRU,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N1770,MTI,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1771,Manager BORA-COP,tokoh,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1772,Manager KIPP,tokoh,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1773,Manajer KHDTK Samboja,tokoh,1,Kalimantan Timur,2026-09-03,2026-09-03
+N1774,Manajer PT PLN Nusantara Power Unit Pembangkitan Kapuas,tokoh,1,Kalimantan Barat,2026-09-09,2026-09-09
+N1775,Markas PMI Kobar,lembaga,1,Kalimantan Tengah,2026-10-24,2026-10-24
+N1776,Masyarakat Peduli Api (MPA) Batara,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1777,Masyarakat Peduli Api (MPA) Teluk Dalam,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-22,2026-08-22
+N1778,Menteri Hukum,tokoh,1,Kalimantan (umum),2026-09-17,2026-09-17
+N1779,Menteri Investasi/CEO,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1780,Menteri Keberlanjutan dan Lingkungan Singapura,tokoh,1,Kalimantan (umum),2026-10-17,2026-10-17
+N1781,Menteri Kebudayaan,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1782,Menteri Kehutanan Republik Indonesia,tokoh,1,Kalimantan Barat;Kalimantan Tengah,2026-08-28,2026-08-28
+N1783,Menteri Kelautan dan Perikanan,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1784,Menteri Kesehatan Singapura,tokoh,1,Kalimantan (umum),2026-10-14,2026-10-14
+N1785,Menteri Malaysia dan Brunei,tokoh,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1786,Menteri P2MI,tokoh,1,Kalimantan Tengah,2026-10-12,2026-10-12
+N1787,Menteri Perhubungan Sarawak,tokoh,1,Kalimantan Timur,2026-08-13,2026-08-13
+N1788,Menteri Pertahanan Australia,tokoh,1,Kalimantan (umum),2026-08-29,2026-08-29
+N1789,Menteri Perumahan dan Kawasan Permukiman,tokoh,1,Kalimantan (umum),2026-09-02,2026-09-02
+N1790,Menteri Sumber Daya Alam dan Lingkungan Malaysia,tokoh,1,Kalimantan (umum),2026-08-20,2026-08-20
+N1791,Meteorologi Publik BMKG,lembaga,1,Kalimantan Timur,2026-09-28,2026-09-28
+N1792,NCBI,lembaga,1,Kalimantan (umum),2026-09-01,2026-09-01
+N1793,NHK World,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N1794,NRES,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1795,OFI UK,lembaga,1,Kalimantan Tengah,2026-09-05,2026-09-05
+N1796,OJK,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1797,OJK Kalteng,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1798,OPD Pemerintah Kota,lembaga,1,Kalimantan Tengah,2026-10-08,2026-10-08
+N1799,OSIS SMA,lembaga,1,Kalimantan Tengah,2026-10-26,2026-10-26
+N1800,OSIS SMAN,lembaga,1,Kalimantan Tengah,2026-10-26,2026-10-26
+N1801,Operasi Aman Nusa II Polres Kubu Raya,lembaga,1,Kalimantan Barat,2026-08-29,2026-08-29
+N1802,Operasional Modifikasi Cuaca BMKG,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-09-26,2026-09-26
+N1803,Operasional Program Yayasan Inisiasi Alam Rehabilitasi Indonesia,lembaga,1,Kalimantan Barat,2026-09-05,2026-09-05
+N1804,Organisasi Kesehatan Dunia,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N1805,Organisasi kemanusiaan,lembaga,1,Kalimantan Barat,2026-09-03,2026-09-03
+N1806,Organisasi non-pemerintah Pantau Gambut,lembaga,1,Kalimantan (umum),2026-10-16,2026-10-16
+N1807,P2MI,lembaga,1,Kalimantan Tengah,2026-10-12,2026-10-12
+N1808,P3K,lembaga,1,Kalimantan Timur,2026-08-12,2026-08-12
+N1809,PBPH,lembaga,1,Kalimantan Selatan,2026-08-16,2026-08-16
+N1810,PDI Perjuangan,lembaga,1,Kalimantan (umum),2026-10-11,2026-10-11
+N1811,PIC Civil Aviation Publication Team (CAPT) Bandara,lembaga,1,Kalimantan Tengah,2026-09-18,2026-09-18
+N1812,PKN,lembaga,1,Kalimantan Utara,2026-08-13,2026-08-13
+N1813,PM,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1814,PMA,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1815,PMK,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1816,PMK Kota,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1817,PODSI,lembaga,1,Kalimantan Barat,2026-08-28,2026-08-28
+N1818,PPKT,lembaga,1,Kalimantan (umum),2026-08-21,2026-08-21
+N1819,PRIMA,lembaga,1,Kalimantan Timur,2026-10-12,2026-10-12
+N1820,PRO COP,lembaga,1,Kalimantan Timur,2026-10-06,2026-10-06
+N1821,PW,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1822,PWI,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1823,PWN,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1824,Pakar Bidang Kebakaran Hutan dan Lahan Fakultas Kehutanan UGM,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1825,Palang Merah Indonesia (PMI) Kobar,lembaga,1,Kalimantan Tengah,2026-10-24,2026-10-24
+N1826,Pelaksana (Kalaksa) BPBD Berau,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1827,Pelaksana Badan Penanggulangan Bencana dan Pemadam Kebakaran (BPBPK) Kalteng,lembaga,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N1828,Pelaksana Kepala Dinas Pendidikan dan Kebudayaan (Disdikbud) Samarinda,lembaga,1,Kalimantan Timur,2026-09-17,2026-09-17
+N1829,Pelaksana Tugas (Plt) Kepala Badan Penanggulangan Bencana Daerah (BPBD) Kalbar,lembaga,1,Kalimantan Barat,2026-09-10,2026-09-10
+N1830,Pelaksana Tugas (Plt) Kepala Dinas Kehutanan Kaltim,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1831,Pelaksana Tugas (Plt) Kepala Pelaksana BPBD Kalbar,lembaga,1,Kalimantan Barat,2026-10-06,2026-10-06
+N1832,Pelaksana Tugas Kepala BPBD Kalbar,lembaga,1,Kalimantan Barat,2026-08-05,2026-08-05
+N1833,Pelaksana Tugas Kepala Dinas Kehutanan Kaltim,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1834,Pelaksana Tugas Kepala Dinas Pendidikan Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-18,2026-08-18
+N1835,Pelaksana Tugas Kepala Pelaksana BPBD Kabupaten Pulang Pisau,lembaga,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1836,"Pelaksana Tugas Kepala Pusat Data, Informasi dan Komunikasi Kebencanaan BNPB",lembaga,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1837,Pembinaan Masyarakat (Dirbinmas) Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-12,2026-09-12
+N1838,Pembinaan Masyarakat Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-10-27,2026-10-27
+N1839,Pemerintah (Pemprov) Jambi,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1840,Pemerintah (Pemprov) Kalbar,lembaga,1,Kalimantan Barat,2026-09-10,2026-09-10
+N1841,Pemerintah Daerah Kabupaten Pulang,lembaga,1,Kalimantan Tengah,2026-08-20,2026-08-20
+N1842,Pemerintah Hindia Belanda,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N1843,Pemerintah Jawa Timur,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-10,2026-08-10
+N1844,Pemerintah Kecamatan Kotawaringin Lama,lembaga,1,Kalimantan Tengah,2026-09-10,2026-09-10
+N1845,Pemerintah Malaysia,lembaga,1,Kalimantan (umum),2026-08-22,2026-08-22
+N1846,Pemerintah Pusat,lembaga,1,Kalimantan Timur,2026-10-16,2026-10-16
+N1847,Pemerintah daerah setempat,lembaga,1,Kalimantan Selatan,2026-08-23,2026-08-23
+N1848,Pemerintah dan kabupaten,lembaga,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1849,Pemerintah desa,lembaga,1,Kalimantan Tengah,2026-10-26,2026-10-26
+N1850,Pemerintah kabupaten,lembaga,1,Kalimantan Tengah,2026-08-24,2026-08-24
+N1851,Pemerintah kecamatan,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1852,Pemerintah kelurahan,lembaga,1,Kalimantan Tengah,2026-08-03,2026-08-03
+N1853,Pemerintah kolonial Belanda,lembaga,1,Kalimantan Tengah,2026-09-11,2026-09-11
+N1854,Pemkab (Pemkab) Barito Utara,lembaga,1,Kalimantan Tengah,2026-09-18,2026-09-18
+N1855,Pemkab (Pemkab) Kutai Barat,lembaga,1,Kalimantan Timur,2026-09-20,2026-09-20
+N1856,Pemkab Banjar,lembaga,1,Kalimantan Selatan,2026-08-29,2026-08-29
+N1857,Pemkab Barito Kuala,lembaga,1,Kalimantan Selatan,2026-10-22,2026-10-22
+N1858,Pemkab Barito Selatan,lembaga,1,Kalimantan Tengah,2026-09-03,2026-09-03
+N1859,Pemkab Barito Utara,lembaga,1,Kalimantan Tengah,2026-10-05,2026-10-05
+N1860,Pemkab Gumas,lembaga,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N1861,Pemkab Kayong,lembaga,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1862,Pemkab Kubar,lembaga,1,Kalimantan Timur,2026-09-20,2026-09-20
+N1863,Pemkab Kukar,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1864,Pemkab Kutai Kartanegara,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1865,Pemkab Kutai Kartanegara dan Penajam,lembaga,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1866,Pemkab Lamandau,lembaga,1,Kalimantan Tengah,2026-09-24,2026-09-24
+N1867,Pemkab Malinau,lembaga,1,Kalimantan Utara,2026-10-16,2026-10-16
+N1868,Pemkab Mimika,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1869,Pemkab Nabire,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1870,Pemkab Paser,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1871,Pemkab Penajam Paser Utara,lembaga,1,Kalimantan Timur,2026-08-09,2026-08-09
+N1872,Pemkab Sukamara,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N1873,Pemkot (Pemko,lembaga,1,Kalimantan Tengah,2026-09-08,2026-09-08
+N1874,Pemkot (Pemkot) Banjarbaru,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N1875,Pemkot (Pemkot) Pontianak,lembaga,1,Kalimantan Barat,2026-08-10,2026-08-10
+N1876,Pemkot (Pemkot) Sorong,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1877,Pemkot Banjarmasin,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-10-27,2026-10-27
+N1878,Pemprov Jawa Timur,lembaga,1,Kalimantan (umum),2026-10-23,2026-10-23
+N1879,Pemprov Kaltara,lembaga,1,Kalimantan Utara,2026-09-02,2026-09-02
+N1880,Pemprov Papua Tengah,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1881,Pemprov setempat,lembaga,1,Kalimantan Tengah,2026-09-23,2026-09-23
+N1882,Pencegahan dan Penanganan Pengaduan Kehutanan Kemenhut,lembaga,1,Kalimantan Selatan,2026-08-27,2026-08-27
+N1883,Pendampingan Daerah Satgas Supervisi Pengendalian Karhutla Kemenhut,lembaga,1,Kalimantan Tengah,2026-09-18,2026-09-18
+N1884,Pendampingan Daerah Satgas Supervisi Pengendalian Karhutla Kementerian Kehutanan,lembaga,1,Kalimantan Tengah,2026-09-19,2026-09-19
+N1885,Pendayagunaan Sumber Daya dan Pengamanan Hutan Kemenhut,lembaga,1,Kalimantan Barat,2026-08-26,2026-08-26
+N1886,Penegakan Hukum (Gakkum) Kemenhut,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-09-05,2026-09-05
+N1887,Pengamatan BMKG,lembaga,1,Kalimantan Utara,2026-08-24,2026-08-24
+N1888,Pengembangan Destinasi Dinas Pariwisata Kobar,lembaga,1,Kalimantan Tengah,2026-08-24,2026-08-24
+N1889,Pengembangan Destinasi Dinas Pariwisata Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-07,2026-10-07
+N1890,Pengendalian Kebakaran Lahan KLH/Badan Pengendalian Lingkungan Hidup,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-09-05,2026-09-05
+N1891,Penmas Bidhumas Polda Kalbar,lembaga,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1892,Person In Charge (PIC) Civil Aviation Publication Team (CAPT) Bandara,lembaga,1,Kalimantan Tengah,2026-09-20,2026-09-20
+N1893,Perum Bulog,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N1894,Pesawat Udara Ditjen Perhubungan Udara Kemenhub,lembaga,1,Kalimantan (umum),2026-08-23,2026-08-23
+N1895,Pidum Kejari Bengkayang,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1896,Pjs General Manager PT Angkasa Pura Indonesia Bandara Internasional Supadio,lembaga,1,Kalimantan Barat,2026-08-31,2026-08-31
+N1897,Pleton Tim Reaksi Cepat (TRC) BPBD Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-26,2026-10-26
+N1898,Plt Kesbangpol,tokoh,1,Kalimantan Tengah,2026-08-31,2026-08-31
+N1899,"Plt.Kepala Pusat Data, Informasi, dan Komunikasi Kebencanaan BNPB",lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-30,2026-08-30
+N1900,Polda Aceh,lembaga,1,Kalimantan (umum),2026-09-04,2026-09-04
+N1901,Polda Lampung,lembaga,1,Kalimantan (umum),2026-09-04,2026-09-04
+N1902,Polda Metro Jaya,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1903,Polda Nusa,lembaga,1,Kalimantan Tengah,2026-10-16,2026-10-16
+N1904,Polda setempat,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N1905,"Polda,”",lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1906,Polres Balangan,lembaga,1,Kalimantan Selatan,2026-10-27,2026-10-27
+N1907,Polres Bengkayang,lembaga,1,Kalimantan Barat,2026-09-16,2026-09-16
+N1908,Polres Bontang,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1909,Polres Bulungan,lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N1910,Polres HSS,lembaga,1,Kalimantan Selatan,2026-08-21,2026-08-21
+N1911,Polres Kapuas Hulu,lembaga,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1912,Polres Kukar,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N1913,Polres Mahakam Ulu,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1914,Polres Penajam,lembaga,1,Kalimantan Timur,2026-08-31,2026-08-31
+N1915,Polres Penajam Paser Utara,lembaga,1,Kalimantan Timur,2026-10-29,2026-10-29
+N1916,Polres Pulang,lembaga,1,Kalimantan Tengah,2026-09-22,2026-09-22
+N1917,Polres Sarolangun,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1918,Polres Seruyan,lembaga,1,Kalimantan Tengah,2026-09-20,2026-09-20
+N1919,Polres Sukamara,lembaga,1,Kalimantan Tengah,2026-09-01,2026-09-01
+N1920,Polres Tana Toraja,lembaga,1,Kalimantan Timur,2026-10-15,2026-10-15
+N1921,Polres Tanah Bumbu,lembaga,1,Kalimantan Selatan,2026-08-28,2026-08-28
+N1922,Polres Tanjabbar,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1923,Polres Tebo,lembaga,1,Kalimantan (umum),2026-08-25,2026-08-25
+N1924,Polres/Ta,lembaga,1,Kalimantan Tengah,2026-09-12,2026-09-12
+N1925,Polsek,lembaga,1,Kalimantan Tengah,2026-09-03,2026-09-03
+N1926,Polsek Baamang,lembaga,1,Kalimantan Tengah,2026-08-19,2026-08-19
+N1927,Polsek Basarang,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1928,Polsek Bulik,lembaga,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1929,Polsek Dusun Selatan,lembaga,1,Kalimantan Tengah,2026-09-21,2026-09-21
+N1930,Polsek Gunung Tabur,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N1931,Polsek Ketapang,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1932,Polsek Kota Besi,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1933,Polsek Matan Hilir Utara,lembaga,1,Kalimantan Barat,2026-08-30,2026-08-30
+N1934,Polsek Pontianak Selatan,lembaga,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1935,Polsek Rasau Jaya,lembaga,1,Kalimantan Barat,2026-08-12,2026-08-12
+N1936,Polsek Samarinda Kota,lembaga,1,Kalimantan Timur,2026-09-17,2026-09-17
+N1937,Polsek Samarinda Ulu,lembaga,1,Kalimantan Timur,2026-10-15,2026-10-15
+N1938,Polsek Samboja,lembaga,1,Kalimantan Timur,2026-08-23,2026-08-23
+N1939,Polsek Sebangau Kuala,lembaga,1,Kalimantan Tengah,2026-08-11,2026-08-11
+N1940,Polsek Tarakan Utara,lembaga,1,Kalimantan Utara,2026-08-26,2026-08-26
+N1941,Polsek Telawang,lembaga,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N1942,Polsek Tumbang Titi,lembaga,1,Kalimantan Barat,2026-08-07,2026-08-07
+N1943,Polsek Utara,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N1944,Pontianak Balai Konservasi Sumber Daya Alam (BKSDA) Kalbar,lembaga,1,Kalimantan Barat,2026-09-01,2026-09-01
+N1945,Posko Satgas Gakkum Karhutla Ditreskrimsus Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-09-12,2026-09-12
+N1946,Prakirawan BMKG Bandara H Asan Sampit,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1947,Prakirawan BMKG Iskandar,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1948,Prakirawan BMKG Iskandar Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N1949,Prakirawan BMKG Iskandar Pangkalan Bun,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N1950,Prakirawan BMKG Makassar,lembaga,1,Kalimantan (umum),2026-10-04,2026-10-04
+N1951,Prakirawan BMKG Pangkalpinang,lembaga,1,Kalimantan (umum),2026-10-13,2026-10-13
+N1952,Prakirawan BMKG Stamet H Asan Kotim,lembaga,1,Kalimantan Tengah,2026-09-18,2026-09-18
+N1953,Prakirawan BMKG Tjilik Riwut Palangka Raya,lembaga,1,Kalimantan Tengah,2026-09-14,2026-09-14
+N1954,Presiden Bidang Pembinaan Generasi Muda dan Pekerja Seni,tokoh,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N1955,Presiden Mesir,tokoh,1,Kalimantan (umum),2026-10-11,2026-10-11
+N1956,Pusat Data dan Informasi (Pusdatin) BNPB,lembaga,1,Kalimantan (umum),2026-08-24,2026-08-24
+N1957,"Pusat Data, Informasi dan Komunikasi Bencana BNPB",lembaga,1,Kalimantan Tengah,2026-08-22,2026-08-22
+N1958,Pusat Krisis Kesehatan Kemenkes,lembaga,1,Kalimantan Barat;Kalimantan Selatan;Kalimantan Tengah;Kalimantan Timur,2026-08-26,2026-08-26
+N1959,Pusat Pengendalian Operasi (Pusdalops) BPBD Kaltim,lembaga,1,Kalimantan Timur,2026-08-27,2026-08-27
+N1960,Pusat Riset Iklim dan Atmosfer (PRIMA) Badan,lembaga,1,Kalimantan Timur,2026-10-04,2026-10-04
+N1961,RAPI,lembaga,1,Kalimantan Tengah,2026-09-14,2026-09-14
+N1962,RAS,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1963,RKP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1964,RT,lembaga,1,Kalimantan Utara,2026-08-23,2026-08-23
+N1965,Raya Komando Daerah Militer (Kodam) XXII Tambun Bungai,lembaga,1,Kalimantan Tengah,2026-10-14,2026-10-14
+N1966,Raya Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-09-01,2026-09-01
+N1967,Rektor Universitas Jenderal Soedirman,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N1968,Reserse Kriminal Khusus (Dirreskrimsus) Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-10-26,2026-10-26
+N1969,Reserse Kriminal Khusus Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N1970,Reskrim Polres Berau,lembaga,1,Kalimantan Timur,2026-09-01,2026-09-01
+N1971,Reskrim Polres Kapuas,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-09-07,2026-09-07
+N1972,Reskrim Polres Pulang Pisau,lembaga,1,Kalimantan Tengah,2026-08-10,2026-08-10
+N1973,Reskrim Polresta Pontianak,lembaga,1,Kalimantan Barat,2026-10-14,2026-10-14
+N1974,Reskrimsus Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-09-18,2026-09-18
+N1975,SAE,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1976,SAR Banjarmasin,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-26,2026-09-26
+N1977,SAR Direktorat Samapta Polda Kalbar,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N1978,SAR Ketapang,lembaga,1,Kalimantan Barat,2026-08-05,2026-08-05
+N1979,SCMP,lembaga,1,Kalimantan Timur,2026-08-13,2026-08-13
+N1980,SDA,lembaga,1,Kalimantan (umum),2026-09-15,2026-09-15
+N1981,SDF,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N1982,SDF Jepang,lembaga,1,Kalimantan (umum),2026-09-30,2026-09-30
+N1983,SIPONGI,lembaga,1,Kalimantan Timur,2026-09-14,2026-09-14
+N1984,SKJ,lembaga,1,Kalimantan Selatan,2026-10-21,2026-10-21
+N1985,SKM,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1986,SKS,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N1987,SLB,lembaga,1,Kalimantan Timur,2026-10-28,2026-10-28
+N1988,SNP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1989,SRE Indonesia,lembaga,1,Kalimantan Barat,2026-10-10,2026-10-10
+N1990,STP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1991,SYP,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N1992,Samapta Polda Kaltara,lembaga,1,Kalimantan Utara,2026-08-13,2026-08-13
+N1993,Samapta Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-28,2026-10-28
+N1994,Samarinda Badan Penanggulangan Bencana Daerah (BPBD) Kaltim,lembaga,1,Kalimantan Timur,2026-08-21,2026-08-21
+N1995,Samarinda Dinas Kehutanan Kaltim,lembaga,1,Kalimantan Timur,2026-08-25,2026-08-25
+N1996,Samarinda Kantor Wilayah Kementerian Hak Asasi Manusia (KemenHAM) Kaltim,lembaga,1,Kalimantan Timur,2026-09-04,2026-09-04
+N1997,Satbrimob Polda Bali,lembaga,1,Kalimantan Barat,2026-08-24,2026-08-24
+N1998,Satbrimob Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-08-28,2026-08-28
+N1999,Satbrimob Polda Kaltim,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N2000,Satbrimob Polda Nusa Tenggara Barat,lembaga,1,Kalimantan Tengah,2026-10-19,2026-10-19
+N2001,Satbrimobda Polda Bali,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N2002,Satgas Darat gabungan TNI/Polri,lembaga,1,Kalimantan Barat,2026-08-07,2026-08-07
+N2003,Satgas Darurat Karhutla,lembaga,1,Kalimantan Tengah,2026-09-06,2026-09-06
+N2004,Satgas Edukasi dalam Operasi Aman Nusa II bersama,lembaga,1,Kalimantan Selatan,2026-09-09,2026-09-09
+N2005,Satgas Gakkum Ops,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N2006,Satgas Informasi BPBD Kalbar,lembaga,1,Kalimantan Barat,2026-08-22,2026-08-22
+N2007,Satgas Karhutla Kalteng,lembaga,1,Kalimantan Tengah,2026-08-07,2026-08-07
+N2008,Satgas Karhutla Kota Palangka Raya,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N2009,Satgas Karhutla Pemerintah Kalteng,lembaga,1,Kalimantan Tengah,2026-08-10,2026-08-10
+N2010,Satgas Karhutla Polres Kotawaringin Timur,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-08-03,2026-08-03
+N2011,Satgas Karhutla Polres Kotim,lembaga,1,Kalimantan Barat;Kalimantan Tengah,2026-09-02,2026-09-02
+N2012,Satgas Karhutla dan kabupaten,lembaga,1,Kalimantan Tengah,2026-08-07,2026-08-07
+N2013,Satgas Nasional,lembaga,1,Kalimantan Barat,2026-09-30,2026-09-30
+N2014,Satgas Operasi Aman Nusa Polresta Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-04,2026-08-04
+N2015,Satgas PKH,lembaga,1,Kalimantan (umum),2026-09-07,2026-09-07
+N2016,Satgas Pemburu Api,lembaga,1,Kalimantan Tengah,2026-09-04,2026-09-04
+N2017,Satgas Penyuluhan Mabes TNI,lembaga,1,Kalimantan Barat,2026-09-17,2026-09-17
+N2018,Satgas Udara,lembaga,1,Kalimantan Tengah,2026-09-17,2026-09-17
+N2019,Satgas Udara BPBD Kalbar,lembaga,1,Kalimantan Barat,2026-08-17,2026-08-17
+N2020,Satreskrim Polres Kotawaringin Barat,lembaga,1,Kalimantan Tengah,2026-10-20,2026-10-20
+N2021,Satreskrim Polres Kotim,lembaga,1,Kalimantan Tengah,2026-09-02,2026-09-02
+N2022,Satreskrim Polres Melawi,lembaga,1,Kalimantan Barat,2026-09-22,2026-09-22
+N2023,Satreskrim Polresta Palangka Raya,lembaga,1,Kalimantan Tengah,2026-08-04,2026-08-04
+N2024,Satreskrim Polresta Samarinda,lembaga,1,Kalimantan Timur,2026-09-17,2026-09-17
+N2025,Satuan (Dansat) Brimob Kepolisian Daerah (Polda) Kaltara,lembaga,1,Kalimantan Utara,2026-09-06,2026-09-06
+N2026,Satuan Brigade Mobil (Satbrimob) Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-13,2026-09-13
+N2027,Satuan Brigade Mobil (Satbrimob) Polda Kalteng,lembaga,1,Kalimantan Tengah,2026-10-17,2026-10-17
+N2028,Satuan Brimob Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N2029,Satuan Brimob Polda Kaltara,lembaga,1,Kalimantan Utara,2026-09-13,2026-09-13
+N2030,Satuan Lalu Lintas Polres Kotim,lembaga,1,Kalimantan Tengah,2026-10-22,2026-10-22
+N2031,Satuan Reskrim Polres Banjarbaru,lembaga,1,Kalimantan Selatan,2026-09-02,2026-09-02
+N2032,Satuan Tugas (Satgas) Udara Kebakaran Hutan dan Lahan (Karhutla) Kalsel,lembaga,1,Kalimantan Selatan,2026-09-16,2026-09-16
+N2033,Sekolah,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N2034,Sekolah Ilmu dan Teknologi Hayati (SITH) ITB,lembaga,1,Kalimantan (umum),2026-09-07,2026-09-07
+N2035,Sekolah Ilmu dan Teknologi Hayati (SITH) Institut Teknologi Bandung,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N2036,Sekolah Staf dan Komando Tentara Nasional Indonesia,lembaga,1,Kalimantan Barat,2026-09-03,2026-09-03
+N2037,Sekolah Staf dan Pimpinan Tinggi,lembaga,1,Kalimantan Tengah,2026-09-06,2026-09-06
+N2038,Sekolah Staf dan Pimpinan Tinggi (Serdik Sespimti) Polri Angkatan 36,lembaga,1,Kalimantan Timur,2026-09-11,2026-09-11
+N2039,Sekretaris Daerah Gumas,tokoh,1,Kalimantan Tengah,2026-08-29,2026-08-29
+N2040,Sekretaris Daerah Kalteng,tokoh,1,Kalimantan Tengah,2026-10-01,2026-10-01
+N2041,Sekretaris Daerah Kapuas,tokoh,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N2042,Sekretaris Dewan Pengurus Wilayah Partai Kebangkitan Bangsa Kalsel,tokoh,1,Kalimantan Selatan,2026-10-21,2026-10-21
+N2043,Sekretaris Dinas Perkebunan Berau,tokoh,1,Kalimantan Timur,2026-09-03,2026-09-03
+N2044,Sekretaris Eksekutif GAPKI Kalsel,tokoh,1,Kalimantan Selatan,2026-08-23,2026-08-23
+N2045,Sekretaris Jenderal DPN HKTI,tokoh,1,Kalimantan Selatan,2026-09-20,2026-09-20
+N2046,Sekretaris Komisi II DPRD Kalteng,tokoh,1,Kalimantan Tengah,2026-10-08,2026-10-08
+N2047,Siaga Karhutla Satuan Brimob Polda Kalsel,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N2048,Staf Medis Fungsional Anak RSDI Banjarbaru,tokoh,1,Kalimantan Selatan,2026-09-10,2026-09-10
+N2049,Sub Seksi Operasi dan Siaga Basarnas Banten,lembaga,1,Kalimantan (umum),2026-10-21,2026-10-21
+N2050,Subbid Kesiapsiagaan Bidang Pencegahan dan Kesiapsiagaan BPBD Kalsel,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N2051,Subdit Tipidter Ditreskrimsus Polda,lembaga,1,Kalimantan Utara,2026-09-07,2026-09-07
+N2052,TAL,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N2053,TANAGUPA,lembaga,1,Kalimantan Barat,2026-08-25,2026-08-25
+N2054,TNI AD Kodim,lembaga,1,Kalimantan Utara,2026-08-22,2026-08-22
+N2055,TNI polri,lembaga,1,Kalimantan Utara,2026-09-01,2026-09-01
+N2056,TP 832,lembaga,1,Kalimantan Barat,2026-08-05,2026-08-05
+N2057,TPID,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N2058,TPID Kalteng,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N2059,TPK Banjarmasin,lembaga,1,Kalimantan Selatan,2026-10-16,2026-10-16
+N2060,TRC,lembaga,1,Kalimantan Timur,2026-10-17,2026-10-17
+N2061,TRC BPBD,lembaga,1,Kalimantan Tengah,2026-10-02,2026-10-02
+N2062,TSAK,lembaga,1,Kalimantan Tengah,2026-10-29,2026-10-29
+N2063,TWAP,lembaga,1,Kalimantan Timur,2026-09-17,2026-09-17
+N2064,Teknik Tambang PT BEK,lembaga,1,Kalimantan Timur,2026-09-20,2026-09-20
+N2065,UAI,lembaga,1,Kalimantan Barat,2026-10-29,2026-10-29
+N2066,UC Irvine,lembaga,1,Kalimantan (umum),2026-09-01,2026-09-01
+N2067,UGM,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N2068,UMY,lembaga,1,Kalimantan (umum),2026-08-28,2026-08-28
+N2069,UNAIR,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N2070,UNESCO,lembaga,1,Kalimantan Tengah,2026-09-11,2026-09-11
+N2071,UPT KPH Ketapang Selatan,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N2072,UPT KPH Wilayah Ketapang Selatan,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N2073,UPT KPHP Kapuas Hulu,lembaga,1,Kalimantan Tengah,2026-09-15,2026-09-15
+N2074,UPT Klimatologi Wilayah,lembaga,1,Kalimantan Selatan,2026-09-05,2026-09-05
+N2075,UPTD,lembaga,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N2076,UPTD KPHP dan KPHL,lembaga,1,Kalimantan Timur,2026-08-28,2026-08-28
+N2077,UPTD Kesatuan Pengelola Hutan Lindung (KPHL) Balikpapan,lembaga,1,Kalimantan Timur,2026-08-21,2026-08-21
+N2078,Umum Badan Pengurus Pusat Himpunan Pengusaha Muda Indonesia,lembaga,1,Kalimantan (umum),2026-09-24,2026-09-24
+N2079,Unit Pazam 734 Lanud HND,lembaga,1,Kalimantan Selatan,2026-09-17,2026-09-17
+N2080,Unit Pulbaket Polsek Tarakan Utara,lembaga,1,Kalimantan Utara,2026-08-26,2026-08-26
+N2081,Unit Resmob Satreskrim Polres Pulang Pisau,lembaga,1,Kalimantan Tengah,2026-08-26,2026-08-26
+N2082,Universitas Columbia,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N2083,Universitas Gadjah Mada,lembaga,1,Kalimantan Selatan;Kalimantan Tengah,2026-09-25,2026-09-25
+N2084,Universitas Harvard,lembaga,1,Kalimantan Tengah,2026-10-30,2026-10-30
+N2085,Universitas Jenderal Soedirman,lembaga,1,Kalimantan Barat,2026-08-23,2026-08-23
+N2086,Utama PT Bandara Internasional Batam,lembaga,1,Kalimantan Barat,2026-09-05,2026-09-05
+N2087,Utama PT Mineral Industri Indonesia,lembaga,1,Kalimantan Barat,2026-09-07,2026-09-07
+N2088,VN Express,lembaga,1,Kalimantan Barat,2026-10-16,2026-10-16
+N2089,VTL Travel,lembaga,1,Kalimantan Timur,2026-10-27,2026-10-27
+N2090,WALHI Kaltim,lembaga,1,Kalimantan Timur,2026-08-29,2026-08-29
+N2091,WASCO,lembaga,1,Kalimantan Tengah,2026-10-21,2026-10-21
+N2092,WE,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N2093,WVI,lembaga,1,Kalimantan Barat,2026-09-03,2026-09-03
+N2094,WWF Indonesia,lembaga,1,Kalimantan (umum),2026-09-11,2026-09-11
+N2095,Wagub DKI Jakarta,tokoh,1,Kalimantan Tengah,2026-10-18,2026-10-18
+N2096,Wakil Rektor Bidang Kemahasiswaan Unsoed,tokoh,1,Kalimantan Barat,2026-08-23,2026-08-23
+N2097,Wakil Sekjen DPP PDIP,tokoh,1,Kalimantan (umum),2026-10-25,2026-10-25
+N2098,Walhi Kalsel,lembaga,1,Kalimantan Selatan,2026-10-23,2026-10-23
+N2099,Wali Kota Banjarbaru,tokoh,1,Kalimantan Selatan,2026-08-24,2026-08-24
+N2100,Wali Kota Sorong,tokoh,1,Kalimantan (umum),2026-10-13,2026-10-13
+N2101,Wilayah Perum Bulog Kalteng,lembaga,1,Kalimantan Tengah,2026-10-13,2026-10-13
+N2102,YKAN,lembaga,1,Kalimantan Barat,2026-10-30,2026-10-30
+N2103,YWA,lembaga,1,Kalimantan Timur,2026-09-03,2026-09-03
+N2104,Yayasan BOS,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N2105,Yayasan BOS Nyaru Menteng,lembaga,1,Kalimantan Tengah,2026-10-09,2026-10-09
+N2106,Yayasan Borneo Orangutan Survival,lembaga,1,Kalimantan Barat,2026-09-08,2026-09-08
+N2107,Yayasan Desabumi,lembaga,1,Kalimantan Barat,2026-10-10,2026-10-10
+N2108,Yayasan Garis Lurus Borneo,lembaga,1,Kalimantan Barat,2026-10-19,2026-10-19
+N2109,Yayasan Kalaweit,lembaga,1,Kalimantan Tengah;Kalimantan Timur,2026-10-15,2026-10-15
+N2110,Yayasan Konservasi Alam Nusantara,lembaga,1,Kalimantan Barat,2026-10-30,2026-10-30
+N2111,Yayasan Mahatir Muhammad Zain,lembaga,1,Kalimantan Selatan,2026-09-03,2026-09-03
+N2112,Yayasan OFI dan,lembaga,1,Kalimantan Tengah,2026-10-15,2026-10-15
+N2113,Yayasan Orangutan Hutan Kalimantan,lembaga,1,Kalimantan Tengah,2026-10-25,2026-10-25
+N2114,Yayasan Orangutan Hutan Kerja,lembaga,1,Kalimantan Tengah,2026-10-26,2026-10-26

@@ -1,0 +1,7 @@
+# Dataset final Kelompok 6, snapshot 28 Nov 2026 (versi v1)
+# Cek di terminal: sha256sum -c MANIFEST_SHA256.txt
+162af041d6e92ef2c51838379b2e6dd352b8561a4b0818fc7c1d1d5a4af51d2a  nodes.csv
+91027557e1f6cbc8a7e05b28d626cb3d2fd4c2d274091cd9192652341d06c85b  edges.csv
+a9b971101dcdbf628780b20ba8032dc90bbde9f8bf5fe15221b752ec6528f328  articles.csv
+d3d944856d00c5fc37a65be731656b812ba5e6b7ecd813256d040c2e2d579fe9  mentions.csv
+8b1f37bd0ca1da51ba284a28100607c0b7e0c259b7087fb85b7c6d7372b24fff  metadata.json

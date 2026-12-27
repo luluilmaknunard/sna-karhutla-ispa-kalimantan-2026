@@ -1,0 +1,7 @@
+# Raw dataset Kelompok 6, hasil pengumpulan 27 Nov 2026
+# ner_raw.csv (14,1 MB) belum tercantum karena melebihi batas unduh 10 MB dari connector. Hash-nya dihitung di Colab dengan: !sha256sum ner_raw.csv
+26feff2bbad1e95882950736f7c84d2fb65f25c112a3b6b5be4cf79d590d30b5  article_urls.csv
+429590245bc0b877a00e2329785fc4ad9415dfc7ab23cf105f4666ca4042b267  gkg_urls.csv
+f7910cd65209fa18212fae18e706bae4c5bdac20543bdb71c741652228854c1a  detik_index.csv
+0e3dce8fe4e4b8252f2eed40f6a1379373bb528b0a964d86f3195430739d2418  collection_log.json
+b907ec1e6bdac50802041830c56fb7e94ec514815f5da09a540ebdbfa8d13ac8  articles_raw.csv
