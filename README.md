@@ -41,14 +41,6 @@ Penelitian ini bertujuan untuk:
 | Annisa | Network Structure & Temporal Analysis | Analisis struktur jaringan, statistik dasar, distribusi derajat, analisis temporal, visualisasi tren, serta penyusunan datasheet. |
 | Lu'luil | Centrality & Community Detection | Analisis sentralitas, deteksi komunitas menggunakan Louvain, visualisasi jaringan menggunakan Gephi/NetworkX, serta interpretasi hasil analisis. |
 
-## Batasan Interpretasi
-
-Jaringan dalam penelitian ini dibangun berdasarkan hubungan ko-kemunculan (*co-occurrence*) entitas dalam artikel berita.
-
-Dengan demikian, keterhubungan antaraktor atau antara aktor dan isu menunjukkan kemunculan bersama dalam dokumen pemberitaan, bukan bukti interaksi, komunikasi, kolaborasi, maupun koordinasi langsung antaraktor.
-
-Hasil analisis merepresentasikan pola keterkaitan dalam pemberitaan media daring pada periode penelitian dan tidak secara langsung menggambarkan keseluruhan kondisi atau hubungan nyata di lapangan.
-
 ## Periode Penelitian
 
 **1 Agustus – 31 Oktober 2026**
@@ -58,7 +50,3 @@ Cakupan wilayah: Lima provinsi di Kalimantan, Indonesia.
 ## Mata Kuliah
 
 Analisis Sosial Media
-
-## Jenis Proyek
-
-Tugas Besar Kelompok – Data Science
