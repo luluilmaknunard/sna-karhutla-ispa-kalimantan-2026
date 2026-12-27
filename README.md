@@ -67,35 +67,6 @@ Penelitian ini menggunakan pendekatan Social Network Analysis (SNA) dengan jarin
 - Perbandingan struktur komunitas jaringan bulanan.
 - Identifikasi pergeseran agenda pemberitaan selama periode penelitian.
 
-## Struktur Repository
-
-```text
-sna-karhutla-ispa-kalimantan-2026/
-│
-├── 1_raw_dataset/
-│   └── article_urls.csv
-│
-├── 2_processed_dataset/
-│   ├── articles.csv
-│   ├── nodes.csv
-│   ├── edges.csv
-│   └── mentions.csv
-│
-├── 3_notebooks/
-│   ├── RM1_network_structure.ipynb
-│   ├── RM2_centrality_community.ipynb
-│   └── RM3_temporal_analysis.ipynb
-│
-├── 4_visualization/
-│
-├── 5_output/
-│
-├── README.md
-└── requirements.txt
-```
-
-*Catatan: Struktur folder merupakan gambaran dokumentasi repository dan dapat disesuaikan dengan struktur file aktual.*
-
 ## Pembagian Tugas
 
 | Anggota | Peran | Tanggung Jawab |
