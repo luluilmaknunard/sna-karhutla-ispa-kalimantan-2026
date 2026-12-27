@@ -33,40 +33,6 @@ Penelitian ini bertujuan untuk:
 2. Bagaimana posisi sentral aktor dan topik serta klaster isu yang terbentuk dalam jaringan pemberitaan berdasarkan analisis sentralitas dan deteksi komunitas?
 3. Bagaimana pergeseran agenda pemberitaan karhutla dan ISPA di Kalimantan selama Agustus–Oktober 2026 berdasarkan perubahan proporsi topik, sentralitas aktor, dan struktur komunitas bulanan?
 
-## Metodologi
-
-Penelitian ini menggunakan pendekatan Social Network Analysis (SNA) dengan jaringan yang dikonstruksi berdasarkan kemunculan bersama aktor, lembaga, dan isu dalam artikel berita.
-
-### 1. Data Collection & Preprocessing
-
-- Pengumpulan artikel berita daring terkait karhutla dan ISPA.
-- Scraping data pemberitaan dari sumber yang ditentukan.
-- Identifikasi dan ekstraksi entitas aktor, lembaga, serta topik.
-- Penyusunan kamus alias dan penyamaan entitas.
-- Anonimisasi dan validasi hasil ekstraksi entitas.
-- Penyusunan dataset terstruktur untuk konstruksi jaringan.
-
-### 2. Network Structure Analysis
-
-- Konstruksi jaringan ko-kemunculan aktor dan isu.
-- Analisis statistik dasar jaringan.
-- Analisis distribusi derajat simpul.
-- Identifikasi karakteristik struktur jaringan.
-
-### 3. Centrality & Community Detection
-
-- Analisis ukuran sentralitas untuk mengidentifikasi posisi aktor dan topik dalam jaringan.
-- Deteksi komunitas menggunakan algoritma Louvain.
-- Identifikasi klaster isu dan entitas yang terlibat.
-- Visualisasi jaringan dan interpretasi hasil analisis.
-
-### 4. Temporal Analysis
-
-- Analisis perubahan proporsi topik pemberitaan secara bulanan.
-- Analisis perubahan sentralitas aktor antarperiode.
-- Perbandingan struktur komunitas jaringan bulanan.
-- Identifikasi pergeseran agenda pemberitaan selama periode penelitian.
-
 ## Pembagian Tugas
 
 | Anggota | Peran | Tanggung Jawab |
